@@ -60,6 +60,9 @@ cp "$OUT/blok1/Kennisclip8b_Doel_gehaald_bedoeling_gemist_Matilda.mp4" "$B1/$P K
 cp "$OUT/blok1/Kennisclip8c_Aanvullen_of_overlaten_Matilda.mp4" "$B1/$P Kennisclip 8c.mp4"
 cp "$OUT/blok2/Kaderclip_D_Governance_levenscyclus_Matilda.mp4" "$B2/$P Kaderclip D.mp4"
 cp "$OUT/blok2/Kaderclip_E_ISO_42001_Matilda.mp4" "$B2/$P Kaderclip E.mp4"
+cp "$OUT/blok2/Kennisclip20b_Wie_maakt_de_regels_Matilda.mp4" "$B2/$P Kennisclip 20b.mp4"
+cp "$OUT/blok2/Kennisclip20c_Zelfde_techniek_ander_risico_Matilda.mp4" "$B2/$P Kennisclip 20c.mp4"
+cp "$OUT/blok2/Kennisclip20d_Iets_aankaarten_Matilda.mp4" "$B2/$P Kennisclip 20d.mp4"
 cp "$OUT/blok1/Kennisclip5b_Vijf_ethische_kaders_Matilda.mp4"   "$B1/$P Kennisclip 5b.mp4"
 cp "$OUT/blok1/Kennisclip5c_Drie_soorten_black_box_Matilda.mp4"  "$B1/$P Kennisclip 5c.mp4"
 # Practica als zip; binnen de zip blijven de originele namen (notebooks lezen de csv's op naam)

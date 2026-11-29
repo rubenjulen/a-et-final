@@ -1,0 +1,140 @@
+{
+ "cues": [
+  {
+   "key": "V0",
+   "text": "Kennisclip 20b: wie maakt de regels voor AI?",
+   "start": 0.8,
+   "dur": 3.788,
+   "audio": true
+  },
+  {
+   "key": "V1",
+   "text": "Een Surinaamse webwinkel zet een chatbot in. Die draait op een taalmodel van een Amerikaans bedrijf. Wie bepaalt eigenlijk wat die chatbot wel en niet mag? De winkel? Het bedrijf in Californië? Of de overheid?",
+   "start": 6.788,
+   "dur": 15.229,
+   "audio": true
+  },
+  {
+   "key": "V2",
+   "text": "De grote modellen komen van een handvol bedrijven, vooral in de Verenigde Staten en in China. Wie daarop bouwt, hangt af van hun keuzes, hun prijzen en hun voorwaarden. Dat heet machtsconcentratie.",
+   "start": 22.617,
+   "dur": 13.793,
+   "audio": true
+  },
+  {
+   "key": "V3",
+   "text": "Hun waarden gaan op vier plekken het systeem in. Bij het probleem: wat wordt er gebouwd? Bij het ontwerp: wat telt als succes? Bij de data: wie is zichtbaar, en wie ontbreekt? En bij de inzet: wie krijgt de nuttige AI, en wie de bewakende?",
+   "start": 36.91,
+   "dur": 18.207,
+   "audio": true
+  },
+  {
+   "key": "V4",
+   "text": "Daar komt een race bij. Toen ChatGPT eind 2022 verscheen, versnelden concurrenten. Google liet in februari 2023 zijn chatbot Bard zien, met een fout in de reclame. Alphabet verloor die dag zo'n honderd miljard dollar aan beurswaarde. De les die bedrijven trekken: wie langer test, verliest de markt.",
+   "start": 55.717,
+   "dur": 23.954,
+   "audio": true
+  },
+  {
+   "key": "V5",
+   "text": "Waarom reguleren? Vier redenen. Bedrijven dragen niet de volle kosten van schade. Gebruikers weten minder dan de maker. Een gebruiker kan niet onderhandelen met een platform. En concurrentie drukt de veiligheid omlaag.",
+   "start": 80.571,
+   "dur": 14.994,
+   "audio": true
+  },
+  {
+   "key": "V6",
+   "text": "Er zijn vier manieren om AI te reguleren. De eerste is zelfregulering: de sector maakt eigen normen en ethische commissies. Dat is snel en flexibel. Maar de slager keurt zijn eigen vlees. Google stelde in 2019 een externe ethische raad in, en hief die na negen dagen weer op.",
+   "start": 96.366,
+   "dur": 20.924,
+   "audio": true
+  },
+  {
+   "key": "V7",
+   "text": "De tweede is regulering per sector. Bestaande toezichthouders nemen AI mee in hun eigen domein: de toezichthouder op medicijnen voor medische AI, de Centrale Bank voor banken. Dat bouwt op kennis van het domein. Maar het is versnipperd, en er vallen gaten tussen de sectoren.",
+   "start": 117.79,
+   "dur": 19.148,
+   "audio": true
+  },
+  {
+   "key": "V8",
+   "text": "De derde is horizontale regulering: één AI-wet voor alle sectoren, met regels naar risico. Dat doet de Europese Unie met de AI-verordening. Het is volledig en duidelijk. Maar zo'n wet kan remmen, en loopt achter de techniek aan.",
+   "start": 137.438,
+   "dur": 16.431,
+   "audio": true
+  },
+  {
+   "key": "V9",
+   "text": "De vierde is adaptieve regulering. Een bedrijf test in een proeftuin, een sandbox, onder toezicht, en de regels worden bijgestuurd. Dat leert van de praktijk. Maar het kost veel, en grote bedrijven profiteren er meer van dan kleine.",
+   "start": 154.369,
+   "dur": 15.961,
+   "audio": true
+  },
+  {
+   "key": "Q1",
+   "text": "Tussenvraag. Stel: de Centrale Bank gaat ook de AI-kredietmodellen van banken controleren, naast de rest van hun werk. Welk model is dat? A, zelfregulering. B, regulering per sector.",
+   "start": 171.229,
+   "dur": 15.386,
+   "audio": true
+  },
+  {
+   "key": "Q1b",
+   "text": "Het antwoord is B: regulering per sector. Een bestaande toezichthouder neemt AI mee in zijn eigen domein.",
+   "start": 194.616,
+   "dur": 7.628,
+   "audio": true
+  },
+  {
+   "key": "V10",
+   "text": "Drie grote spelers kiezen elk een andere weg. De Verenigde Staten kiezen voor innovatie eerst, zonder federale AI-wet. De Europese Unie kiest voor voorzorg, met één wet. En China kiest voor controle door de staat, met regels voor generatieve AI en een labelplicht voor AI-inhoud.",
+   "start": 203.143,
+   "dur": 19.879,
+   "audio": true
+  },
+  {
+   "key": "V11",
+   "text": "En Suriname? Er is nog geen AI-wet, en de privacywet ligt al jaren als ontwerp bij De Nationale Assemblée. Sinds augustus 2026 brengt Suriname met UNESCO in kaart hoe klaar het land is voor AI. Dat moet de basis worden voor een nationale AI-strategie.",
+   "start": 223.622,
+   "dur": 19.331,
+   "audio": true
+  },
+  {
+   "key": "V12",
+   "text": "Wat betekent dat voor die webwinkel? Zolang er geen wet is, gelden vooral de voorwaarden van de leverancier, en wat de winkel zelf afspreekt. Daarom is jullie eigen beleidsregel zo belangrijk. Zolang er geen wet is, is dat de regel.",
+   "start": 243.553,
+   "dur": 14.994,
+   "audio": true
+  },
+  {
+   "key": "V13",
+   "text": "Een laatste probleem. Over AI beslissen vooral ingenieurs, bestuurders en toezichthouders. De mensen die het raakt, zitten zelden aan tafel. Dat heet het democratisch tekort. In België gaven in 2024 zestig gelote burgers advies over AI. Zo kan het ook.",
+   "start": 259.147,
+   "dur": 20.611,
+   "audio": true
+  },
+  {
+   "key": "Q2",
+   "text": "Tussenvraag. Welke manier van reguleren leert het meest van de praktijk, maar kost ook het meest? A, horizontale regulering. B, adaptieve regulering in een proeftuin.",
+   "start": 280.658,
+   "dur": 13.636,
+   "audio": true
+  },
+  {
+   "key": "Q2b",
+   "text": "Het antwoord is B. In een proeftuin test je onder toezicht, en stuur je bij. Dat vraagt veel tijd en geld.",
+   "start": 302.294,
+   "dur": 8.281,
+   "audio": true
+  },
+  {
+   "key": "N1",
+   "text": "Nu jij. Van welke leverancier hangt jullie oplossing af? Welke regels gelden er nu, ook zonder wet? En wat zet je daarom zelf in jullie beleidsregel?",
+   "start": 311.475,
+   "dur": 10.031,
+   "audio": true
+  }
+ ],
+ "total": 322.81,
+ "audioDir": "aud_c20b",
+ "estimated": []
+}

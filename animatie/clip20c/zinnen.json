@@ -1,0 +1,82 @@
+[
+[
+"V0",
+"Kennisclip 20c: zelfde techniek, ander risico.",
+2.2
+],
+[
+"V1",
+"Je kijkt naar je telefoon, en hij gaat open. Gezichtsherkenning. Een fout is vervelend, maar je hebt je pincode.",
+0.5
+],
+[
+"V2",
+"Dezelfde techniek hangt ook in camera's in de stad. Volgens de minister herkennen de nieuwe camera's van Safe City in Suriname kentekens, voertuigen en gezichten. Een fout kan hier betekenen dat je ten onrechte wordt gevolgd. Bij het instappen in een vliegtuig kost een fout je je reis. En wie gezichtsherkenning gebruikt om een doelwit te kiezen bij een militaire aanval, riskeert een leven.",
+0.6
+],
+[
+"V3",
+"De techniek is steeds dezelfde. Wat verandert, is de context, en wat er op het spel staat. Dat geldt ook voor aanbevelingen: een film voor vanavond, of een medische behandeling.",
+0.6
+],
+[
+"V4",
+"Zes factoren maken het risico hoger. De schade is niet terug te draaien. Het raakt veel mensen tegelijk. Niemand kan zien hoe het systeem beslist. Geen mens kijkt mee. Wie het raakt, heeft weinig macht. En het systeem handelt zelf, zoals een agent die mails verstuurt of dossiers aanpast.",
+0.5
+],
+[
+"V5",
+"Zo werkt ook de Europese AI-verordening. Hoog risico hangt niet aan een techniek, maar aan de toepassing: krediet, werving, onderwijs, politie en migratie.",
+0.9
+],
+[
+"Q1",
+"Tussenvraag. Welke toepassing heeft het hoogste risico? A, een chatbot die films aanraadt. B, een systeem dat bepaalt welke patiënt als eerste een specialist ziet.",
+8
+],
+[
+"Q1b",
+"Het antwoord is B. De schade kan onomkeerbaar zijn, en de patiënt heeft weinig macht.",
+0.9
+],
+[
+"V6",
+"Neem de zorg. In de Verenigde Staten schatte een veelgebruikt algoritme de zorgbehoefte van patiënten in aan de hand van hun zorgkosten. Aan zwarte patiënten werd minder uitgegeven, dus leken ze gezonder dan ze waren. Zonder die vertekening zou het aandeel zwarte patiënten in het programma voor extra zorg stijgen van bijna achttien naar ruim zesenveertig procent.",
+0.5
+],
+[
+"V7",
+"En de beste modellen zijn vaak het minst uitlegbaar. Een sepsismodel dat in honderden Amerikaanse ziekenhuizen werd gebruikt, miste in een onafhankelijke test twee derde van de patiënten met sepsis. In Suriname stappen het AZP en de RGD over op het digitale patiëntdossier. Mag dat later een model trainen? Er is nog geen privacywet.",
+0.6
+],
+[
+"V8",
+"Bij de politie kost een fout je vrijheid. Een model dat leert van oude politiecijfers, stuurt meer patrouilles naar dezelfde wijken. Dat geeft meer registraties, en dus nog meer patrouilles: een feedbacklus. In een Amerikaanse stad klopte minder dan een half procent van de voorspellingen. In de Europese Unie is het sinds 2025 verboden om te voorspellen of iemand een strafbaar feit pleegt, alleen op basis van een profiel.",
+0.6
+],
+[
+"V9",
+"Op sociale media raakt een fout een hele samenleving. Een tijdlijn die stuurt op reacties, laat boze berichten winnen. In Myanmar versterkten de algoritmes van Facebook de haat tegen de Rohingya, aldus Amnesty International. En in Suriname deed een politica in 2025 aangifte om een AI-video met haar nagemaakte stem, zes weken voor de verkiezingen.",
+0.9
+],
+[
+"Q2",
+"Tussenvraag. Een politiesysteem stuurt patrouilles naar wijken waar vroeger veel is geregistreerd. Daar wordt dan nog meer geregistreerd. Hoe heet dit? A, een feedbacklus. B, een adversarial aanval.",
+8
+],
+[
+"Q2b",
+"Het antwoord is A, een feedbacklus. Het systeem bevestigt zijn eigen verleden.",
+0.9
+],
+[
+"V10",
+"Stel daarom bij elke toepassing vier vragen. Wie profiteert? Wie kan schade lijden? Wat gebeurt er als het misgaat? En wie draagt dan het risico?",
+0.8
+],
+[
+"N1",
+"Nu jij. Hoe hoog staat jullie oplossing op de ladder? Welke van de zes factoren gelden? En welke maatregel past daarbij?",
+0.8
+]
+]

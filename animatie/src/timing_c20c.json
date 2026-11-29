@@ -1,0 +1,119 @@
+{
+ "cues": [
+  {
+   "key": "V0",
+   "text": "Kennisclip 20c: zelfde techniek, ander risico.",
+   "start": 0.8,
+   "dur": 4.206,
+   "audio": true
+  },
+  {
+   "key": "V1",
+   "text": "Je kijkt naar je telefoon, en hij gaat open. Gezichtsherkenning. Een fout is vervelend, maar je hebt je pincode.",
+   "start": 7.206,
+   "dur": 7.549,
+   "audio": true
+  },
+  {
+   "key": "V2",
+   "text": "Dezelfde techniek hangt ook in camera's in de stad. Volgens de minister herkennen de nieuwe camera's van Safe City in Suriname kentekens, voertuigen en gezichten. Een fout kan hier betekenen dat je ten onrechte wordt gevolgd. Bij het instappen in een vliegtuig kost een fout je je reis. En wie gezichtsherkenning gebruikt om een doelwit te kiezen bij een militaire aanval, riskeert een leven.",
+   "start": 15.255,
+   "dur": 24.764,
+   "audio": true
+  },
+  {
+   "key": "V3",
+   "text": "De techniek is steeds dezelfde. Wat verandert, is de context, en wat er op het spel staat. Dat geldt ook voor aanbevelingen: een film voor vanavond, of een medische behandeling.",
+   "start": 40.619,
+   "dur": 11.311,
+   "audio": true
+  },
+  {
+   "key": "V4",
+   "text": "Zes factoren maken het risico hoger. De schade is niet terug te draaien. Het raakt veel mensen tegelijk. Niemand kan zien hoe het systeem beslist. Geen mens kijkt mee. Wie het raakt, heeft weinig macht. En het systeem handelt zelf, zoals een agent die mails verstuurt of dossiers aanpast.",
+   "start": 52.53,
+   "dur": 19.069,
+   "audio": true
+  },
+  {
+   "key": "V5",
+   "text": "Zo werkt ook de Europese AI-verordening. Hoog risico hangt niet aan een techniek, maar aan de toepassing: krediet, werving, onderwijs, politie en migratie.",
+   "start": 72.1,
+   "dur": 12.121,
+   "audio": true
+  },
+  {
+   "key": "Q1",
+   "text": "Tussenvraag. Welke toepassing heeft het hoogste risico? A, een chatbot die films aanraadt. B, een systeem dat bepaalt welke patiënt als eerste een specialist ziet.",
+   "start": 85.12,
+   "dur": 12.434,
+   "audio": true
+  },
+  {
+   "key": "Q1b",
+   "text": "Het antwoord is B. De schade kan onomkeerbaar zijn, en de patiënt heeft weinig macht.",
+   "start": 105.555,
+   "dur": 5.878,
+   "audio": true
+  },
+  {
+   "key": "V6",
+   "text": "Neem de zorg. In de Verenigde Staten schatte een veelgebruikt algoritme de zorgbehoefte van patiënten in aan de hand van hun zorgkosten. Aan zwarte patiënten werd minder uitgegeven, dus leken ze gezonder dan ze waren. Zonder die vertekening zou het aandeel zwarte patiënten in het programma voor extra zorg stijgen van bijna achttien naar ruim zesenveertig procent.",
+   "start": 112.332,
+   "dur": 24.189,
+   "audio": true
+  },
+  {
+   "key": "V7",
+   "text": "En de beste modellen zijn vaak het minst uitlegbaar. Een sepsismodel dat in honderden Amerikaanse ziekenhuizen werd gebruikt, miste in een onafhankelijke test twee derde van de patiënten met sepsis. In Suriname stappen het AZP en de RGD over op het digitale patiëntdossier. Mag dat later een model trainen? Er is nog geen privacywet.",
+   "start": 137.022,
+   "dur": 24.451,
+   "audio": true
+  },
+  {
+   "key": "V8",
+   "text": "Bij de politie kost een fout je vrijheid. Een model dat leert van oude politiecijfers, stuurt meer patrouilles naar dezelfde wijken. Dat geeft meer registraties, en dus nog meer patrouilles: een feedbacklus. In een Amerikaanse stad klopte minder dan een half procent van de voorspellingen. In de Europese Unie is het sinds 2025 verboden om te voorspellen of iemand een strafbaar feit pleegt, alleen op basis van een profiel.",
+   "start": 162.072,
+   "dur": 27.873,
+   "audio": true
+  },
+  {
+   "key": "V9",
+   "text": "Op sociale media raakt een fout een hele samenleving. Een tijdlijn die stuurt op reacties, laat boze berichten winnen. In Myanmar versterkten de algoritmes van Facebook de haat tegen de Rohingya, aldus Amnesty International. En in Suriname deed een politica in 2025 aangifte om een AI-video met haar nagemaakte stem, zes weken voor de verkiezingen.",
+   "start": 190.545,
+   "dur": 25.626,
+   "audio": true
+  },
+  {
+   "key": "Q2",
+   "text": "Tussenvraag. Een politiesysteem stuurt patrouilles naar wijken waar vroeger veel is geregistreerd. Daar wordt dan nog meer geregistreerd. Hoe heet dit? A, een feedbacklus. B, een adversarial aanval.",
+   "start": 217.071,
+   "dur": 15.386,
+   "audio": true
+  },
+  {
+   "key": "Q2b",
+   "text": "Het antwoord is A, een feedbacklus. Het systeem bevestigt zijn eigen verleden.",
+   "start": 240.457,
+   "dur": 5.878,
+   "audio": true
+  },
+  {
+   "key": "V10",
+   "text": "Stel daarom bij elke toepassing vier vragen. Wie profiteert? Wie kan schade lijden? Wat gebeurt er als het misgaat? En wie draagt dan het risico?",
+   "start": 247.235,
+   "dur": 10.371,
+   "audio": true
+  },
+  {
+   "key": "N1",
+   "text": "Nu jij. Hoe hoog staat jullie oplossing op de ladder? Welke van de zes factoren gelden? En welke maatregel past daarbij?",
+   "start": 258.405,
+   "dur": 7.967,
+   "audio": true
+  }
+ ],
+ "total": 267.67,
+ "audioDir": "aud_c20c",
+ "estimated": []
+}

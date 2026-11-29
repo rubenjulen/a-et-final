@@ -131,6 +131,7 @@ Map in het pakket: `Blok2_Ontwerpen`.
 | ICT A-ET Blok 2 Ontwerpen.pdf (kennispakket 2) | Blok 2, bovenaan; online vanaf vrijdag 5 februari | Klaar |
 | ICT A-ET College 3.pdf (38 dia's, zonder docentdia; met macht en regels, domeinen met hoog risico en professioneel handelen) | Blok 2, na afloop van college 3 | Klaar; panel, tijd en lokaal vooraf invullen |
 | ICT A-ET Kaderclip D.mp4 (Governance over de levenscyclus, 6:19) en ICT A-ET Kaderclip E.mp4 (ISO/IEC 42001, 6:53) | Blok 2, kennisclips | Klaar |
+| ICT A-ET Kennisclip 20b.mp4 (Wie maakt de regels?, 5:23), 20c.mp4 (Zelfde techniek, ander risico, 4:28) en 20d.mp4 (Iets aankaarten, 4:39), in Janssen-huisstijl | Blok 2, kennisclips, bij de verdieping voor college 3; meeleestekst in kennispakket 2 | Klaar |
 | Kennisclip 15 tot en met 20 | Blok 2, kennisclips | Ontbreekt: nog op te nemen (opnamekits Blok 2); tot dan de meeleestekst in kennispakket 2 |
 | ICT A-ET Sjabloon eindrapport.docx, Werkboek instrumenten.xlsx | Link naar Sjablonen (00_Algemeen) | Klaar |
 | Schriftelijke feedback en cijfer op Assessment 1 | MyCampus, donderdag 18 februari | Docent; feedbackformulieren in de docentmap |

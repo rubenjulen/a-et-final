@@ -60,7 +60,7 @@ Je bepaalt zelf je tempo, zolang je de deadlines haalt. Deze route werkt goed.
 
 **24 en 25 februari: kennischeck 2 en college 3.**
 
-1. Bekijk kaderclip E en lees het deel over ISO/IEC 42001. Lees ook de drie delen "Verdieping bij college 3": macht en regels, domeinen met hoog risico, en professioneel handelen.
+1. Bekijk kaderclip E en lees het deel over ISO/IEC 42001. Lees ook de drie delen "Verdieping bij college 3": macht en regels, domeinen met hoog risico, en professioneel handelen. Bekijk clip 20b, 20c en 20d.
 2. Maak kennischeck 2, vóór woensdag 24 februari, 23:59.
 3. Volg college 3 en presenteer in de Design Review. Noteer de feedback van het panel meteen in de verwerkingslijst.
 
@@ -88,6 +88,9 @@ Dit is de studietekst van blok 2: de theorie voor de instrumenten, het rapport e
 | Clip 19 (volgt) | Bezwaar en herstel | 7 min | Bezwaar en herstel |
 | Clip 20 (volgt) | Transparantie en rolverdeling | 8 min | Transparantie en rolverdeling |
 | Kaderclip E | ISO/IEC 42001: van maatregel naar managementsysteem | 7 min | Van maatregel naar managementsysteem |
+| Clip 20b | Wie maakt de regels? | 5 min | Verdieping bij college 3: macht, governance en regels |
+| Clip 20c | Zelfde techniek, ander risico | 4 min | Verdieping bij college 3: AI in domeinen met hoog risico |
+| Clip 20d | Iets aankaarten: van twijfel naar actie | 5 min | Verdieping bij college 3: professioneel handelen |
 
 ### Van analyse naar ontwerp
 
@@ -310,7 +313,7 @@ Deze vindplaatsen gebruik je als je in je rapport naar een kader verwijst, bijvo
 
 ### Verdieping bij college 3: macht, governance en regels
 
-Wie bepaalt hoe AI wordt gemaakt en ingezet, en wiens waarden winnen? Dat is de vraag achter dit deel. Je hebt het nodig voor de leverancierscheck (H6), voor jullie beleidsregel (H7) en voor college 3.
+Wie bepaalt hoe AI wordt gemaakt en ingezet, en wiens waarden winnen? Dat is de vraag achter dit deel. Clip 20b vat het samen. Je hebt het nodig voor de leverancierscheck (H6), voor jullie beleidsregel (H7) en voor college 3.
 
 | Begrip | Wat het is |
 | --- | --- |
@@ -357,6 +360,8 @@ Voorbeeld: een systeem voor voorspellend politiewerk. Probleem: misdaad betekent
 
 ### Verdieping bij college 3: AI in domeinen met hoog risico
 
+*Clip 20c vat dit deel samen.*
+
 **Het risico zit in de context, niet in de techniek.** Gezichtsherkenning om je telefoon te ontgrendelen is laag risico. Camera's in de openbare ruimte, zoals Safe City, zijn een middel tot hoog risico. Gezichtsherkenning om in een vliegtuig te stappen is hoog risico; bij een militaire aanval is het extreem. Bij aanbevelingen geldt hetzelfde: een film voor vanavond of een medische behandeling. Zes factoren verhogen het risico: de schade is niet terug te draaien; het raakt veel mensen; niemand ziet hoe het beslist; geen mens kijkt mee; wie het raakt, heeft weinig macht; en het systeem handelt zelf (een agent). Stel steeds vier vragen: wie profiteert, wie kan schade lijden, wat als het misgaat, en wie draagt dan het risico? Zo doet de AI-verordening het ook: hoog risico hangt aan de toepassing (bijlage III), niet aan de techniek.
 
 **Zorg: als een fout je gezondheid kost.** Vier spanningen:
@@ -373,6 +378,8 @@ De vraag uit de les: *een AI-systeem vindt 10% meer kanker, maar werkt 15% slech
 **Sociale media: als een fout een samenleving raakt.** Een tijdlijn die stuurt op betrokkenheid, toont wat de meeste reacties oplevert, en boze, polariserende berichten winnen. In Myanmar verspreidde haat tegen de Rohingya zich via Facebook; VN-onderzoekers noemden de rol van sociale media bepalend, en volgens Amnesty International (2022) versterkten de algoritmes de haat. Deepfakes ondermijnen het vertrouwen: in april 2025 deed Ingrid Bouterse aangifte om een AI-video met haar nagemaakte stem, zes weken voor de verkiezingen. Moderatie is zelden neutraal: in 2024 schreef de Surinaamse regering Meta aan over massale meldaanvallen op Facebookpagina's van mediahuizen. En chatbots die je willen vasthouden, raken de mentale gezondheid: in de VS klaagde een moeder in 2024 Character.AI aan na de dood van haar zoon van 14; in 2026 schikten de bedrijven. De vraag uit de les: *moet AI-moderatie wereldwijd hetzelfde zijn, of per land en cultuur verschillen?*
 
 ### Verdieping bij college 3: professioneel handelen
+
+*Clip 20d vat dit deel samen, aan de hand van een denkvoorbeeld.*
 
 **Waarom het misgaat: zelden kwade wil, vaak druk.** Ethische fouten komen meestal door tijdsdruk, door prikkels (een bonus die aan groei hangt), door vage verantwoordelijkheid en door groepsdenken. Je herkent het aan zinnen als "Dat lossen we later wel op", "Het is niet verboden", "We moeten de deadline halen" en "De concurrent doet het ook". Typische AI-dilemma's: een model met bekende bias toch uitrollen, eerlijkheidscijfers niet laten zien, lanceren zonder genoeg testen, data van twijfelachtige herkomst gebruiken, of de AI-melding weghalen.
 
@@ -1143,3 +1150,71 @@ Hier staat de gesproken tekst van de clips van blok 2, in de volgorde van De ker
 > **Vraag 1 bij de clip.** Welke stap van plan, do, check en act is in jullie ontwerp het zwakst, en waarom?
 
 > **Vraag 2 bij de clip.** Wie bij jullie partner zou de managementreview moeten doen, en hoe vaak?
+
+### Clip 20b. Wie maakt de regels? (5 minuten)
+
+*Kijk vóór college 3. Met de twee vragen erbij ben je ongeveer 8 minuten bezig.*
+
+**Dia 1. Een webwinkel en zijn chatbot.** Een Surinaamse webwinkel zet een chatbot in. Die draait op een taalmodel van een Amerikaans bedrijf. Wie bepaalt eigenlijk wat die chatbot wel en niet mag? De winkel? Het bedrijf in Californië? Of de overheid?
+
+**Dia 2. Machtsconcentratie.** De grote modellen komen van een handvol bedrijven, vooral in de Verenigde Staten en in China. Wie daarop bouwt, hangt af van hun keuzes, hun prijzen en hun voorwaarden. Dat heet machtsconcentratie. Hun waarden gaan op vier plekken het systeem in. Bij het probleem: wat wordt er gebouwd? Bij het ontwerp: wat telt als succes? Bij de data: wie is zichtbaar, en wie ontbreekt? En bij de inzet: wie krijgt de nuttige AI, en wie de bewakende?
+
+**Dia 3. De race.** Daar komt een race bij. Toen ChatGPT eind 2022 verscheen, versnelden concurrenten. Google liet in februari 2023 zijn chatbot Bard zien, met een fout in de reclame. Alphabet verloor die dag zo'n honderd miljard dollar aan beurswaarde. De les die bedrijven trekken: wie langer test, verliest de markt.
+
+**Dia 4. Waarom reguleren?.** Waarom reguleren? Vier redenen. Bedrijven dragen niet de volle kosten van schade. Gebruikers weten minder dan de maker. Een gebruiker kan niet onderhandelen met een platform. En concurrentie drukt de veiligheid omlaag.
+
+**Dia 5. Vier manieren om te reguleren.** Er zijn vier manieren om AI te reguleren. De eerste is zelfregulering: de sector maakt eigen normen en ethische commissies. Dat is snel en flexibel. Maar de slager keurt zijn eigen vlees. Google stelde in 2019 een externe ethische raad in, en hief die na negen dagen weer op. De tweede is regulering per sector. Bestaande toezichthouders nemen AI mee in hun eigen domein: de toezichthouder op medicijnen voor medische AI, de Centrale Bank voor banken. Dat bouwt op kennis van het domein. Maar het is versnipperd, en er vallen gaten tussen de sectoren. De derde is horizontale regulering: één AI-wet voor alle sectoren, met regels naar risico. Dat doet de Europese Unie met de AI-verordening. Het is volledig en duidelijk. Maar zo'n wet kan remmen, en loopt achter de techniek aan. De vierde is adaptieve regulering. Een bedrijf test in een proeftuin, een sandbox, onder toezicht, en de regels worden bijgestuurd. Dat leert van de praktijk. Maar het kost veel, en grote bedrijven profiteren er meer van dan kleine.
+
+> **Tussenvraag 1.** Stel: de Centrale Bank gaat ook de AI-kredietmodellen van banken controleren, naast de rest van hun werk. Welk model is dat? A. Zelfregulering. B. Regulering per sector.
+
+**Dia 6. Drie wegen, en Suriname.** Drie grote spelers kiezen elk een andere weg. De Verenigde Staten kiezen voor innovatie eerst, zonder federale AI-wet. De Europese Unie kiest voor voorzorg, met één wet. En China kiest voor controle door de staat, met regels voor generatieve AI en een labelplicht voor AI-inhoud. En Suriname? Er is nog geen AI-wet, en de privacywet ligt al jaren als ontwerp bij De Nationale Assemblée. Sinds augustus 2026 brengt Suriname met UNESCO in kaart hoe klaar het land is voor AI. Dat moet de basis worden voor een nationale AI-strategie. Wat betekent dat voor die webwinkel? Zolang er geen wet is, gelden vooral de voorwaarden van de leverancier, en wat de winkel zelf afspreekt. Daarom is jullie eigen beleidsregel zo belangrijk. Zolang er geen wet is, is dat de regel.
+
+**Dia 7. Het democratisch tekort.** Een laatste probleem. Over AI beslissen vooral ingenieurs, bestuurders en toezichthouders. De mensen die het raakt, zitten zelden aan tafel. Dat heet het democratisch tekort. In België gaven in 2024 zestig gelote burgers advies over AI. Zo kan het ook.
+
+> **Tussenvraag 2.** Welke manier van reguleren leert het meest van de praktijk, maar kost ook het meest? A. Horizontale regulering. B. Adaptieve regulering in een proeftuin.
+
+**Dia 8. Nu jij.** Nu jij. Van welke leverancier hangt jullie oplossing af? Welke regels gelden er nu, ook zonder wet? En wat zet je daarom zelf in jullie beleidsregel?
+
+### Clip 20c. Zelfde techniek, ander risico (4 minuten)
+
+*Kijk vóór college 3. Met de twee vragen erbij ben je ongeveer 7 minuten bezig.*
+
+**Dia 1. Je telefoon gaat open.** Je kijkt naar je telefoon, en hij gaat open. Gezichtsherkenning. Een fout is vervelend, maar je hebt je pincode.
+
+**Dia 2. De risicoladder.** Dezelfde techniek hangt ook in camera's in de stad. Volgens de minister herkennen de nieuwe camera's van Safe City in Suriname kentekens, voertuigen en gezichten. Een fout kan hier betekenen dat je ten onrechte wordt gevolgd. Bij het instappen in een vliegtuig kost een fout je je reis. En wie gezichtsherkenning gebruikt om een doelwit te kiezen bij een militaire aanval, riskeert een leven. De techniek is steeds dezelfde. Wat verandert, is de context, en wat er op het spel staat. Dat geldt ook voor aanbevelingen: een film voor vanavond, of een medische behandeling.
+
+**Dia 3. Zes factoren.** Zes factoren maken het risico hoger. De schade is niet terug te draaien. Het raakt veel mensen tegelijk. Niemand kan zien hoe het systeem beslist. Geen mens kijkt mee. Wie het raakt, heeft weinig macht. En het systeem handelt zelf, zoals een agent die mails verstuurt of dossiers aanpast. Zo werkt ook de Europese AI-verordening. Hoog risico hangt niet aan een techniek, maar aan de toepassing: krediet, werving, onderwijs, politie en migratie.
+
+> **Tussenvraag 1.** Welke toepassing heeft het hoogste risico? A. Een chatbot die films aanraadt. B. Een systeem dat bepaalt welke patiënt als eerste een specialist ziet.
+
+**Dia 4. Zorg.** Neem de zorg. In de Verenigde Staten schatte een veelgebruikt algoritme de zorgbehoefte van patiënten in aan de hand van hun zorgkosten. Aan zwarte patiënten werd minder uitgegeven, dus leken ze gezonder dan ze waren. Zonder die vertekening zou het aandeel zwarte patiënten in het programma voor extra zorg stijgen van bijna achttien naar ruim zesenveertig procent. En de beste modellen zijn vaak het minst uitlegbaar. Een sepsismodel dat in honderden Amerikaanse ziekenhuizen werd gebruikt, miste in een onafhankelijke test twee derde van de patiënten met sepsis. In Suriname stappen het AZP en de RGD over op het digitale patiëntdossier. Mag dat later een model trainen? Er is nog geen privacywet.
+
+**Dia 5. Politie.** Bij de politie kost een fout je vrijheid. Een model dat leert van oude politiecijfers, stuurt meer patrouilles naar dezelfde wijken. Dat geeft meer registraties, en dus nog meer patrouilles: een feedbacklus. In een Amerikaanse stad klopte minder dan een half procent van de voorspellingen. In de Europese Unie is het sinds 2025 verboden om te voorspellen of iemand een strafbaar feit pleegt, alleen op basis van een profiel.
+
+**Dia 6. Sociale media.** Op sociale media raakt een fout een hele samenleving. Een tijdlijn die stuurt op reacties, laat boze berichten winnen. In Myanmar versterkten de algoritmes van Facebook de haat tegen de Rohingya, aldus Amnesty International. En in Suriname deed een politica in 2025 aangifte om een AI-video met haar nagemaakte stem, zes weken voor de verkiezingen.
+
+> **Tussenvraag 2.** Een politiesysteem stuurt patrouilles naar wijken waar vroeger veel is geregistreerd. Daar wordt dan nog meer geregistreerd. Hoe heet dit? A. Een feedbacklus. B. Een adversarial aanval.
+
+**Dia 7. Vier vragen.** Stel daarom bij elke toepassing vier vragen. Wie profiteert? Wie kan schade lijden? Wat gebeurt er als het misgaat? En wie draagt dan het risico? Nu jij. Hoe hoog staat jullie oplossing op de ladder? Welke van de zes factoren gelden? En welke maatregel past daarbij?
+
+### Clip 20d. Iets aankaarten: van twijfel naar actie (5 minuten)
+
+*Kijk vóór college 3. Met de twee vragen erbij ben je ongeveer 8 minuten bezig.*
+
+**Dia 1. Shanti en de chatbot.** Shanti werkt als data-analist bij een verzekeraar. Ze test de nieuwe chatbot, en ziet dat die klanten verkeerd informeert over vergoedingen. Haar manager zegt: dat lossen we later wel op. De lancering is vrijdag.
+
+**Dia 2. Zelden kwade wil, vaak druk.** Zo gaat het vaak. Ethische fouten komen zelden door kwade wil. Ze komen door druk. Tijdsdruk: het moet vrijdag af. Prikkels: de bonus hangt aan groei. Vage verantwoordelijkheid: niemand is eigenaar. En groepsdenken: de concurrent doet het ook. Let op zinnen als: dat lossen we later op. Het is niet verboden. We moeten de deadline halen. De concurrent doet het ook. Hoor je zo'n zin, dan wordt er een ethische keuze gemaakt, zonder dat iemand het zo noemt.
+
+**Dia 3. Zes stappen.** Hoe neem je dan toch een goed besluit? In zes stappen. Eén: beschrijf het probleem scherp. Wat bouwen we, wat kan misgaan, en voor wie? Twee: wie zijn de betrokkenen, ook wie het niet gebruikt maar het wel raakt? Drie: kijk door meer lenzen, zoals gevolgen, plichten en rechtvaardigheid. Vier: weeg de ernst. Is de schade terug te draaien? Is het eenmalig, of systematisch? Vijf: wat zegt de wet? De wet is de ondergrens, niet de lat. En zes: besluit, en leg het vast. Wat koos je, en wie keurde het goed?
+
+> **Tussenvraag 1.** Shanti ziet dat de fout bij elke klant met dezelfde vraag terugkomt. Welke stap helpt haar het meest om dat te benoemen? A. De ernst: systematisch en schaalbaar. B. De wet: de ondergrens.
+
+**Dia 4. Strategisch aankaarten.** Shanti besluit het aan te kaarten. Ze doet dat strategisch, niet emotioneel. Ze stelt haar vragen schriftelijk. Ze maakt er een bedrijfsrisico van: klanten die verkeerd worden geïnformeerd, kunnen schade claimen. Air Canada moest in 2024 betalen voor wat zijn chatbot beloofde. En ze legt haar bezwaar vast.
+
+**Dia 5. De ladder.** Dan de ladder. Ze begint bij haar leidinggevende, met bewijs uit het testlogboek. Gebeurt er niets, dan gaat ze naar een integriteitsmeldpunt, de compliance officer of een vertrouwenspersoon. Daarna de juridische afdeling. Pas als binnen niets werkt en de schade groot is, ga je naar buiten: een toezichthouder, of de pers.
+
+> **Tussenvraag 2.** Shanti's manager reageert niet op haar mail. Wat is de logische volgende stap? A. Direct naar de pers. B. Het integriteitsmeldpunt of de compliance officer.
+
+**Dia 6. Morele moed.** Naar buiten gaan vraagt morele moed. Mensen zwijgen uit angst voor ontslag, om hun inkomen, of uit loyaliteit. Dat is begrijpelijk. Wie toch spreekt, verzamelt eerst bewijs, vraagt vertrouwelijk juridisch advies, en kent zijn bescherming. Frances Haugen deelde in 2021 interne documenten van Facebook, en getuigde voor de Amerikaanse Senaat. In 2024 vroegen medewerkers van OpenAI en Google DeepMind om een recht om te waarschuwen. Suriname heeft geen algemene klokkenluiderswet. Toch beschermde de rechter in 2025 een klokkenluider van een Surinaamse bank.
+
+**Dia 7. Een ethische cultuur.** Het beste is een organisatie waar je die moed bijna nooit nodig hebt. Daar geeft de leiding het goede voorbeeld, wordt ook minder risico beloond in plaats van alleen snelheid, mag je fouten melden zonder straf, en is toezicht ingebouwd. En de incidentroute is vooraf afgesproken. Nu jij. Wie is bij jullie oplossing eigenaar van fouten? Waar meldt een medewerker een probleem? En staat die route in jullie beleidsregel, en straks in H8?
