@@ -160,18 +160,19 @@ Groepen werken K2 tot en met K4, K6 en het plan van aanpak uit, voeren gesprekke
 
 ## Blok 2. Ontwerpen (5 tot en met 25 februari)
 
-Groepen vertalen hun top 5 risico's naar toetsbare eisen en maatregelen met een eigenaar, en ontwerpen menselijke controle, een bezwaarroute en de rolverdeling (RACI). Kennispakket 2 behandelt governance en leveranciers (kaderclip D: AIGP), veiligheid en agents, de AI-verordening en mondiaal bestuur, en werk en ongelijkheid. Groepen spreken met hun A-AI2-coach af welke maatregelen ze kunnen inbouwen.
+Groepen vertalen hun top 5 risico's naar toetsbare eisen en maatregelen met een eigenaar, en ontwerpen menselijke controle, een bezwaarroute en de rolverdeling (RACI). Kennispakket 2 behandelt governance en leveranciers (kaderclip D: AIGP), menselijke controle, bezwaar en transparantie, ISO/IEC 42001 (kaderclip E), en als verdieping bij college 3: macht, governance en regels, AI in domeinen met hoog risico, en professioneel handelen. Groepen spreken met hun A-AI2-coach af welke maatregelen ze kunnen inbouwen.
 
 ## College 3. Van analyse naar verantwoord ontwerp (25 februari)
 
 | Tijd | Onderdeel |
 | --- | --- |
-| 0:00 tot 0:25 | Feedback op Assessment 1: wat goed ging, wat beter moet, en per groep de belangrijkste actiepunten |
-| 0:25 tot 0:55 | Minicollege als verdieping op college 2: veiligheid in het ontwerp (het getal, de bijwerking, de stopknop) en agents; macht en regelgeving; werk in het ontwerp; professionele praktijk (beslissen, aankaarten, ethische cultuur) |
-| 0:55 tot 1:05 | Pauze |
-| 1:05 tot 2:20 | Design Review: elke groep presenteert de maatregelen in hoogstens 8 dia's, met vragen van panel en peers |
-| 2:20 tot 2:50 | Groepen verwerken de feedback en maken een plan naar Assessment 2; monitoring en stopcriterium met de cyclus van ISO/IEC 42001 (kaderclip E) |
-| 2:50 tot 3:00 | Uitleg reflectie en Assessment 2, exit ticket |
+| 0:00 tot 0:18 | Feedback op Assessment 1: de stemming van college 1 opnieuw, wat goed ging en wat beter moet, de redeneerketen, verwerkingslijst starten |
+| 0:18 tot 0:50 | Macht, governance en regels: begrippen en herkomst (tot de UNESCO AI Readiness Assessment in Suriname), het concentratieprobleem (praatplaat: waarden in vier stappen), winst en de race (Bard), open of gesloten, vier reguleringsmodellen (praatplaat), de VS, de EU, China en Suriname, handhaving (uitleg, aansprakelijkheid, audits), mondiaal bestuur en het democratisch tekort, twee stellingen uit de les |
+| 0:50 tot 1:10 | AI in domeinen met hoog risico: zelfde techniek, ander risico (praatplaat, met Safe City en agents), zorg (zorgalgoritme in de VS, sepsismodel, het digitale patiëntdossier in Suriname), politie en rechtspraak (PredPol, het EU-verbod, Safe City), sociale media (Myanmar, deepfakes rond de Surinaamse verkiezingen, Character.AI); werkblok: één eis of maatregel erbij |
+| 1:10 tot 1:20 | Pauze |
+| 1:20 tot 2:30 | Design Review: elke groep presenteert de maatregelen in hoogstens 8 dia's, met vragen van panel en peers |
+| 2:30 tot 2:49 | Professioneel handelen: waarom het misgaat (praatplaat), een ethisch besluit in zes stappen, iets aankaarten, klokkenluiden en morele moed (Haugen, Right to Warn, de Hakrinbank), een ethische cultuur, een AI-richtlijn in zes onderdelen (praatplaat), twee stellingen en de slotvraag uit de les |
+| 2:49 tot 3:00 | Feedback verwerken, plan naar Assessment 2 (met H8: monitoring, incidentroute en stopcriterium), exit ticket |
 
 ## Blok 3. Verantwoorden (26 februari tot en met 11 maart)
 

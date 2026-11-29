@@ -199,7 +199,8 @@ De omvang is bewust begrensd: de nulmeting scoort alle 11 domeinen kort en werkt
 ### College 3 · Van analyse naar verantwoord ontwerp (donderdag 25 februari)
 
 - Feedback op Assessment 1: de meest voorkomende sterke punten en verbeterpunten, en per groep de belangrijkste actiepunten.
-- Minicollege over wat er bij ontwerp en inzet op het spel staat: veiligheid en agents die doen wat je vraagt maar niet wat je bedoelt, macht en regelgeving, werk en ongelijkheid, en professionele praktijk: hoe je een ethisch besluit neemt, wanneer je iets aankaart, en hoe een organisatie een ethische cultuur bouwt.
+- Twee minicolleges vóór de Design Review: macht, governance en regels (wie bouwt AI, wiens waarden winnen, vier manieren om te reguleren, de VS, de EU, China en Suriname), en AI in domeinen met hoog risico (zorg, politie en rechtspraak, sociale media).
+- Na de Design Review: professioneel handelen. Hoe je onder druk een ethisch besluit neemt, iets aankaart, wanneer klokkenluiden aan de orde is, hoe een organisatie een ethische cultuur bouwt, en wat er in een AI-richtlijn hoort.
 - Design Review: elke groep presenteert de maatregelen in hoogstens 8 dia's aan een panel en de andere groepen. De vragen: is elk groot risico gekoppeld aan een maatregel, kan een mens echt ingrijpen, kan een getroffene bezwaar maken, heeft elke maatregel een eigenaar?
 - Je verwerkt de feedback met je groep en maakt een plan naar Assessment 2: monitoring, stopcriterium en beslismemo.
 

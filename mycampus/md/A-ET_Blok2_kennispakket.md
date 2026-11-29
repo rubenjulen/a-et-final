@@ -60,7 +60,7 @@ Je bepaalt zelf je tempo, zolang je de deadlines haalt. Deze route werkt goed.
 
 **24 en 25 februari: kennischeck 2 en college 3.**
 
-1. Bekijk kaderclip E en lees het deel over ISO/IEC 42001.
+1. Bekijk kaderclip E en lees het deel over ISO/IEC 42001. Lees ook de drie delen "Verdieping bij college 3": macht en regels, domeinen met hoog risico, en professioneel handelen.
 2. Maak kennischeck 2, vóór woensdag 24 februari, 23:59.
 3. Volg college 3 en presenteer in de Design Review. Noteer de feedback van het panel meteen in de verwerkingslijst.
 
@@ -307,6 +307,101 @@ Deze vindplaatsen gebruik je als je in je rapport naar een kader verwijst, bijvo
 | Audit en managementreview | ISO/IEC 42001:2023, clausule 9.2 en 9.3 |
 | Transparantie, verantwoording, bias en privacy | IEEE CertifAIEd, de vier ontologieën |
 | Governance bij ontwikkeling en gebruik | IAPP, AIGP Body of Knowledge |
+
+### Verdieping bij college 3: macht, governance en regels
+
+Wie bepaalt hoe AI wordt gemaakt en ingezet, en wiens waarden winnen? Dat is de vraag achter dit deel. Je hebt het nodig voor de leverancierscheck (H6), voor jullie beleidsregel (H7) en voor college 3.
+
+| Begrip | Wat het is |
+| --- | --- |
+| AI-governance | Het geheel van regels, rollen, processen en toezicht dat bepaalt hoe AI wordt gemaakt en ingezet, en wie daarover beslist. |
+| Regulering (hard law) | Bindende regels van een overheid, met een toezichthouder en sancties. Voorbeeld: de AI-verordening van de EU. |
+| Soft law | Principes en aanbevelingen zonder sanctie, zoals de UNESCO-aanbeveling (2021) en de OECD AI Principles (2019, herzien 2024). Ze sturen, maar dwingen niet af. |
+| Zelfregulering | Bedrijven stellen hun eigen normen, ethische commissies en toezeggingen op, en controleren zichzelf. |
+| Machtsconcentratie | Een handvol bedrijven, vooral in de VS en China, heeft de data, rekenkracht en het talent om de grote modellen te maken. |
+| Democratisch tekort | Beslissingen over AI worden genomen zonder dat de mensen die het raakt, kunnen meepraten. |
+
+**Waar komt het vandaan?** AI-governance is jong. Rond 2016 en 2017 waren er vooral beloftes van bedrijven: de Partnership on AI (2016) en de Asilomar-principes (2017). Daarna kwamen de principes van landen: de OECD (2019), de ethische richtsnoeren van de EU (2019) en de UNESCO-aanbeveling (2021), waar ook Suriname mee instemde. Nu komen de wetten: de AI-verordening van de EU (2024) en het AI-verdrag van de Raad van Europa (2024). In 2025 besloot de VN tot een wetenschappelijk panel en een mondiale dialoog over AI. Suriname staat aan het begin: een Nationale Digitale Strategie 2023–2030, een ontwerpwet voor privacy die al sinds 2021 bij De Nationale Assemblée ligt, en sinds augustus 2026 de UNESCO AI Readiness Assessment, de basis voor een nationale AI-strategie. In juli 2026 steunde de ICT-raad van CARICOM een Caribische AI-routekaart van UNESCO.
+
+**Wie bouwt AI, en wiens waarden zitten erin?** De grote modellen komen van een handvol bedrijven in de VS (OpenAI, Google, Meta, Anthropic, Microsoft, Amazon) en China (Baidu, Alibaba, Tencent, DeepSeek). Hun waarden gaan op vier plekken het systeem in:
+
+1. **Probleem:** wat wordt er gebouwd, en wat niet?
+2. **Ontwerp:** wat telt als succes, en welke risico's tellen mee?
+3. **Data:** wie is zichtbaar in de data, en wie ontbreekt?
+4. **Inzet:** wie krijgt de nuttige AI, en wie de bewakende? En tegen welke prijs en voorwaarden?
+
+Voorbeeld: een systeem voor voorspellend politiewerk. Probleem: misdaad betekent meer politie. Ontwerp: succes is meer aanhoudingen. Data: oude arrestaties, die laten zien waar vroeger werd gesurveilleerd. Inzet: in arme wijken wel, bij fraude op kantoor niet. Zo versterkt het systeem bestaande ongelijkheid, terwijl het objectief lijkt. Wie in Suriname een model van zo'n bedrijf gebruikt, neemt die keuzes mee.
+
+**Winst, de race en het publiek belang.** Bedrijven willen winst maken, en daar is niets mis mee. Het risico zit in de race. Toen ChatGPT in november 2022 verscheen, versnelden concurrenten. In februari 2023 bevatte de reclame voor Googles chatbot Bard een fout over een ruimtetelescoop; de beurswaarde van Alphabet daalde die dag met ongeveer 100 miljard dollar. Wie langer test, verliest de markt: zo wordt veiligheid een concurrentienadeel, en ontstaat een race naar beneden. Publieke alternatieven bestaan: non-profits zoals het Allen Institute for AI (dat open modellen deelt met de trainingsdata), universiteiten, de overheid, en coöperaties. Maar geld, rekenkracht en talent zitten vooral bij de bedrijven.
+
+**Open of gesloten?** Moeten krachtige modellen openbaar zijn? Vóór: toegang voor iedereen, onafhankelijke controle, concurrentie in plaats van monopolie. Tegen: misbruik, je kunt een model niet terughalen, en wie het best kan profiteren, zijn vaak de technisch sterksten, ook criminelen. Meta (Llama), DeepSeek (R1, januari 2025) en OpenAI (gpt-oss, augustus 2025) brachten modellen met open gewichten uit; de nieuwste modellen van OpenAI, Anthropic en Google zijn gesloten. Let op: open gewichten is nog geen open source, want de trainingsdata blijven vaak geheim. Voor jullie partner is het een ontwerpkeuze: een open model op een eigen server houdt gegevens binnen, maar dan regel je zelf beveiliging en updates; een gesloten model in de cloud is makkelijker, maar gegevens gaan naar buiten. Dat hoort in de leverancierscheck.
+
+**Vier manieren om AI te reguleren.** Waarom reguleren? Bedrijven dragen niet de volle kosten van schade; gebruikers weten minder dan de maker; een gebruiker kan niet onderhandelen met een platform; en concurrentie ondermijnt veiligheid.
+
+| Model | Wat het is | Sterk | Zwak | Voorbeeld |
+| --- | --- | --- | --- | --- |
+| Zelfregulering | De sector maakt eigen normen en ethische commissies | Snel, flexibel, veel kennis | De slager keurt zijn eigen vlees; weinig handhaving | Google hief zijn externe ethische raad in 2019 na negen dagen op |
+| Per sector | Bestaande toezichthouders nemen AI mee in hun domein | Kennis van het domein, snel | Versnipperd; gaten tussen sectoren | De FDA in de VS voor medische AI; in Suriname de Centrale Bank voor banken |
+| Horizontaal | Eén AI-wet voor alle sectoren, met regels naar risico | Volledig, duidelijke regels | Kan remmen; loopt achter de techniek aan | De AI-verordening (kaderclip C) |
+| Adaptief | Testen in een proeftuin (sandbox) onder toezicht, en bijsturen | Leert van de praktijk | Kost veel; grote bedrijven profiteren meer | Elk EU-land krijgt minstens één AI-proeftuin (na uitstel uiterlijk augustus 2027) |
+
+**Drie wegen, en Suriname.** De VS kiest voor innovatie eerst: er is geen federale AI-wet, het decreet over veilige AI werd in januari 2025 ingetrokken, en in juli 2025 volgde een AI Action Plan. De EU kiest voor voorzorg: de AI-verordening geldt sinds augustus 2024 in fasen; de verboden gelden sinds februari 2025, de regels voor hoog risico na uitstel vanaf december 2027. China kiest voor controle door de staat: regels voor generatieve AI sinds augustus 2023 en een labelplicht voor AI-inhoud sinds september 2025. Suriname heeft nog geen AI-wet en nog geen privacywet in werking. Een Surinaams bedrijf dat een Amerikaans model gebruikt, volgt dus vooral de keuzes en voorwaarden van de leverancier. Daarom is jullie eigen beleidsregel zo belangrijk: zolang er geen wet is, is dat de regel.
+
+**Handhaving: drie lastige vragen.**
+
+- **Uitleggen.** Moet een bedrijf uitleggen hoe het systeem beslist? Ja, voor verantwoording en om bias te vinden. Nee, zeggen bedrijven: bedrijfsgeheimen, soms technisch onmogelijk, en wie het weet, kan het systeem bespelen. De AI-verordening kiest een middenweg: uitleg aan wie het raakt, documentatie voor de toezichthouder.
+- **Aansprakelijkheid.** Wie betaalt als AI schade doet: de maker, de gebruiker, beiden naar zeggenschap, of altijd de maker? In de EU geldt de productaansprakelijkheid sinds de richtlijn van 2024 ook voor software, dus ook voor AI. En uit college 2: Air Canada moest betalen voor wat zijn chatbot beloofde.
+- **Vooraf testen en audits.** AI goedkeuren zoals een medicijn is lastig: er zijn oneindig veel mogelijke invoeren, de context bepaalt het risico, en gedrag verandert na livegang. Audits door derden helpen, maar wie controleert de controleur, en tegen welke norm? Daarom heb je na livegang monitoring en een stopcriterium nodig (H8).
+
+**Mondiaal bestuur en het democratisch tekort.** AI wordt wereldwijd gebruikt, maar de regels zijn nationaal. Bedrijven kunnen verhuizen naar lichtere regels, landen concurreren om investeringen, en de VS en China werken weinig samen. De afspraken die er zijn, zijn vooral niet-bindend: OECD, UNESCO, de VN-dialoog en de AI-topen van Bletchley (2023), Seoul (2024), Parijs (2025) en New Delhi (2026). Voorstellen zijn een internationaal AI-agentschap zoals het IAEA voor kernenergie (maar wie heeft dan de macht?) en een verdrag met minimumnormen (maar hoe controleer je het?). Daarnaast is er het democratisch tekort: AI is complex, dus beslissen ingenieurs, bestuurders en toezichthouders, en wie het raakt, zit zelden aan tafel. Voorstellen zijn burgerpanels (in België gaven in 2024 zestig gelote burgers advies over AI), inspraak vóór livegang, en gebruikersraden en werknemers met echte invloed. In jullie eigen ontwerp is de vraag kleiner: wie van de getroffenen praat mee? Denk aan K2 en de bezwaarroute.
+
+### Verdieping bij college 3: AI in domeinen met hoog risico
+
+**Het risico zit in de context, niet in de techniek.** Gezichtsherkenning om je telefoon te ontgrendelen is laag risico. Camera's in de openbare ruimte, zoals Safe City, zijn een middel tot hoog risico. Gezichtsherkenning om in een vliegtuig te stappen is hoog risico; bij een militaire aanval is het extreem. Bij aanbevelingen geldt hetzelfde: een film voor vanavond of een medische behandeling. Zes factoren verhogen het risico: de schade is niet terug te draaien; het raakt veel mensen; niemand ziet hoe het beslist; geen mens kijkt mee; wie het raakt, heeft weinig macht; en het systeem handelt zelf (een agent). Stel steeds vier vragen: wie profiteert, wie kan schade lijden, wat als het misgaat, en wie draagt dan het risico? Zo doet de AI-verordening het ook: hoog risico hangt aan de toepassing (bijlage III), niet aan de techniek.
+
+**Zorg: als een fout je gezondheid kost.** Vier spanningen:
+
+- **Nauwkeurig, maar niet voor iedereen.** Veel medische data bevatten te weinig vrouwen, mensen van kleur en mensen met weinig geld. In de VS mat een veelgebruikt algoritme zorgbehoefte aan zorgkosten. Omdat er aan zwarte patiënten minder werd uitgegeven, leken ze gezonder dan ze waren. Zonder die vertekening zou het aandeel zwarte patiënten in het programma voor extra zorg stijgen van 17,7% naar 46,5% (Obermeyer e.a., Science, 2019). Dit is de proxy uit college 2.
+- **Wie is verantwoordelijk?** De arts, het ziekenhuis, de leverancier of de toezichthouder? Bij een verkeerde diagnose wijst iedereen naar een ander.
+- **Uitleg of prestaties?** De beste modellen zijn vaak het minst uitlegbaar. Een sepsismodel dat in honderden Amerikaanse ziekenhuizen werd gebruikt, miste in een onafhankelijke test 67% van de patiënten met sepsis (Wong e.a., JAMA Internal Medicine, 2021).
+- **Toestemming voor data.** Wie een model traint, heeft duizenden patiëntdossiers nodig. In Suriname stappen het AZP en de RGD over op het elektronisch patiëntdossier: "één patiënt, één dossier". Mag dat later een model trainen? Er is nog geen privacywet.
+
+De vraag uit de les: *een AI-systeem vindt 10% meer kanker, maar werkt 15% slechter voor één minderheidsgroep. Moet het worden ingezet?*
+
+**Politie en rechtspraak: als een fout je vrijheid kost.** Een model dat leert van oude politiecijfers, stuurt meer patrouilles naar dezelfde wijken. Dat geeft meer registraties, en dus nog meer patrouilles: een feedbacklus. Los Angeles stopte in 2020 met het voorspellingsprogramma PredPol; in een Amerikaanse stad bleek in 2023 minder dan een half procent van de voorspellingen te kloppen (The Markup). Wie door een risicoscore geen borgtocht krijgt, moet die kunnen aanvechten; bij een black box kan dat niet (Loomis, college 1). En gezichtsherkenning maakt meer fouten bij mensen met een donkere huid (Robert Williams, college 1). In de EU is het sinds februari 2025 verboden om te voorspellen of iemand een strafbaar feit pleegt, alleen op basis van een profiel of persoonlijkheid. In Suriname herkennen de nieuwe camera's van Safe City volgens minister Monorath kentekens, voertuigen en gezichten (Waterkant, 5 juli 2026). Welke regels gelden voor die beelden? De vraag uit de les: *moet voorspellend politiewerk helemaal verboden worden, of gereguleerd en verbeterd?*
+
+**Sociale media: als een fout een samenleving raakt.** Een tijdlijn die stuurt op betrokkenheid, toont wat de meeste reacties oplevert, en boze, polariserende berichten winnen. In Myanmar verspreidde haat tegen de Rohingya zich via Facebook; VN-onderzoekers noemden de rol van sociale media bepalend, en volgens Amnesty International (2022) versterkten de algoritmes de haat. Deepfakes ondermijnen het vertrouwen: in april 2025 deed Ingrid Bouterse aangifte om een AI-video met haar nagemaakte stem, zes weken voor de verkiezingen. Moderatie is zelden neutraal: in 2024 schreef de Surinaamse regering Meta aan over massale meldaanvallen op Facebookpagina's van mediahuizen. En chatbots die je willen vasthouden, raken de mentale gezondheid: in de VS klaagde een moeder in 2024 Character.AI aan na de dood van haar zoon van 14; in 2026 schikten de bedrijven. De vraag uit de les: *moet AI-moderatie wereldwijd hetzelfde zijn, of per land en cultuur verschillen?*
+
+### Verdieping bij college 3: professioneel handelen
+
+**Waarom het misgaat: zelden kwade wil, vaak druk.** Ethische fouten komen meestal door tijdsdruk, door prikkels (een bonus die aan groei hangt), door vage verantwoordelijkheid en door groepsdenken. Je herkent het aan zinnen als "Dat lossen we later wel op", "Het is niet verboden", "We moeten de deadline halen" en "De concurrent doet het ook". Typische AI-dilemma's: een model met bekende bias toch uitrollen, eerlijkheidscijfers niet laten zien, lanceren zonder genoeg testen, data van twijfelachtige herkomst gebruiken, of de AI-melding weghalen.
+
+**Een ethisch besluit in zes stappen.** (1) Beschrijf het probleem scherp: wat bouwen we, wat kan misgaan, en voor wie? (2) Breng de betrokkenen in kaart, ook wie het niet gebruikt maar het wel raakt. (3) Kijk door meer lenzen: gevolgen, plichten, rechtvaardigheid, deugd, zorg. Botsen ze, dan zit daar de spanning. (4) Weeg de ernst: is de schade terug te draaien, eenmalig of systematisch, en groeit ze mee? (5) Ken de wet en de regels: de wet is de ondergrens, niet de lat. (6) Besluit en leg vast: wat kies je, welke maatregel, en wie keurde het goed? Vastleggen beschermt de organisatie, en jou. Dit is het dilemma-canvas in het klein.
+
+**Iets aankaarten.** Wees strategisch, niet emotioneel. Vraag schriftelijk door. Maak er een bedrijfsrisico van: reputatie, boetes, klanten die weggaan. Leg je bezwaar vast. Escaleer stap voor stap: eerst je leidinggevende, dan een integriteitsmeldpunt, de compliance officer of een vertrouwenspersoon, dan de juridische afdeling. Pas als binnen niets werkt en de schade groot is, ga je naar buiten: een toezichthouder of de pers. De incidentroute in H8 is deze ladder, maar dan vooraf afgesproken.
+
+**Klokkenluiden en morele moed.** Mensen zwijgen uit angst voor wraak of ontslag, om niet buitengesloten te worden, om hun inkomen, uit loyaliteit, of omdat ze denken dat het toch niets verandert. Dat is begrijpelijk. Wie wel spreekt, verzamelt eerst bewijs, vraagt vertrouwelijk juridisch advies, kent zijn bescherming en begint intern. Voorbeelden: Frances Haugen deelde in 2021 interne documenten van Facebook en getuigde voor de Amerikaanse Senaat; in juni 2024 vroegen (oud-)medewerkers van OpenAI en Google DeepMind in een open brief om een recht om te waarschuwen. In de EU beschermt de Klokkenluidersrichtlijn ook wie overtredingen van de AI-verordening meldt. Suriname heeft geen algemene klokkenluiderswet; de Anti-corruptiewet (2017) beschermt vooral melders bij de overheid. Toch beschermde de rechter in 2025 een klokkenluider van de Hakrinbank. Morele moed is handelen ondanks het risico: strategisch en realistisch, niet roekeloos.
+
+**Een ethische cultuur begint bovenaan.** Vier bouwstenen: voorbeeldgedrag van de leiding; prikkels die niet alleen snelheid en omzet belonen, maar ook minder risico en naleving; psychologische veiligheid, zodat mensen zorgen en fouten kunnen melden zonder straf (Edmondson, 1999); en toezicht dat is ingebouwd, zoals een AI-reviewboard, audits en biastests.
+
+**Een AI-richtlijn in zes onderdelen.** Een goede AI-richtlijn, bij jullie de beleidsregel, regelt: (1) de reikwijdte: welke systemen, wat is verboden, wat vraagt goedkeuring; (2) transparantie: AI-melding, wie recht heeft op uitleg; (3) data: bronnen, toestemming, biascontrole; (4) menselijk toezicht: wanneer verplicht, naar wie je escaleert, wie mag overrulen; (5) verantwoording: wie tekent, wie controleert, wie is eigenaar van fouten; (6) incidenten: melden, onderzoeken, communiceren. Onderdeel 6 werk je in blok 3 uit in H8.
+
+**Praktijkvoorbeelden bij college 3.**
+
+| Casus | Wat er gebeurde | Bron |
+| --- | --- | --- |
+| UNESCO AI Readiness Assessment, Suriname | Startbijeenkomst 27 augustus 2026 met 106 deelnemers uit 67 instellingen; basis voor een nationale AI-strategie | [unesco.org](https://www.unesco.org/en/articles/suriname-advances-responsible-ai-governance-unescos-ram-20) |
+| Eerste Suriname AI Summit | Minister: menselijk toezicht, privacy en rechtsbescherming centraal | [Dagblad Suriname, 27 oktober 2026](https://www.dbsuriname.com/2026/10/27/minister-baasaron-opent-eerste-suriname-ai-summit/) |
+| Google Bard | Fout in de reclame; ongeveer 100 miljard dollar beurswaarde weg op één dag | [NPR, 9 februari 2023](https://www.npr.org/2023/02/09/1155650909/google-chatbot--error-bard-shares) |
+| AI-verordening | Risicoklassen, verboden praktijken en proeftuinen | [EUR-Lex, Verordening (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) |
+| Zorgalgoritme in de VS | Zorgkosten als maat voor zorgbehoefte benadeelde zwarte patiënten | [Science, 2019](https://www.science.org/doi/10.1126/science.aax2342) |
+| Digitaal patiëntdossier, Suriname | "Eén patiënt, één dossier" bij AZP en RGD | [Suriname Herald, 24 oktober 2026](https://www.srherald.com/suriname/2026/10/24/suriname-wil-af-van-papieren-patientendossiers-een-digitaal-dossier-voor-iedere-patient/) |
+| PredPol | Minder dan een half procent van de voorspellingen klopte | [The Markup, 2 oktober 2023](https://themarkup.org/prediction-bias/2023/10/02/predictive-policing-software-terrible-at-predicting-crimes) |
+| Safe City, Suriname | Camera's met kenteken-, voertuig- en gezichtsherkenning | [Waterkant, 5 juli 2026](https://www.waterkant.net/suriname/2026/07/05/monorath-onze-safe-city-cameras-functioneren-wel/) |
+| Myanmar en Facebook | Algoritmes versterkten de haat tegen de Rohingya | [Amnesty International, 29 september 2022](https://www.amnesty.org/en/documents/ASA16/5933/2022/en/) |
+| AI-video Ingrid Bouterse | Aangifte om een gemanipuleerde video, zes weken voor de verkiezingen | [Suriname Herald, 10 april 2025](https://srherald.com/suriname/2025/04/10/ingrid-bouterse-doet-aangifte-wegens-gemanipuleerde-ai-video) |
+| A Right to Warn | Open brief van (oud-)medewerkers van OpenAI en Google DeepMind | [righttowarn.ai, 4 juni 2024](https://righttowarn.ai/) |
+| Klokkenluider Hakrinbank | De rechter beschermt een klokkenluider, ook zonder klokkenluiderswet | [De West, 18 juli 2025](https://dagbladdewest.com/2025/07/18/hakrinbank-klokkenluider-beschermd-door-rechter/) |
 
 ## Kerncasus: de toeslagenaffaire, verder dan het model
 
@@ -766,9 +861,19 @@ College 3 is het laatste college van de module. Het opent met de feedback op Ass
 Donderdag 25 februari, [tijd], lokaal [lokaal]. Drie uur. **Neem mee:** je laptop met het werkboek, de feedback op Assessment 1, jullie verwerkingslijst en de dia's.
 
 - **Feedback op Assessment 1.** De docent bespreekt de meest voorkomende sterke punten en verbeterpunten, en per groep de belangrijkste actiepunten.
-- **Minicollege: wat staat er bij ontwerp en inzet op het spel?** Veiligheid, en agents die doen wat je vraagt maar niet wat je bedoelt. Macht en regelgeving. Werk en ongelijkheid. En professionele praktijk: hoe je een ethisch besluit neemt, wanneer je iets aankaart, en hoe een organisatie een ethische cultuur bouwt.
+- **Macht en regels.** Wie bouwt AI, en wiens waarden zitten erin? Winst en de race, open of gesloten, vier manieren om AI te reguleren, de VS, de EU, China en Suriname, handhaving, mondiaal bestuur en het democratisch tekort.
+- **AI in domeinen met hoog risico.** Waarom hetzelfde systeem in de zorg, bij politie en rechtspraak of op sociale media een ander risico heeft. Daarna voeg je één eis of maatregel toe aan jullie ontwerp.
 - **Design Review.** Elke groep presenteert de maatregelen in hoogstens 8 dia's aan een panel en de andere groepen.
+- **Professioneel handelen.** Hoe je onder druk een ethisch besluit neemt, iets aankaart, wanneer klokkenluiden aan de orde is, hoe een organisatie een ethische cultuur bouwt, en wat er in een AI-richtlijn hoort.
 - **Feedback verwerken en een plan naar Assessment 2.** Je verwerkt de feedback met je groep, en maakt een plan voor monitoring, stopcriterium en beslismemo.
+
+Lees vooraf de drie delen "Verdieping bij college 3" in De kern. In het college stel je je standpunt bij deze stellingen uit de les; gebruik ze ook om te oefenen voor je reflectie:
+
+- *"Liever te veel regels die nuttige AI vertragen, dan te weinig regels die schadelijke AI doorlaten."*
+- *"AI-bedrijven zijn te machtig geworden: ze moeten veel strenger worden gereguleerd."*
+- *"Een ethisch bezwaar maak je het sterkst als bedrijfsrisico, niet als moreel bezwaar."*
+- *"Wie een ethisch probleem ziet en zwijgt, is medeverantwoordelijk."*
+- De vragen uit de les: wie moet bepalen hoe AI wordt gemaakt en ingezet (ingenieurs, bedrijven, overheden of burgers), en waarom? Hoe zeker moet je zijn van een risico voordat je gaat reguleren? Kunnen mensen zonder technische kennis zinvol meebeslissen? Moet AI-moderatie wereldwijd hetzelfde zijn? En: wat doe jij als eerlijkheid botst met winst, druk of macht?
 
 De volgorde van presenteren staat uiterlijk woensdag 24 februari op MyCampus. Iedereen blijft het hele college: je leert veel van de vragen aan andere groepen. Vul na afloop het exit ticket in bij **ICT A-ET Exit ticket college 3**.
 

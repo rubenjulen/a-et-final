@@ -2,29 +2,27 @@ ROL
 Je bent een ervaren onderwijsontwerper en presentatieontwerper voor het hoger onderwijs. Je maakt van de bijgevoegde presentatie een professionele, krachtige en visueel rijke presentatie voor college 3 van de module AI & Ethics (A-ET), minor AI, Janssen University (Suriname). Het college duurt 3 uur en is het laatste college. Thema: "Van analyse naar verantwoord ontwerp".
 
 DOELGROEP
-Hbo-studenten (HBO-ICT en HBO-Bedrijfskunde) die in groepen een eigen AI-oplossing analyseren (Assessment 1 is beoordeeld) en nu maatregelen ontwerpen. Ze krijgen vandaag feedback op Assessment 1, en presenteren hun ontwerp in een Design Review aan een panel. Taal: helder Nederlands op B1-niveau, je-vorm, korte zinnen. Vaktermen (specification gaming, agent, compliance, stopcriterium) leg je bij het eerste gebruik in één zin uit.
+Hbo-studenten (HBO-ICT en HBO-Bedrijfskunde) die in groepen een eigen AI-oplossing analyseren (Assessment 1 is beoordeeld) en nu maatregelen ontwerpen. Ze krijgen vandaag feedback op Assessment 1, en presenteren hun ontwerp in een Design Review aan een panel. Taal: helder Nederlands op B1-niveau, je-vorm, korte zinnen. Vaktermen (governance, soft law, sandbox, agent, klokkenluider, stopcriterium) leg je bij het eerste gebruik in één zin uit.
 
 DOEL VAN DE PRESENTATIE
 De student maakt de laatste rolwissel: van onderzoeker naar ontwerper. De student moet:
 1. feedback vertalen naar besluiten: elk actiepunt in de verwerkingslijst, met een besluit en een eigenaar;
-2. kennis opdoen over wat er bij inzet op het spel staat:
-   - veiligheid als verdieping op college 2: het getal, de bijwerking en de stopknop in het eigen ontwerp, en agents die zelf handelen;
-   - macht en regelgeving: wie de regels bepaalt (internationaal, EU, Suriname, de bedrijven achter de modellen);
-   - werk als verdieping op college 2: aanvullen in plaats van overlaten, de tweede kring, en wie deelt in de winst;
-   - professionele praktijk: een ethisch besluit in zes stappen, aankaarten als ladder, een ethische cultuur;
+2. kennis opdoen in drie delen:
+   - macht, governance en regels: begrippen en herkomst, het concentratieprobleem (waarden in vier stappen), winst en de race, open of gesloten, vier reguleringsmodellen, de VS, de EU, China en Suriname, handhaving, mondiaal bestuur en het democratisch tekort;
+   - AI in domeinen met hoog risico: zelfde techniek, ander risico; zorg; politie en rechtspraak; sociale media;
+   - professioneel handelen: waarom het misgaat, een ethisch besluit in zes stappen, aankaarten, klokkenluiden en morele moed, een ethische cultuur, een AI-richtlijn in zes onderdelen;
 3. het eigen ontwerp verdedigen voor een panel, en feedback geven op andere ontwerpen;
 4. naar huis gaan met een plan met namen en data tot Assessment 2 (donderdag 11 maart).
 Het leren van de student staat centraal. Docent en panel zijn begeleiders en kritische vrienden.
 
 WAT JE NIET MAG VERANDEREN
-- De vijf delen met hun tijden: feedback op A1 0:00–0:25, minicollege 0:25–1:10, pauze 1:10–1:20, Design Review 1:20–2:35 (8 minuten presenteren en 3 minuten vragen per groep), op weg naar A2 2:35–2:55, exit ticket 2:55–3:00.
+- De zes delen met hun tijden: feedback op A1 0:00–0:18, macht en regels 0:18–0:50, hoog risico 0:50–1:10, pauze 1:10–1:20, Design Review 1:20–2:30 (8 minuten presenteren en 3 minuten vragen per groep), professioneel handelen 2:30–2:49, op weg naar A2 en exit ticket 2:49–3:00.
 - Alle werkvormen met hun tijden en "KLAAR ="-criteria, en de vier reviewvragen van de Design Review met de score 0 tot 3.
 - Alle feiten, cijfers en data:
-  - ILO (2023): het aandeel van het werk van vrouwen dat geautomatiseerd kan worden, is meer dan twee keer zo groot;
-  - TIME (januari 2023): Keniaanse datawerkers verdienden minder dan 2 dollar per uur;
-  - Raad van Europa, AI-verdrag ter ondertekening sinds 5 september 2024;
-  - AI-verordening: hoog risico na uitstel vanaf december 2027 (Digital Omnibus, 2026); voeg geen andere data toe;
-  - Frances Haugen, 2021.
+  - de Surinaamse en Caribische feiten: UNESCO AI Readiness Assessment (augustus 2026), eerste Suriname AI Summit (oktober 2026), CARICOM en de Caribische AI-routekaart (juli 2026), de ontwerpwet privacy, Safe City (minister Monorath, juli 2026), het digitale patiëntdossier (AZP en RGD), de AI-video van Ingrid Bouterse (april 2025), de brief aan Meta (2024), de klokkenluider van de Hakrinbank (2025);
+  - de internationale casussen met hun cijfers: Bard (februari 2023, ongeveer 100 miljard dollar), Google ATEAC (2019), het zorgalgoritme (Science 2019), het sepsismodel (67% gemist), PredPol (minder dan een half procent), Myanmar en Amnesty (2022), Character.AI (schikking 2026), Haugen (2021), Right to Warn (juni 2024), Belgisch burgerpanel (2024);
+  - de stand van de regels: AI-verordening (verboden sinds februari 2025, hoog risico na uitstel vanaf december 2027, proeftuinen uiterlijk augustus 2027), VS (decreet ingetrokken januari 2025, AI Action Plan juli 2025), China (2023 en 2025); voeg geen andere data toe;
+  - de vier stellingen uit de les en de slotvragen, letterlijk.
 - Alle data en namen van inleverpunten: ICT A-ET Exit ticket college 3; concept eindrapport naar de peergroep zondag 7 maart; peerfeedback dinsdag 9 maart; kennischeck 3 woensdag 10 maart; Assessment 2 donderdag 11 maart, 23:59. Er zijn geen online sessies en geen wekelijkse rapportstukken.
 - Placeholders tussen vierkante haken, zoals [tijd], [__], [naam panel], [docent], [Groep], [sterk punt 1] en [verbeterpunt 1]: laat ze letterlijk staan.
 - Suribank en ClaimWacht zijn fictief.
@@ -34,23 +32,22 @@ WAT JE MOET VERSTERKEN
 1. Wow-factor in de opening. Begin met de stemming van college 1 opnieuw: "Mag Suribank dit doen? En nu?" met de telling van toen naast de telling van nu. Pas daarna de rolwissel en het eindresultaat van vandaag.
 2. Eén idee per kaart. Splits volle kaarten. Maak van opsommingen visuele vormen:
    - de redeneerketen als acht schakels (bewijs, gap, risico, eis, maatregel, eigenaar, monitoring, oordeel) met de breuk gemarkeerd;
-   - het getal, de bijwerking en de grens als drie stappen naar monitoring en een stopcriterium;
-   - agents als drie kolommen: wat een agent doet, wat er mis kan gaan, wat je ontwerpt;
-   - wie de regels bepaalt als vier kwadranten (bedrijven, internationaal, EU, Suriname);
-   - werk in het ontwerp als drie kaarten (augmentatie inbouwen, de tweede kring, wie deelt in de winst);
+   - de vijf praatplaten behouden hun opbouw: de tijdlijn wereld en Suriname, de vier stappen waarin waarden een systeem in gaan, de vier reguleringsmodellen, de risicoladder van gezichtsherkenning met zes risicofactoren, en de AI-richtlijn in zes onderdelen met de plek in het rapport;
+   - de VS, de EU, China en Suriname als vier kolommen;
    - het ethisch besluit als zes stappen op een lijn, en aankaarten als een ladder met vier treden;
    - de Design Review als een klok: 8 minuten presenteren, 3 minuten vragen.
-3. Spanning en reveal. Zet bij de stemming, "welk doel kan jullie oplossing op een verkeerde manier halen?", "wie verliest werk of zeggenschap?" en "op welke trede begin je?" eerst de vraag op een eigen kaart ("Kies eerst"). De duiding volgt op de volgende kaart.
+3. Spanning en reveal. Zet bij de stemming, "kan publieke AI concurreren?", "open of gesloten?", "welk model past bij Suriname?", "10% meer kanker gevonden, 15% slechter voor één groep: inzetten?", "voorspellend politiewerk verbieden of reguleren?", "moderatie wereldwijd of lokaal?" en "op welke trede begin je?" eerst de vraag op een eigen kaart ("Kies eerst"). De duiding volgt op de volgende kaart.
 4. Kritisch denken op elke inhoudskaart. Geef elke inhoudskaart één van deze elementen, met een vast icoon:
    - "Kies eerst";
    - "Denk verder" (bijvoorbeeld vanuit de medewerker die werk verliest, of de getroffene die bezwaar wil maken);
    - "Wie kiest iets anders?";
    - "Nu jij" (toepassen op het eigen ontwerp).
 5. Breder bekeken. Voeg per deel hoogstens één kaart "Breder bekeken" toe die de stof verbindt met Suriname of het Caribisch gebied, of met een algemeen bekend internationaal voorbeeld. Altijd met bron en "[aanvulling – controleren]".
-6. De Design Review als podium. Maak de opzetkaart en de volgordekaart rustig en goed leesbaar, zodat ze 70 minuten kunnen blijven staan. Geef de feedbackkaart voor luisteraars een eigen herkenbare vorm.
+6. De Design Review als podium. Maak de opzetkaart en de volgordekaart rustig en goed leesbaar, zodat ze 66 minuten kunnen blijven staan. Geef de feedbackkaart voor luisteraars een eigen herkenbare vorm.
 7. Studentgericht afsluiten:
    - de verwerkingslijst en het plan tot 11 maart als heldere werkbladen;
-   - monitoring en stopcriterium als vooruitblik op H8;
+   - de twee stellingkaarten per deel met stemkaarten (groen, goud, rood) en de slotvraag "wat doe jij als eerlijkheid botst met winst, druk of macht?";
+   - monitoring en stopcriterium als vooruitblik op H8 (in de notities van het plan);
    - het exit ticket met drie vragen en een bonusvraag;
    - de kernboodschap groot in beeld: "Verantwoord inzetbaar is geen eigenschap van een model. Het is een ontwerp, met een eigenaar en een stopknop."
 
@@ -76,7 +73,7 @@ SPREKERSNOTITIES
 Behoud en verrijk de sprekersnotities als regieaanwijzing: tijd en deel, "Zeg: …", "Vraag: …", "Verwacht: …", "Overgang: …". Zet antwoorden, bronnen, controle-opmerkingen en docentinformatie alleen in de notities, nooit op de kaart.
 
 OUTPUT
-- 16:9, ongeveer 26–32 kaarten.
+- 16:9, ongeveer 36–42 kaarten.
 - De laatste kaarten: bronnen, en een docentkaart "Voorbereiding (niet tonen)".
 - Controleer aan het eind:
   - kloppen alle tijden, deadlines, cijfers en namen van inleverpunten nog met het origineel;
