@@ -1,4 +1,5 @@
 # Windows-versie van build_package.sh: bouwt het MyCampus-uploadpakket in mycampus\upload.
+# Let op: PowerShell-variabelen zijn niet hoofdlettergevoelig; gebruik in lussen dus geen namen als $p, $d, $k of $n.
 # Kopieert alleen bestaande bestanden uit de repository; er wordt niets opnieuw gerenderd.
 # Gebruik (vanuit de map a-et-final, in PowerShell):
 #   powershell -ExecutionPolicy Bypass -File mycampus\tools\build_package.ps1
@@ -30,7 +31,7 @@ $B2 = Join-Path $U 'Blok2_Ontwerpen'
 $B3 = Join-Path $U 'Blok3_Verantwoorden'
 $D  = Join-Path $U '99_Docent_niet_uploaden'
 $K  = Join-Path $D 'Opnamekits'
-foreach ($d in @($A, $S, $N, $B0, $B1, $B2, $B3, $D, $K)) { New-Dir $d }
+foreach ($dir in @($A, $S, $N, $B0, $B1, $B2, $B3, $D, $K)) { New-Dir $dir }
 $I = Join-Path $OUT 'instrumenten'
 
 # 00_Algemeen
@@ -99,7 +100,7 @@ $clips = @(
     @('blok3\Kennisclip21_Monitoren_met_grenzen_en_acties', $B3, 'Kennisclip 21'),
     @('blok3\Kennisclip22_Het_beslismemo', $B3, 'Kennisclip 22')
 )
-foreach ($c in $clips) { Copy-To "$OUT\$($c[0])_Matilda.mp4" (Join-Path $c[1] "$P $($c[2]).mp4") }
+foreach ($clip in $clips) { Copy-To "$OUT\$($clip[0])_Matilda.mp4" (Join-Path $clip[1] "$P $($clip[2]).mp4") }
 
 # Practica als zip (binnen de zip blijven de originele namen)
 $practica = @(
@@ -108,15 +109,15 @@ $practica = @(
     @('week4\practicum4', $B1, 'Practicum 4'),
     @('week9\practicum5', $B3, 'Practicum 5')
 )
-foreach ($p in $practica) {
-    $src = Join-Path $OUT $p[0]
-    Compress-Archive -Path (Join-Path $src '*') -DestinationPath (Join-Path $p[1] "$P $($p[2]).zip") -Force
+foreach ($prac in $practica) {
+    $src = Join-Path $OUT $prac[0]
+    Compress-Archive -Path (Join-Path $src '*') -DestinationPath (Join-Path $prac[1] "$P $($prac[2]).zip") -Force
 }
 
 # 99_Docent_niet_uploaden
-foreach ($n in 1..3) { Copy-To "$PDF\docent\A-ET_College${n}_notities.pdf" "$D\$P College $n met notities.pdf" }
-foreach ($n in 1..3) { Copy-To "$HERE\decks\gamma\Gamma_prompt_college$n.txt" "$D\$P Gamma-prompt college $n.txt" }
-foreach ($f in @('DOCENT_Kennischecks_antwoorden_A-ET.pdf', 'DOCENT_Uploadlijst_MyCampus_A-ET.pdf', 'DOCENT_Practicum5_verwachte_uitkomsten.pdf')) { Copy-To "$PDF\$f" "$D\$f" }
+foreach ($num in 1..3) { Copy-To "$PDF\docent\A-ET_College${num}_notities.pdf" "$D\$P College $num met notities.pdf" }
+foreach ($num in 1..3) { Copy-To "$HERE\decks\gamma\Gamma_prompt_college$num.txt" "$D\$P Gamma-prompt college $num.txt" }
+foreach ($file in @('DOCENT_Kennischecks_antwoorden_A-ET.pdf', 'DOCENT_Uploadlijst_MyCampus_A-ET.pdf', 'DOCENT_Practicum5_verwachte_uitkomsten.pdf')) { Copy-To "$PDF\$file" "$D\$file" }
 Copy-To "$OUT\docent\$P Kennischecks invoer.xlsx" "$D\$P Kennischecks invoer.xlsx"
 Copy-To "$OUT\docent\$P Kennischecks GIFT.txt"    "$D\$P Kennischecks GIFT.txt"
 Get-ChildItem -LiteralPath (Join-Path $OUT 'feedback') -Filter '*.docx' | ForEach-Object { Copy-To $_.FullName (Join-Path $D $_.Name) }
@@ -132,7 +133,7 @@ $kits = @(
     @('Opnamekit_Week07_clips_18-20', 'Opnamekit Blok 2 clips 18-20'),
     @('Opnamekit_Week09_clips_21-22', 'Opnamekit Blok 3 clips 21-22')
 )
-foreach ($k in $kits) { Copy-To "$PDF\opnamekits\$($k[0]).pdf" (Join-Path $K "$P $($k[1]).pdf") }
+foreach ($kit in $kits) { Copy-To "$PDF\opnamekits\$($kit[0]).pdf" (Join-Path $K "$P $($kit[1]).pdf") }
 
 if ($Zip) {
     $z = Join-Path $HERE 'A-ET_MyCampus_pakket.zip'
