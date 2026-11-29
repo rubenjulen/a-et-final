@@ -66,7 +66,7 @@ D.frame('route', K('Lesroute') + H('Zes delen, elk met een opbrengst') + D.table
      ['3 · Bias en eerlijkheid', 'Wat is bias, waar ontstaat het, en wat is eerlijk?', 'Eén bias in jullie keten', '1:19–2:00'],
      ['4 · Black box', 'Wat is een black box, en wanneer moet je kunnen uitleggen?', 'Jullie oordeel over uitleg', '2:00–2:24'],
      ['5 · Jullie casus: K1', 'Wat onderzoeken jullie precies?', 'K1-canvas versie 1', '2:24–2:50'],
-     ['6 · Afsluiting', 'Hoe werk je tot college 2?', 'Exit ticket', '2:50–3:00']], 27, ['26%', '36%', '24%', '14%']),
+     ['6 · Afsluiting', 'Hoe werk je tot college 2?', 'Exit ticket', '2:50–3:00']], 21, ['26%', '36%', '24%', '14%']) + levenscyclus(1),
     '''[2 min · deel 1 · 0:05] Zeg: "Elk deel levert iets op dat je straks in K1, in je dilemma-canvas of in de kennischeck gebruikt. De balk rechtsboven laat zien waar we zijn." Overgang: "We beginnen niet met theorie, maar met een bank."''', part=1)
 
 D.frame('casus', H('Mag Suribank dit doen?') + G([
@@ -565,6 +565,9 @@ D.frame('bronnen-2', H('Bronnen (2/2)') + UL([
     'Suriname Herald (27 februari 2026) en Waterkant (5 juli 2026): Safe City.',
     'Suribank en de oefendataset suribank_kredietaanvragen.csv zijn fictief (A-ET, 2026).'], 22),
     '''[niet tonen tenzij gevraagd] Vervolg van de bronnen.''')
+
+kaderdekking(D, [['1 · Dilemma Suribank', 'I.A', 'MAP 1, MAP 5', 'cl. 4, 6.1.4; A.5', 'Bijlage III, 5b (krediet)', 'CEET 1'], ['2 · Ethische kaders', 'I.A, II.D', 'GOVERN 1, MAP 1', 'cl. 5.2; A.2', 'Ethiek, recht en compliance', 'CEET 2'], ['3 · Bias en eerlijkheid', 'II.B, III.B', 'MEASURE 2.11', 'A.5.4, A.7', 'art. 10', 'CEET 3 · IEEE bias'], ['4 · Black box', 'III.B, IV.C', 'MEASURE 2.8, 2.9', 'A.8', 'art. 13, 86', 'IEEE transparantie'], ['5 · K1, jullie casus', 'III.A', 'MAP 1, MAP 2', 'cl. 6.1.4; A.5.2', 'art. 6 (klasse, blok 1)', 'CEET 3'], ['6 · Afsluiting', 'I.B', 'GOVERN 2', 'cl. 7.3', 'art. 4 (AI-geletterdheid)', '—']],
+    '''[niet tonen tenzij gevraagd] Deze dia laat zien hoe college 1 aansluit op de kaders, bijvoorbeeld voor een examencommissie of accreditatie. De codes zijn die van de kruistabel. Het college is uitgelijnd met deze kaders; het is geen voorbereiding op een examen, en de module beoordeelt één AI-oplossing, geen heel managementsysteem.''')
 
 D.frame('docent-voorbereiding', K('Docent · niet tonen') + H('Voorbereiding college 1') + G([
     UL(['Kaarten groen, rood, geel (of Mentimeter klaarzetten)', 'Vijf lenzenkaarten A5: gevolgen, plichten, rechtvaardigheid, deugd, zorg', 'Twee anonieme antwoorden op vraag 6 van practicum 1 (dia “verleden”)',

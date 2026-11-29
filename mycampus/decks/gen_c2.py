@@ -47,7 +47,7 @@ D.frame('vandaag', K('Rolwissel') + H('Vandaag word je onderzoeker') +
     f'<div style="background:{ICE};border-left:8px solid {BLUE};border-radius:12px;padding:22px 32px">{P("**Eindresultaat vandaag:** per groep het getal dat jullie oplossing stuurt, met een mogelijke bijwerking, en één risico voor werk of privacy, met de stakeholder die het raakt: de eerste rij van K2 en K3.", 29, NAVY)}</div>',
     '''[2 min · deel 1 · 0:01] Zeg: "Vorige week werd je beoordelaar. Vandaag word je onderzoeker: je zoekt het bewijs onder je oordeel." Wijs op de balk: K1 is af (feedforward kwam maandag). Tot zondag 24 januari werken jullie K2, K3 en K4 uit, met het bewijsplan; dat concept is optioneel, maar wie het instuurt, krijgt op 25 januari feedforward. Lees het eindresultaat voor. Overgang: "Zo ziet de middag eruit."''', part=1)
 
-D.frame('route', K('Lesroute') + H('Zeven delen, elk met een opbrengst') + D.table(
+D.frame('route', K('Lesroute') + H('Zeven delen, elk met een opbrengst', size=56) + D.table(
     ['Deel', 'Centrale vraag', 'Opbrengst', 'Tijd'],
     [['1 · Terugblik', 'Welke fout is erger?', 'Je keuze uit practicum 1', '0:00–0:15'],
      ['2 · Gastcollege', 'Wat gebeurt er in de praktijk?', 'De aantekenkaart', '0:15–0:58'],
@@ -56,7 +56,7 @@ D.frame('route', K('Lesroute') + H('Zeven delen, elk met een opbrengst') + D.tab
      ['4 · Veiligheid', 'Doet het systeem wat we bedoelen?', 'Het getal dat jullie oplossing stuurt', '1:20–1:55'],
      ['5 · Werk en economie', 'Vult AI werk aan of neemt het over? Wie wint?', 'Je antwoord voor het debat', '1:55–2:22'],
      ['6 · Debat', 'Waar sta jij?', 'Je standpunt, getoetst', '2:22–2:42'],
-     ['7 · Jullie casus', 'Waar gaat het bij jullie mis?', 'Eerste rij K2 en K3, plan tot 24 januari', '2:42–3:00']], 26, ['24%', '40%', '22%', '14%']),
+     ['7 · Jullie casus', 'Waar gaat het bij jullie mis?', 'Eerste rij K2 en K3, plan tot 24 januari', '2:42–3:00']], 20, ['24%', '40%', '22%', '14%']) + levenscyclus(1),
     '''[2 min · deel 1 · 0:03] Zeg: "Vandaag twee nieuwe onderwerpen: veiligheid en alignment, en AI en werk. Na het debat ga je met je groep aan de slag; alles van vandaag gebruik je in K2, K3 en K4." Overgang: "Eerst terug naar jullie eigen practicum."''', part=1)
 
 D.frame('fout-erger', K('Kies eerst, verdedig daarna') + H('Welke fout is erger?') + D.table(
@@ -453,6 +453,9 @@ D.frame('bronnen-2', H('Bronnen bij veiligheid en werk') + UL([
     'Mata v. Avianca (S.D.N.Y., 22 juni 2023). · Post Office Horizon IT Inquiry (VK). · TIME (18 januari 2023), Billy Perrigo.',
     'Suriname: Suriname Herald (26 maart, 10 april en 8 mei 2025; 19 februari 2026), deepfakes; Dagblad Suriname (24 juli 2025; 19 oktober 2026), callcenters; DSB, jaarverslag 2025; Suriname Herald (15 januari 2025; 23 september, 2 oktober, 20 oktober en 12 november 2026); UNESCO (2026), RAM 2.0 in Suriname.'], 20),
     '''[niet tonen tenzij gevraagd] Bronnen bij de dia's. Controleer de TED-link en het nieuws over de ontwerpwet vlak voor het college.''')
+
+kaderdekking(D, [['1 · Terugblik', 'I.A', 'MAP 5', 'A.5.4', '—', 'CEET 3'], ['2–3 · Gastcollege', 'IV.C', 'GOVERN 5', 'cl. 4.2', '—', 'CEET 4'], ['4 · Veiligheid en alignment', 'I.A, III.B', 'MEASURE 2.5–2.7', 'A.6 (verificatie en validatie)', 'art. 9, 15', 'IEEE verantwoording'], ['5 · Werk en economie', 'I.A, IV.C', 'MAP 3.5, MAP 5', 'A.5.5, A.9', 'art. 4, 14', 'CEET 3'], ['6 · Debat', 'II.B', 'GOVERN 5', 'cl. 4.2', '—', 'CEET 4'], ['7 · Jullie casus', 'III.A', 'MAP 1–5', 'cl. 6.1.4', '—', 'CEET 3']],
+    '''[niet tonen tenzij gevraagd] Deze dia laat zien hoe college 2 aansluit op de kaders, bijvoorbeeld voor een examencommissie of accreditatie. De codes zijn die van de kruistabel. Het college is uitgelijnd met deze kaders; het is geen voorbereiding op een examen, en de module beoordeelt één AI-oplossing, geen heel managementsysteem.''')
 
 D.frame('docent-voorbereiding', K('Docent · niet tonen') + H('Voorbereiding college 2') + G([
     UL(['Aantallen practicum 1 per model op “fout-erger”', 'Top 3 uit de exit tickets van college 1 op “exit-tickets”', 'Naam, functie, organisatie gastspreker (cover, welkom)',

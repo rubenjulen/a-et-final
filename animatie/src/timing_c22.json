@@ -1,0 +1,84 @@
+{
+ "cues": [
+  {
+   "key": "V0",
+   "text": "Kennisclip 22: het beslismemo.",
+   "start": 0.8,
+   "dur": 3.239,
+   "audio": true
+  },
+  {
+   "key": "V1",
+   "text": "Een directeur leest jullie rapport van twaalf pagina's niet. Wel één pagina. Wat moet daar staan?",
+   "start": 6.039,
+   "dur": 5.878,
+   "audio": true
+  },
+  {
+   "key": "V2",
+   "text": "Eerst het oordeel. Er zijn er drie. Verantwoord inzetbaar: de risico's zijn beheerst, doorgaan met monitoring. Inzetbaar onder voorwaarden: doorgaan mag, mits bepaalde maatregelen er op tijd zijn. En nu niet: de risico's zijn te groot, of niet te beheersen binnen redelijke tijd. Nu niet telt even zwaar als de andere twee.",
+   "start": 12.417,
+   "dur": 25.731,
+   "audio": true
+  },
+  {
+   "key": "V3",
+   "text": "Het memo heeft zeven vaste onderdelen. Het oordeel in de eerste zin. Waarom, met twee of drie redenen, waarvan minstens één uit een eigen test. Wat het oplevert. De voorwaarden. Het restrisico, en wie het accepteert. Wat het oordeel kan veranderen. En de volgende review, met het stopcriterium.",
+   "start": 38.747,
+   "dur": 22.674,
+   "audio": true
+  },
+  {
+   "key": "Q1",
+   "text": "Tussenvraag. Waar staat het oordeel in het beslismemo? A, in de eerste zin. B, aan het eind, na de onderbouwing.",
+   "start": 62.322,
+   "dur": 8.986,
+   "audio": true
+  },
+  {
+   "key": "Q1b",
+   "text": "Het antwoord is A. Een directeur moet het oordeel meteen zien.",
+   "start": 79.308,
+   "dur": 4.754,
+   "audio": true
+  },
+  {
+   "key": "V4",
+   "text": "Maak de voorwaarden toetsbaar. De bezwaarroute werkt binnen drie maanden, is beter dan: er komt een bezwaarroute. Nog beter: werkt de bezwaarroute op 1 juli niet, dan gaan alle afwijzingen weer handmatig.",
+   "start": 84.962,
+   "dur": 13.793,
+   "audio": true
+  },
+  {
+   "key": "V5",
+   "text": "Noem ook de baten. Een memo dat alleen risico's noemt, overtuigt geen directeur. Bij Suribank ging de doorlooptijd van veertien naar 1,6 werkdagen. Dat is voor klanten echt iets waard. En verwijs naar het rapport, in plaats van het te herhalen.",
+   "start": 99.355,
+   "dur": 17.006,
+   "audio": true
+  },
+  {
+   "key": "Q2",
+   "text": "Tussenvraag. Welke voorwaarde is het sterkst? A, er komt een bezwaarroute. B, werkt de bezwaarroute op 1 juli niet, dan gaan alle afwijzingen weer handmatig.",
+   "start": 117.26,
+   "dur": 11.729,
+   "audio": true
+  },
+  {
+   "key": "Q2b",
+   "text": "Het antwoord is B. Een termijn, en een gevolg als het niet lukt.",
+   "start": 136.989,
+   "dur": 4.362,
+   "audio": true
+  },
+  {
+   "key": "N1",
+   "text": "Nu jij. Schrijf het memo op één pagina. Kies het oordeel dat uit het rapport volgt, niet het oordeel dat de organisatie wil horen. En lees het voor aan iemand die het rapport niet kent.",
+   "start": 142.252,
+   "dur": 12.434,
+   "audio": true
+  }
+ ],
+ "total": 155.99,
+ "audioDir": "aud_c22",
+ "estimated": []
+}

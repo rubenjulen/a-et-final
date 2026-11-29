@@ -1,0 +1,84 @@
+{
+ "cues": [
+  {
+   "key": "V0",
+   "text": "Kennisclip 20: transparantie en rolverdeling.",
+   "start": 0.8,
+   "dur": 3.631,
+   "audio": true
+  },
+  {
+   "key": "V1",
+   "text": "Transparantie is niet: alles publiceren. Het is: elke doelgroep weet wat ze nodig heeft om te begrijpen, te controleren, of bezwaar te maken.",
+   "start": 6.431,
+   "dur": 9.874,
+   "audio": true
+  },
+  {
+   "key": "V2",
+   "text": "Er zijn drie doelgroepen. Getroffenen: dat er een systeem meebeslist, waarvoor, en hoe bezwaar werkt. Medewerkers: wat het systeem kan en niet kan, en waarom het dit adviseert. Toezicht en directie: hoe het werkt, hoe het presteert, en wat er is gelogd. In blok 2 schrijven jullie de verklaring voor de eerste groep.",
+   "start": 16.805,
+   "dur": 23.798,
+   "audio": true
+  },
+  {
+   "key": "V3",
+   "text": "Schrijf begrijpelijk: korte zinnen, geen vakjargon, de belangrijkste informatie eerst. Bij een chatbot moeten mensen weten dat ze met AI praten, aan het begin van het gesprek. En de organisatie blijft verantwoordelijk voor wat haar chatbot zegt.",
+   "start": 41.203,
+   "dur": 16.196,
+   "audio": true
+  },
+  {
+   "key": "Q1",
+   "text": "Tussenvraag. Waar meldt een chatbot het best dat hij AI is? A, in de privacyverklaring op de website. B, aan het begin van het gesprek.",
+   "start": 58.299,
+   "dur": 10.762,
+   "audio": true
+  },
+  {
+   "key": "Q1b",
+   "text": "Het antwoord is B. Mensen moeten het weten op het moment dat het speelt.",
+   "start": 77.061,
+   "dur": 4.519,
+   "audio": true
+  },
+  {
+   "key": "V4",
+   "text": "Dan de rolverdeling, in een RACI. Per besluit of activiteit: Responsible voert uit. Accountable is eindverantwoordelijk, en dat is er precies één. Consulted wordt vooraf gevraagd. Informed hoort het achteraf.",
+   "start": 82.48,
+   "dur": 16.771,
+   "audio": true
+  },
+  {
+   "key": "V5",
+   "text": "De belangrijkste vragen voor de RACI: wie mag het systeem stoppen? Wie besluit over hertraining? Wie accepteert het restrisico? Bij Suribank wist niemand het. Ik neem aan de directie, zei een medewerker.",
+   "start": 99.851,
+   "dur": 15.073,
+   "audio": true
+  },
+  {
+   "key": "Q2",
+   "text": "Tussenvraag. Bij het besluit om het systeem te stoppen staan drie mensen als Accountable. Wat is het probleem? A, er moet precies één eindverantwoordelijke zijn. B, er moeten meer mensen Consulted zijn.",
+   "start": 115.824,
+   "dur": 14.524,
+   "audio": true
+  },
+  {
+   "key": "Q2b",
+   "text": "Het antwoord is A. Met drie eindverantwoordelijken is niemand het echt.",
+   "start": 138.348,
+   "dur": 4.598,
+   "audio": true
+  },
+  {
+   "key": "N1",
+   "text": "Nu jij. Schrijf een transparantieverklaring van één A4 voor de getroffenen. Maak een RACI met minstens acht activiteiten. En zet bij stoppen, hertrainen en restrisico precies één A.",
+   "start": 143.845,
+   "dur": 13.793,
+   "audio": true
+  }
+ ],
+ "total": 158.94,
+ "audioDir": "aud_c20",
+ "estimated": []
+}

@@ -1,0 +1,84 @@
+{
+ "cues": [
+  {
+   "key": "V0",
+   "text": "Kennisclip 15: de gewenste situatie bepalen.",
+   "start": 0.8,
+   "dur": 3.474,
+   "audio": true
+  },
+  {
+   "key": "V1",
+   "text": "In blok 1 maten jullie waar de organisatie staat. Nu de vraag: waar moet ze staan? Het antwoord is niet: overal op niveau drie.",
+   "start": 6.274,
+   "dur": 10.188,
+   "audio": true
+  },
+  {
+   "key": "V2",
+   "text": "De norm haal je uit twee bronnen. Eén: wat de norm vraagt. De UNESCO-aanbeveling, het NIST AI RMF, en in Suriname de Grondwet, met artikel 8 over non-discriminatie. Een privacywet is er nog niet, het ontwerp wel. Twee: wat er op het spel staat. Dat zijn de risico's uit jullie register.",
+   "start": 16.962,
+   "dur": 24.346,
+   "audio": true
+  },
+  {
+   "key": "V3",
+   "text": "Dan de proportionaliteit. Een vuistregel. Doelniveau drie voor domeinen met een hoog risico of een escalatievlag. Niveau twee waar een basis genoeg is. Niveau één alleen als het domein nauwelijks speelt, en zeg dan waarom. Overal niveau drie is niet ambitieus, maar onrealistisch. Het kost geld en aandacht die naar de echte risico's moet.",
+   "start": 41.908,
+   "dur": 24.607,
+   "audio": true
+  },
+  {
+   "key": "Q1",
+   "text": "Tussenvraag. Een groep zet het doelniveau op drie voor alle elf domeinen. Wat is het probleem? A, er is geen probleem: hoe hoger, hoe beter. B, het is onrealistisch, en de aandacht gaat niet naar de echte risico's.",
+   "start": 67.416,
+   "dur": 16.588,
+   "audio": true
+  },
+  {
+   "key": "Q1b",
+   "text": "Het antwoord is B. Een goed doel is proportioneel: zwaar waar het risico groot is.",
+   "start": 92.003,
+   "dur": 6.766,
+   "audio": true
+  },
+  {
+   "key": "V4",
+   "text": "De gap is het doelniveau min het huidige niveau. Maar prioriteit is niet hetzelfde als de grootte van de gap. Een gap van één in een domein met een kritisch risico gaat voor een gap van twee in een domein zonder groot risico.",
+   "start": 99.669,
+   "dur": 14.916,
+   "audio": true
+  },
+  {
+   "key": "V5",
+   "text": "Een voorbeeld bij Suribank. Menselijke controle en bezwaar: nu één, doel drie, prioriteit hoog, want vier risico's escaleren omdat bezwaar ontbreekt. Security: nu twee, doel twee. Geen gap. Dat mag.",
+   "start": 115.185,
+   "dur": 16.274,
+   "audio": true
+  },
+  {
+   "key": "Q2",
+   "text": "Tussenvraag. Welke gap gaat voor? A, een gap van twee in een domein zonder groot risico. B, een gap van één in een domein met een kritisch risico.",
+   "start": 132.359,
+   "dur": 11.807,
+   "audio": true
+  },
+  {
+   "key": "Q2b",
+   "text": "Het antwoord is B. Prioriteit volgt het risico, niet de grootte van de gap.",
+   "start": 152.167,
+   "dur": 6.113,
+   "audio": true
+  },
+  {
+   "key": "N1",
+   "text": "Nu jij. Geef voor alle elf domeinen een doelniveau, de gap en een prioriteit. Onderbouw elk domein met één zin. En gebruik dat als basis voor de eisen in hoofdstuk 6.",
+   "start": 159.179,
+   "dur": 11.468,
+   "audio": true
+  }
+ ],
+ "total": 171.95,
+ "audioDir": "aud_c15",
+ "estimated": []
+}

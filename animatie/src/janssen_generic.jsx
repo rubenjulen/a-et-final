@@ -36,7 +36,7 @@ export const makeGeneric = (timing, spec) => {
   const Table = ({ p }) => {
     const frame = useCurrentFrame();
     const cols = p.widths || p.head.map(() => `${100 / p.head.length}%`);
-    const cell = (x, j, head) => <div style={{ width: cols[j], padding: '20px 26px', fontFamily: FONT, fontSize: p.size || 36, fontWeight: head || j === 0 ? 700 : 400, color: head ? '#fff' : J.navy, lineHeight: 1.2 }}>{x}</div>;
+    const cell = (x, j, head) => <div style={{ width: cols[j], padding: `${p.pad || 20}px 26px`, fontFamily: FONT, fontSize: p.size || 36, fontWeight: head || j === 0 ? 700 : 400, color: head ? '#fff' : J.navy, lineHeight: 1.2 }}>{x}</div>;
     return (
       <div style={{ border: `2px solid ${J.line}`, borderRadius: 16, overflow: 'hidden', background: J.card }}>
         <div style={{ display: 'flex', background: J.navy }}>{p.head.map((h, j) => cell(h, j, true))}</div>

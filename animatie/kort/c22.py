@@ -21,7 +21,7 @@ scenes = [
      {"label": "Oordeel 2", "t": "Onder voorwaarden", "s": "mits maatregelen op tijd", "w": "onder voorwaarden", "accent": "gold"}, {"label": "Oordeel 3", "t": "Nu niet", "s": "te groot of niet te beheersen", "w": "En nu niet", "accent": "red"}]}],
   "banner": {"t": "“Nu niet” telt even zwaar als de andere twee.", "w": "Nu niet telt"}},
  {"key": "V3", "kicker": "Zeven vaste onderdelen", "title": "De opbouw van het memo",
-  "panels": [{"kind": "table", "size": 30, "head": ["", "Onderdeel"], "widths": ["8%", "92%"], "rows": [
+  "panels": [{"kind": "table", "size": 30, "pad": 11, "head": ["", "Onderdeel"], "widths": ["8%", "92%"], "rows": [
      {"c": ["1", "Het oordeel, in de eerste zin"], "w": "Het oordeel in"}, {"c": ["2", "Waarom: twee of drie redenen, één uit een eigen test"], "w": "Waarom"}, {"c": ["3", "Wat het oplevert"], "w": "Wat het oplevert"},
      {"c": ["4", "De voorwaarden"], "w": "De voorwaarden"}, {"c": ["5", "Restrisico, en wie het accepteert"], "w": "Het restrisico"}, {"c": ["6", "Wat het oordeel kan veranderen"], "w": "Wat het oordeel"}, {"c": ["7", "Volgende review, met stopcriterium"], "w": "En de volgende"}]}]},
  {"kind": "quiz", "key": "Q1", "a": "Q1b", "question": "Waar staat het oordeel in het beslismemo?", "options": ["A. In de eerste zin", "B. Aan het eind, na de onderbouwing"], "good": 0, "note": "Het oordeel meteen zichtbaar"},

@@ -1,0 +1,91 @@
+{
+ "cues": [
+  {
+   "key": "V0",
+   "text": "Kennisclip 18: menselijke controle die werkt.",
+   "start": 0.8,
+   "dur": 3.553,
+   "audio": true
+  },
+  {
+   "key": "V1",
+   "text": "Bijna elk AI-ontwerp zegt: er zit een mens tussen. Maar wanneer betekent dat iets, en wanneer is het een stempel?",
+   "start": 6.353,
+   "dur": 7.811,
+   "audio": true
+  },
+  {
+   "key": "V2",
+   "text": "Er zijn drie posities. Mens in de lus: elk besluit gaat langs een mens. Mens op de lus: het systeem beslist, een mens houdt toezicht en kan ingrijpen. Mens aan het roer: een mens bepaalt of, waar en hoe het systeem wordt ingezet. Welke past, hangt af van de impact van het besluit.",
+   "start": 14.663,
+   "dur": 22.282,
+   "audio": true
+  },
+  {
+   "key": "V3",
+   "text": "Het gevaar is automation bias. Mensen volgen een systeem vaker dan goed is, vooral bij tijdsdruk. Bij Suribank weken medewerkers bij 4 van de 211 dossiers af. Een medewerker zei: als het model het zegt, ligt het niet bij mij.",
+   "start": 37.546,
+   "dur": 16.666,
+   "audio": true
+  },
+  {
+   "key": "Q1",
+   "text": "Tussenvraag. Bij welke positie beslist het systeem zelf, en kijkt een mens mee om in te grijpen? A, mens in de lus. B, mens op de lus.",
+   "start": 55.112,
+   "dur": 11.468,
+   "audio": true
+  },
+  {
+   "key": "Q1b",
+   "text": "Het antwoord is B, mens op de lus.",
+   "start": 74.58,
+   "dur": 2.926,
+   "audio": true
+  },
+  {
+   "key": "V4",
+   "text": "Zes voorwaarden maken controle echt. Informatie: zie je waarom het systeem dit adviseert? Tijd: genoeg om echt te kijken. Kennis: weet je wanneer het systeem niet te vertrouwen is? Bevoegdheid: mag je afwijken? Cultuur: is afwijken normaal? En registratie: worden afwijkingen bijgehouden? Mist er één, dan wordt de mens een stempel.",
+   "start": 78.405,
+   "dur": 28.761,
+   "audio": true
+  },
+  {
+   "key": "V5",
+   "text": "Leg vooraf vast welke gevallen altijd naar een mens gaan: afwijzingen, scores dicht bij de drempel, kwetsbare groepen. Bij een chatbot betekent controle vooral: wanneer draagt hij over aan een mens? Bij bezwaar, bij boosheid, bij een kwetsbare situatie, en altijd als de gebruiker erom vraagt.",
+   "start": 107.766,
+   "dur": 20.689,
+   "audio": true
+  },
+  {
+   "key": "V6",
+   "text": "En test of het werkt. Leg medewerkers een dossier voor waarin het model aantoonbaar fout zit. Wijken ze af? Zo niet, dan werkt de controle niet.",
+   "start": 129.055,
+   "dur": 10.762,
+   "audio": true
+  },
+  {
+   "key": "Q2",
+   "text": "Tussenvraag. Medewerkers hebben vijftien seconden per dossier, en worden afgerekend op elke afwijking. Welke voorwaarden ontbreken? A, tijd en cultuur. B, informatie en kennis.",
+   "start": 140.718,
+   "dur": 14.028,
+   "audio": true
+  },
+  {
+   "key": "Q2b",
+   "text": "Het antwoord is A. Zonder tijd, en met een cultuur die afwijken bestraft, wordt de mens een stempel.",
+   "start": 162.745,
+   "dur": 7.001,
+   "audio": true
+  },
+  {
+   "key": "N1",
+   "text": "Nu jij. Kies de belangrijkste beslissing in jullie toepassing. Kies de positie van de mens. En ontwerp de controle met alle zes voorwaarden, en een test die laat zien of het werkt.",
+   "start": 170.646,
+   "dur": 11.233,
+   "audio": true
+  }
+ ],
+ "total": 183.18,
+ "audioDir": "aud_c18",
+ "estimated": []
+}

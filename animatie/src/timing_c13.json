@@ -1,0 +1,84 @@
+{
+ "cues": [
+  {
+   "key": "V0",
+   "text": "Kennisclip 13: risico's scoren en escaleren.",
+   "start": 0.8,
+   "dur": 3.866,
+   "audio": true
+  },
+  {
+   "key": "V1",
+   "text": "Dit is het risicoregister. Elke rij is één risico. Je geeft elk risico een kans en een impact.",
+   "start": 6.666,
+   "dur": 7.236,
+   "audio": true
+  },
+  {
+   "key": "V2",
+   "text": "De kans scoor je van één tot vijf: zeldzaam, onwaarschijnlijk, mogelijk, waarschijnlijk, bijna zeker. Onderbouw je kans met iets: een cijfer uit het dossier, een vergelijkbaar geval, of een uitkomst uit practicum 2 of 4.",
+   "start": 14.402,
+   "dur": 16.666,
+   "audio": true
+  },
+  {
+   "key": "V3",
+   "text": "De impact scoor je ook van één tot vijf, op vier dimensies: het individu, een groep of de samenleving, rechten en waardigheid, en de organisatie. De totale impact is de hoogste van de vier, niet het gemiddelde. Een risico dat de organisatie weinig kost, maar iemands rechten zwaar raakt, is een zwaar risico.",
+   "start": 31.568,
+   "dur": 20.924,
+   "audio": true
+  },
+  {
+   "key": "Q1",
+   "text": "Tussenvraag. Een risico scoort impact één voor de organisatie, maar vijf op rechten en waardigheid. Wat is de totale impact? A, drie, het gemiddelde. B, vijf, de hoogste.",
+   "start": 53.392,
+   "dur": 14.994,
+   "audio": true
+  },
+  {
+   "key": "Q1b",
+   "text": "Het antwoord is B. De totale impact is altijd de hoogste van de vier dimensies.",
+   "start": 76.387,
+   "dur": 6.034,
+   "audio": true
+  },
+  {
+   "key": "V4",
+   "text": "De score is kans maal impact. Eén tot vier is laag. Vijf tot negen is gemiddeld. Tien tot veertien is hoog. Vijftien tot negentien is zeer hoog. En twintig tot vijfentwintig is kritiek.",
+   "start": 83.321,
+   "dur": 13.793,
+   "audio": true
+  },
+  {
+   "key": "V5",
+   "text": "Sommige risico's escaleer je, los van de score. Als de impact op rechten vier of hoger is. Als de schade onomkeerbaar is. Als een kwetsbare groep wordt geraakt met een impact van vier of hoger. Of als er geen bezwaarmogelijkheid is, en de impact drie of hoger.",
+   "start": 97.613,
+   "dur": 19.487,
+   "audio": true
+  },
+  {
+   "key": "Q2",
+   "text": "Tussenvraag. Een risico scoort kans één en impact vier, op rechten. De score is vier: laag. Wat doe je? A, niets, de score is laag. B, escaleren, want de impact op rechten is vier.",
+   "start": 118.001,
+   "dur": 15.569,
+   "audio": true
+  },
+  {
+   "key": "Q2b",
+   "text": "Het antwoord is B. Een lage score betekent niet dat het risico licht is.",
+   "start": 141.57,
+   "dur": 5.564,
+   "audio": true
+  },
+  {
+   "key": "N1",
+   "text": "Nu jij. Kies jullie vijf belangrijkste risico's. Scoor ze inherent, dus zonder maatregelen die er nog niet zijn. En zet bij elk risico of het escaleert, en waarom.",
+   "start": 148.034,
+   "dur": 11.233,
+   "audio": true
+  }
+ ],
+ "total": 160.57,
+ "audioDir": "aud_c13",
+ "estimated": []
+}

@@ -1,0 +1,84 @@
+{
+ "cues": [
+  {
+   "key": "V0",
+   "text": "Kennisclip 19: bezwaar en herstel.",
+   "start": 0.8,
+   "dur": 3.318,
+   "audio": true
+  },
+  {
+   "key": "V1",
+   "text": "Elk systeem maakt fouten. De vraag is: wat gebeurt er dan met de mens die geraakt wordt?",
+   "start": 6.118,
+   "dur": 5.564,
+   "audio": true
+  },
+  {
+   "key": "V2",
+   "text": "Een goede bezwaarroute heeft zes kenmerken. Bekend: het staat in het besluit zelf. Laagdrempelig: geen advocaat of formulier van vijf pagina's nodig. Met uitleg: je weet waartegen je bezwaar maakt. Onafhankelijk: iemand die niet bij het eerste besluit betrokken was. Snel: met een vaste termijn. En herstellend: krijg je gelijk, dan wordt de schade goedgemaakt.",
+   "start": 12.182,
+   "dur": 27.011,
+   "audio": true
+  },
+  {
+   "key": "Q1",
+   "text": "Tussenvraag. Een klant moet een formulier van vijf pagina's invullen, en weet niet waarom ze is afgewezen. Welke kenmerken ontbreken? A, laagdrempelig en met uitleg. B, snel en onafhankelijk.",
+   "start": 40.092,
+   "dur": 15.726,
+   "audio": true
+  },
+  {
+   "key": "Q1b",
+   "text": "Het antwoord is A. Zonder uitleg weet je niet waartegen je bezwaar maakt.",
+   "start": 63.818,
+   "dur": 5.407,
+   "audio": true
+  },
+  {
+   "key": "V3",
+   "text": "Er is een zevende: leren. Elk gegrond bezwaar is een signaal. Hoeveel bezwaren komen er, waarover, en wat doen we ermee in het model en het proces? Zonder die terugkoppeling komt dezelfde fout steeds terug.",
+   "start": 70.125,
+   "dur": 15.491,
+   "audio": true
+  },
+  {
+   "key": "V4",
+   "text": "In de toeslagenaffaire kregen ouders lang geen inzicht in hun dossier. En als ze het kregen, was veel zwartgelakt. Ze wisten niet waartegen ze bezwaar maakten.",
+   "start": 86.216,
+   "dur": 9.953,
+   "audio": true
+  },
+  {
+   "key": "V5",
+   "text": "En herstel is meer dan geld. Een excuus. Het besluit herzien. Gegevens corrigeren. Een label verwijderen. Vraag je af: wat is herstel voor jouw getroffene?",
+   "start": 96.769,
+   "dur": 11.729,
+   "audio": true
+  },
+  {
+   "key": "Q2",
+   "text": "Tussenvraag. Een bank telt elk gegrond bezwaar, en past het model aan als dezelfde fout vaak terugkomt. Welk kenmerk is dat? A, leren. B, onafhankelijk.",
+   "start": 109.398,
+   "dur": 12.826,
+   "audio": true
+  },
+  {
+   "key": "Q2b",
+   "text": "Het antwoord is A, leren. Elk gegrond bezwaar is een signaal.",
+   "start": 130.224,
+   "dur": 5.146,
+   "audio": true
+  },
+  {
+   "key": "N1",
+   "text": "Nu jij. Ontwerp de bezwaarroute voor jullie getroffene. Toets hem aan de zes kenmerken, plus leren. En schrijf op wat herstel voor deze persoon betekent.",
+   "start": 136.27,
+   "dur": 9.874,
+   "audio": true
+  }
+ ],
+ "total": 147.44,
+ "audioDir": "aud_c19",
+ "estimated": []
+}

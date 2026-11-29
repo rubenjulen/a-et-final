@@ -1,0 +1,91 @@
+{
+ "cues": [
+  {
+   "key": "V0",
+   "text": "Kennisclip 16: van risico naar toetsbare eis.",
+   "start": 0.8,
+   "dur": 3.866,
+   "audio": true
+  },
+  {
+   "key": "V1",
+   "text": "Een risico zegt wat er mis kan gaan. Een eis zegt wat er waar moet zijn om dat te voorkomen. In deze clip de stap daartussen.",
+   "start": 6.666,
+   "dur": 8.281,
+   "audio": true
+  },
+  {
+   "key": "V2",
+   "text": "Per risico kies je eerst een respons. Vermijden: het risicovolle deel stoppen, zoals geslacht niet meer gebruiken. Verminderen: kans of impact kleiner maken met maatregelen. Delen: een deel van de gevolgen bij een ander leggen, zoals via een contract. Of accepteren: bewust niets extra doen, met een eigenaar die dat besluit draagt.",
+   "start": 15.447,
+   "dur": 24.111,
+   "audio": true
+  },
+  {
+   "key": "V3",
+   "text": "Let op: delen is zelden genoeg. Een contract met de leverancier verschuift kosten. Maar de klant die onterecht wordt afgewezen, heeft daar niets aan.",
+   "start": 40.158,
+   "dur": 9.718,
+   "audio": true
+  },
+  {
+   "key": "Q1",
+   "text": "Tussenvraag. Een bank sluit een contract waarin de leverancier de kosten van fouten betaalt. Welke respons is dat? A, verminderen. B, delen.",
+   "start": 50.776,
+   "dur": 12.356,
+   "audio": true
+  },
+  {
+   "key": "Q1b",
+   "text": "Het antwoord is B, delen. En voor de getroffen klant verandert er niets.",
+   "start": 71.131,
+   "dur": 5.329,
+   "audio": true
+  },
+  {
+   "key": "V4",
+   "text": "Dan het ontwerpdoel: het risico omgedraaid, in gewone taal. Aanvragers uit het binnenland worden niet vaker onterecht afgewezen dan aanvragers aan de kust.",
+   "start": 77.36,
+   "dur": 11.154,
+   "audio": true
+  },
+  {
+   "key": "V5",
+   "text": "En de eis: wat er aantoonbaar waar moet zijn, met een acceptatiecriterium. Vóór ingebruikname worden de prestaties per groep getest. Wordt een vooraf bepaalde grens overschreden, dan gaat het systeem niet live.",
+   "start": 89.015,
+   "dur": 14.028,
+   "audio": true
+  },
+  {
+   "key": "V6",
+   "text": "De toets voor een eis: kan iemand anders over drie maanden zeggen of hieraan is voldaan? Zo nee, dan is het een wens. Het model moet eerlijk zijn, is een wens. En een grens, zoals een maximaal verschil tussen groepen, is een bestuurlijke keuze. Stel er een voor, met een reden, en zeg wie hem vaststelt.",
+   "start": 103.542,
+   "dur": 20.506,
+   "audio": true
+  },
+  {
+   "key": "Q2",
+   "text": "Tussenvraag. Welke zin is een toetsbare eis? A, het model moet eerlijk zijn. B, vóór livegang wordt per regio getest, en bij meer dan vijf procentpunt verschil in onterechte afwijzingen gaat het systeem niet live.",
+   "start": 124.949,
+   "dur": 16.353,
+   "audio": true
+  },
+  {
+   "key": "Q2b",
+   "text": "Het antwoord is B. Iemand anders kan nagaan of eraan is voldaan.",
+   "start": 149.301,
+   "dur": 4.598,
+   "audio": true
+  },
+  {
+   "key": "N1",
+   "text": "Nu jij. Kies voor elk van je vijf risico's een respons. Schrijf het ontwerpdoel. En formuleer één of twee eisen, met een acceptatiecriterium.",
+   "start": 154.799,
+   "dur": 10.527,
+   "audio": true
+  }
+ ],
+ "total": 166.63,
+ "audioDir": "aud_c16",
+ "estimated": []
+}

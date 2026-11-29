@@ -67,7 +67,7 @@ D.frame('route', K('Lesroute') + H('Zes delen, elk met een opbrengst') + D.table
      ['Pauze', '', '', '1:10–1:20'],
      ['4 · Design Review', 'Houdt jullie ontwerp stand?', 'Feedback van panel en groepen', '1:20–2:30'],
      ['5 · Professioneel handelen', 'Wat doe jij als het schuurt?', 'Je eigen route om iets aan te kaarten', '2:30–2:49'],
-     ['6 · Op weg naar A2', 'Wat doen we tot 11 maart?', 'Plan met namen en data; exit ticket', '2:49–3:00']], 25, ['24%', '40%', '24%', '12%']),
+     ['6 · Op weg naar A2', 'Wat doen we tot 11 maart?', 'Plan met namen en data; exit ticket', '2:49–3:00']], 22, ['24%', '40%', '24%', '12%']) + levenscyclus(2),
     '''[1 min · deel 1 · 0:03] Zeg: "De Design Review is het hart van vandaag. De twee minicolleges ervoor geven jullie vragen die het panel ook kan stellen: wie bepaalt de regels, en hoe hoog is het risico?" Noem de volgorde van presenteren (staat sinds woensdag op MyCampus). Overgang: "Eerst terug naar het begin van de module."''', part=1)
 
 stemkaart = lambda bg, lab, txt, fc, lc: (f'<div style="flex:1;background:{bg};border-radius:16px;padding:36px;display:flex;flex-direction:column;justify-content:space-between;gap:20px">'
@@ -457,6 +457,9 @@ D.frame('bronnen-2', H('Bronnen · hoog risico en professioneel handelen') + UL(
     'Frances Haugen, getuigenis Amerikaanse Senaat (5 oktober 2021); A Right to Warn about Advanced AI (4 juni 2024). righttowarn.ai',
     'Edmondson (1999). Psychological Safety and Learning Behavior in Work Teams. ASQ 44(2); Dagblad Suriname (4 juli 2025) en De West (18 juli 2025). Klokkenluiders.'], 21),
     '''[niet tonen tenzij gevraagd] Bronnen bij deel 3 en 5. De QR-codes op de dia's verwijzen naar de belangrijkste bronnen; test ze vooraf.''')
+
+kaderdekking(D, [['1 · Feedback op A1', 'III.A', 'MEASURE 3', 'cl. 10.1', '—', '—'], ['2 · Macht en regels', 'I.C, II.B–D', 'GOVERN 1, GOVERN 6', 'cl. 4.1; A.10', 'art. 5, 6, 50, 57; CETS 225', 'CEET 5'], ['3 · Hoog risico', 'I.A, II.C, IV.A', 'MAP 1, MAP 5', 'cl. 6.1.4; A.5.4–A.5.5', 'art. 5 lid 1 d; bijlage III', 'CEET 3'], ['4 · Design Review', 'III.A, IV.B', 'MANAGE 1–2', 'cl. 8, 9.2; A.6', 'art. 9, 13, 14', 'IEEE verantwoording'], ['5 · Professioneel handelen', 'I.B, IV.C', 'GOVERN 2, GOVERN 4', 'cl. 5, 7.3; A.2, A.3.3', 'art. 87', 'CEET 5.3'], ['6 · Op weg naar A2', 'III.C, IV.C', 'MANAGE 4', 'cl. 9.1, 9.3, 10', 'art. 72, 73', '—']],
+    '''[niet tonen tenzij gevraagd] Deze dia laat zien hoe college 3 aansluit op de kaders, bijvoorbeeld voor een examencommissie of accreditatie. De codes zijn die van de kruistabel. Het college is uitgelijnd met deze kaders; het is geen voorbereiding op een examen, en de module beoordeelt één AI-oplossing, geen heel managementsysteem.''')
 
 D.frame('docent-voorbereiding', K('Docent · niet tonen') + H('Voorbereiding college 3') + G([
     UL(['Telling college 1 op “stem-terug”', 'Drie sterke punten, drie verbeterpunten en cijfers op “feedback-patroon”', 'Breuk in de keten markeren op “keten-breuk”',

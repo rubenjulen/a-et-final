@@ -1,0 +1,91 @@
+{
+ "cues": [
+  {
+   "key": "V0",
+   "text": "Kennisclip 21: monitoren met grenzen en acties.",
+   "start": 0.8,
+   "dur": 4.284,
+   "audio": true
+  },
+  {
+   "key": "V1",
+   "text": "Een model dat vandaag goed werkt, werkt over een jaar misschien niet meer. Andere klanten, inflatie, een nieuwe wet, een nieuw filiaal. Het model kent alleen het verleden waarvan het leerde.",
+   "start": 7.084,
+   "dur": 12.199,
+   "audio": true
+  },
+  {
+   "key": "V2",
+   "text": "Wacht niet op de uitkomst. Of een lening wordt terugbetaald, zie je pas na maanden. Wie er aanvraagt, en wat er wordt besloten, zie je meteen. Monitor allebei.",
+   "start": 19.783,
+   "dur": 10.919,
+   "audio": true
+  },
+  {
+   "key": "V3",
+   "text": "Er zijn drie soorten ethische signalen. Groepsverschillen: fouten en afwijzingen per groep. Proces: het aandeel afwijkingen door medewerkers, bezwaren op tijd afgehandeld, overdrachten aan een mens. En mensen: klachten, gegronde bezwaren, en signalen van medewerkers.",
+   "start": 31.302,
+   "dur": 20.924,
+   "audio": true
+  },
+  {
+   "key": "Q1",
+   "text": "Tussenvraag. Het aandeel afwijzingen in het binnenland stijgt. Welk soort signaal is dat? A, een groepsverschil. B, een procesignaal.",
+   "start": 53.127,
+   "dur": 10.762,
+   "audio": true
+  },
+  {
+   "key": "Q1b",
+   "text": "Het antwoord is A, een groepsverschil.",
+   "start": 71.889,
+   "dur": 2.847,
+   "audio": true
+  },
+  {
+   "key": "V4",
+   "text": "Elk signaal heeft vijf onderdelen: wat meet je, hoe vaak, wie meet het, wat is de grens, en wat gebeurt er als die wordt overschreden, door wie? Zonder grens is het een getal. Zonder actie is het een alarm dat niemand hoort.",
+   "start": 75.636,
+   "dur": 15.386,
+   "audio": true
+  },
+  {
+   "key": "V5",
+   "text": "Er zijn drie niveaus van actie. Onderzoeken. Bijsturen: de drempel aanpassen, of meer gevallen naar een mens. En stilzetten: terug naar handwerk.",
+   "start": 91.622,
+   "dur": 11.807,
+   "audio": true
+  },
+  {
+   "key": "V6",
+   "text": "En twee vaste regels. De incidentroute: wat is een incident, wie meldt het aan wie, en binnen welke termijn? En het stopcriterium: wanneer gaat het systeem uit, en wie beslist dat?",
+   "start": 104.03,
+   "dur": 13.479,
+   "audio": true
+  },
+  {
+   "key": "Q2",
+   "text": "Tussenvraag. Een groep meet elke maand het verschil in afwijzingen tussen regio's, maar spreekt geen grens af. Wat ontbreekt? A, een grens, en wat er gebeurt als die wordt overschreden. B, een tweede meting per week.",
+   "start": 118.409,
+   "dur": 15.804,
+   "audio": true
+  },
+  {
+   "key": "Q2b",
+   "text": "Het antwoord is A. Zonder grens en actie is het alleen een getal.",
+   "start": 142.213,
+   "dur": 5.721,
+   "audio": true
+  },
+  {
+   "key": "N1",
+   "text": "Nu jij. Kies vijf tot acht ethische signalen, uit alle drie de soorten. Geef elk signaal de vijf onderdelen. En schrijf een incidentroute en een stopcriterium. Dat is hoofdstuk 8.",
+   "start": 148.834,
+   "dur": 13.636,
+   "audio": true
+  }
+ ],
+ "total": 163.77,
+ "audioDir": "aud_c21",
+ "estimated": []
+}

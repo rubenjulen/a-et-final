@@ -1,0 +1,84 @@
+{
+ "cues": [
+  {
+   "key": "V0",
+   "text": "Kennisclip 17: maatregelen ontwerpen, en wat overblijft.",
+   "start": 0.8,
+   "dur": 4.284,
+   "audio": true
+  },
+  {
+   "key": "V1",
+   "text": "Maak beleid, en zorg voor transparantie, zijn geen maatregelen. In deze clip: wat wel.",
+   "start": 7.084,
+   "dur": 6.348,
+   "audio": true
+  },
+  {
+   "key": "V2",
+   "text": "Een maatregel heeft een functie. Voorkomen: het gaat niet mis, zoals geslacht uit het model halen. Opsporen: je merkt het als het misgaat, zoals een test per groep, elk kwartaal. Herstellen: je maakt het goed, zoals een herbeoordeling van afgewezen aanvragen. Een sterk ontwerp heeft per belangrijk risico minstens twee van de drie.",
+   "start": 13.932,
+   "dur": 24.686,
+   "audio": true
+  },
+  {
+   "key": "V3",
+   "text": "Er zijn vijf soorten: techniek, data en model, proces, mens, en governance. Een risico dat ontstaat door hoe mensen werken, los je niet alleen met techniek op. Bij een chatbot zijn typische maatregelen: een AI-melding, overdracht aan een mens, en geen persoonsgegevens naar een externe dienst.",
+   "start": 39.218,
+   "dur": 21.316,
+   "audio": true
+  },
+  {
+   "key": "Q1",
+   "text": "Tussenvraag. Een kwartaaltest die verschillen tussen groepen laat zien. Welke functie heeft die maatregel? A, voorkomen. B, opsporen.",
+   "start": 61.433,
+   "dur": 10.684,
+   "audio": true
+  },
+  {
+   "key": "Q1b",
+   "text": "Het antwoord is B, opsporen. Je merkt het als het misgaat.",
+   "start": 80.118,
+   "dur": 4.989,
+   "audio": true
+  },
+  {
+   "key": "V4",
+   "text": "Wanneer is een maatregel bruikbaar? Stel zes vragen. Wat is het doel? Wie is eigenaar? Hoe werkt het precies? Welk bewijs laat zien dat het gebeurt? Hoe controleer je dat het werkt? En wie bouwt het in: het team in A-AI2, of de partner?",
+   "start": 86.007,
+   "dur": 17.319,
+   "audio": true
+  },
+  {
+   "key": "V5",
+   "text": "Dan het restrisico. Schat na de maatregelen opnieuw de kans en de impact. Maatregelen die voorkomen, verlagen vooral de kans. Maatregelen die opsporen of herstellen, verlagen vaak de impact. Blijft de impact op rechten hoog, dan blijft het besluit bij de directie. En een restrisico van één bij alles, is niet geloofwaardig.",
+   "start": 103.926,
+   "dur": 22.596,
+   "audio": true
+  },
+  {
+   "key": "Q2",
+   "text": "Tussenvraag. Een groep zet het restrisico van alle risico's op één. Wat zeg je? A, prima, de maatregelen werken. B, niet geloofwaardig: wat kan er ondanks de maatregelen nog misgaan?",
+   "start": 127.422,
+   "dur": 15.308,
+   "audio": true
+  },
+  {
+   "key": "Q2b",
+   "text": "Het antwoord is B. Eerlijk restrisico maakt een ontwerp juist sterker.",
+   "start": 150.73,
+   "dur": 4.989,
+   "audio": true
+  },
+  {
+   "key": "N1",
+   "text": "Nu jij. Kies twee tot drie maatregelen per risico, met een eigenaar en een controle. Maak een afspraak met A-AI2 over wat jullie inbouwen. En schat eerlijk het restrisico.",
+   "start": 156.619,
+   "dur": 13.009,
+   "audio": true
+  }
+ ],
+ "total": 170.93,
+ "audioDir": "aud_c17",
+ "estimated": []
+}

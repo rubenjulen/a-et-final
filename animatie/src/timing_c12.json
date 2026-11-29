@@ -1,0 +1,84 @@
+{
+ "cues": [
+  {
+   "key": "V0",
+   "text": "Kennisclip 12: van dilemma naar risico.",
+   "start": 0.8,
+   "dur": 3.004,
+   "audio": true
+  },
+  {
+   "key": "V1",
+   "text": "In verslagen zie ik vaak één grote lijst met problemen. Daarin staan waarden, klachten, keuzes en risico's door elkaar. In deze clip halen we ze uit elkaar.",
+   "start": 5.804,
+   "dur": 11.468,
+   "audio": true
+  },
+  {
+   "key": "V2",
+   "text": "Een waarde is wat we belangrijk vinden, zoals gelijke kansen. Een kwestie: een waarde staat onder druk. Aanvragers uit het binnenland worden vaker afgewezen. Een dilemma: een keuze tussen twee waarden die allebei zwaar wegen. Snel en goedkoop beslissen, of iedere aanvrager persoonlijk beoordelen.",
+   "start": 17.772,
+   "dur": 20.924,
+   "audio": true
+  },
+  {
+   "key": "V3",
+   "text": "Een hazard is een bron van mogelijke schade, zoals een model dat leert van oude goedkeuringen. Een risico is een hazard, met een kans en een schade. Een control is een maatregel die de kans of de schade kleiner maakt. Wat daarna overblijft, is het restrisico.",
+   "start": 39.196,
+   "dur": 17.711,
+   "audio": true
+  },
+  {
+   "key": "Q1",
+   "text": "Tussenvraag. Snel en goedkoop beslissen, of iedere aanvrager persoonlijk beoordelen. Is dat een dilemma of een risico? A, een dilemma. B, een risico.",
+   "start": 57.807,
+   "dur": 12.748,
+   "audio": true
+  },
+  {
+   "key": "Q1b",
+   "text": "Het antwoord is A. Het is een keuze tussen twee waarden. Kan iets gebeuren, met een kans en een schade? Dan is het een risico.",
+   "start": 78.555,
+   "dur": 9.404,
+   "audio": true
+  },
+  {
+   "key": "V4",
+   "text": "Schrijf een risico altijd in dezelfde vorm: door oorzaak kan gebeurtenis optreden, met als gevolg schade, voor wie. Bijvoorbeeld: door het leren van oude goedkeuringen kan het model aanvragers uit het binnenland vaker onterecht afwijzen, met als gevolg dat een groep die al minder krediet krijgt, verder buiten de boot valt.",
+   "start": 88.859,
+   "dur": 21.969,
+   "audio": true
+  },
+  {
+   "key": "V5",
+   "text": "Elk dilemma levert risico's op, aan beide kanten van de keuze. Kies je voor snelheid, dan is het risico onterechte afwijzing zonder menselijke blik. Kies je voor persoonlijke beoordeling, dan is het risico langere wachttijden, en willekeur tussen medewerkers. Beide horen in het register.",
+   "start": 111.428,
+   "dur": 19.148,
+   "audio": true
+  },
+  {
+   "key": "Q2",
+   "text": "Tussenvraag. Welke zin is een goed geschreven risico? A, het model is niet eerlijk. B, door ontbrekende inkomensgegevens kan het model mensen met informeel werk vaker afwijzen, met als gevolg dat zij geen krediet krijgen.",
+   "start": 131.476,
+   "dur": 16.588,
+   "audio": true
+  },
+  {
+   "key": "Q2b",
+   "text": "Het antwoord is B. Er staan een oorzaak, een gebeurtenis, een schade, en wie het raakt in.",
+   "start": 156.063,
+   "dur": 7.079,
+   "audio": true
+  },
+  {
+   "key": "N1",
+   "text": "Nu jij. Kies ieder een eigen dilemma voor je canvas. Leid uit elk dilemma minstens één risico af, aan beide kanten van de keuze. En schrijf het in de vaste vorm in het register van de groep.",
+   "start": 164.042,
+   "dur": 12.591,
+   "audio": true
+  }
+ ],
+ "total": 177.93,
+ "audioDir": "aud_c12",
+ "estimated": []
+}

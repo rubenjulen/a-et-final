@@ -74,6 +74,7 @@
     {
      "kind": "table",
      "size": 30,
+     "pad": 11,
      "head": [
       "",
       "Onderdeel"

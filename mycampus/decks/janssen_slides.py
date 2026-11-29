@@ -166,3 +166,32 @@ class Deck:
         with open(os.path.join(root, 'project/deck.json'), 'w', encoding='utf-8') as f:
             json.dump(idx, f, ensure_ascii=False, separators=(',', ':'))
         return idx
+
+
+# ---------- kaders: levenscyclusstrip en kaderdekking ----------
+LEVENSCYCLUS = [
+    ('Blok 1 · Analyseren', 'NIST Map, Measure · ISO 42001 cl. 4, 6.1, A.5 · AIGP I, III.A–B'),
+    ('Blok 2 · Ontwerpen', 'NIST Manage, Govern · ISO 42001 cl. 8, Annex A · AIGP III.A, IV.B'),
+    ('Blok 3 · Verantwoorden', 'NIST Measure, Manage · ISO 42001 cl. 9–10 · AIGP III.C, IV.C'),
+]
+
+
+def levenscyclus(actief):
+    """Strip onder de lesroute: waar dit college in de levenscyclus zit (actief = 1, 2 of 3)."""
+    segs = ''.join(
+        f'<div style="flex:1;background:{NAVY if i + 1 == actief else CARD};border:1px solid {NAVY if i + 1 == actief else LINE};border-radius:12px;padding:12px 18px;display:flex;flex-direction:column;gap:4px">'
+        f'<p style="font-size:22px;font-weight:700;color:{GOLD if i + 1 == actief else NAVY}">{e(t)}{" · vandaag" if i + 1 == actief else ""}</p>'
+        f'<p style="font-size:18px;line-height:1.25;color:{ON_NAVY if i + 1 == actief else MUTED}">{e(s)}</p></div>'
+        for i, (t, s) in enumerate(LEVENSCYCLUS))
+    return (f'<div style="display:flex;flex-direction:column;gap:8px">'
+            f'<p style="font-size:18px;font-weight:700;color:{BLUE_T};letter-spacing:1.5px;text-transform:uppercase">Levenscyclus · uitgelijnd met NIST AI RMF, ISO/IEC 42001 en AIGP</p>'
+            f'<div style="display:flex;gap:12px">{segs}</div></div>')
+
+
+def kaderdekking(D, rows, notes):
+    """Docentdia (niet in de studentenpdf): per deel de aansluiting op de kaders."""
+    D.frame('docent-kaders', D.kicker('Docent · kaderdekking') + D.h2('Waar dit college op aansluit', size=52) +
+            D.table(['Deel', 'AIGP', 'NIST AI RMF', 'ISO/IEC 42001', 'AI-verordening', 'CEET · IEEE'], rows, 23,
+                    ['17%', '12%', '18%', '20%', '17%', '16%']) +
+            D.p('Uitgelijnd met, geen examenvoorbereiding. AIGP Body of Knowledge v2.1 (IAPP, 2026) · NIST AI RMF 1.0 (2023) · ISO/IEC 42001:2023 · Verordening (EU) 2024/1689 · CEET CET-110 v1.5 · IEEE CertifAIEd. Volledige kruistabel: Kruistabel_certificeringen_A-ET.pdf.', 18, MUTED),
+            notes)

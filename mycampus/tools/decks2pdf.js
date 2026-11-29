@@ -17,7 +17,7 @@ function fix(h){
   for(const id of order){
     let h=fs.readFileSync(path.join(dir,'project/slides',id+'.html'),'utf8');
     const am=h.match(/<aside>([\s\S]*?)<\/aside>/);const notes=am?am[1].trim():'';
-    if(id==='docent-voorbereiding'&&mode!=='notes')continue;
+    if(id.startsWith('docent-')&&mode!=='notes')continue;
     h=fix(h.replace(/<aside>[\s\S]*?<\/aside>/,''));
     {const bf=path.join(dir,'blobs.json');if(fs.existsSync(bf)){const B=JSON.parse(fs.readFileSync(bf));for(const k in B)h=h.split('/_blob/'+k).join('file://'+path.resolve(dir,B[k]));}}
     pages+=`<div class="page">${h}</div>`;
