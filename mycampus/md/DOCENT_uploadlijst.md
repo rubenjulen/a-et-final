@@ -43,10 +43,7 @@ De bronbestanden in de scratchpad hebben nog hun werknaam; `mycampus/tools/build
 
 ### Opnamekits (docent, niet uploaden)
 
-In `99_Docent_niet_uploaden/Opnamekits/` staan de opnamekits als pdf met sprekersnotities na elke dia, per blok:
-Opnamekit Blok 0 clip 1, Opnamekit Blok 1 clips 11-13, Opnamekit Blok 1 clip 14, Opnamekit Blok 2 clips 15-17, Opnamekit Blok 2 clips 18-20, Opnamekit Blok 3 clips 21-22.
-**Let op:** de scripts in de opnamekits zijn gemaakt voor de oude weekindeling en noemen hier en daar nog een week of online sessie. Lees ze vóór het opnemen na en vervang die verwijzingen door het blok of college. Om op te nemen in PowerPoint: open het deck op claude.ai, exporteer via Share › Export naar pptx, en neem per clip op (Opnemen › Vanaf huidige dia; Exporteren › Video maken, 1080p). De mp4 komt daarna bij het blok op MyCampus.
-
+Alle kennisclips zijn nu als video gemaakt, ook clip 1 en 11 tot en met 22 (korte versies van 2,5 tot 3,5 minuut, in Janssen-huisstijl, ingesproken met dezelfde stem). De opnamekits in `99_Docent_niet_uploaden/Opnamekits/` zijn daarom alleen nog nodig als je een clip liever zelf, langer of met eigen beeld opneemt. Let op: die scripts zijn gemaakt voor de oude weekindeling en noemen hier en daar nog een week of online sessie.
 
 ### Naslag en hulpmiddelen (map 00_Algemeen/Naslag, onder Lesmateriaal)
 
@@ -70,7 +67,7 @@ Map in het pakket: `Blok0_Voorbereiden`.
 | --- | --- | --- |
 | ICT A-ET Blok 0 Voorbereiden.pdf (kennispakket 0) | Blok 0, bovenaan | Klaar |
 | Welkomstbericht | In het kennispakket (sectie Welkom); als tekstblok bij blok 0 en per e-mail | Klaar |
-| Kennisclip 1. Van deel 1 naar AI & Ethics | Blok 0 | Ontbreekt: nog opnemen (opnamekit Blok 0, clip 1) |
+| ICT A-ET Kennisclip 1.mp4 (Van deel 1 naar AI & Ethics, 2:50, korte versie in Janssen-huisstijl) | Blok 0 | Klaar |
 | ICT A-ET Kennisclip 2.mp4 | Blok 0 | Klaar |
 | ICT A-ET Kennisclip 3.mp4 | Blok 0 | Klaar |
 | ICT A-ET Kennisclip 4.mp4 (Wat is anders bij generatieve AI?, 2:49) | Blok 0 | Klaar |
@@ -102,7 +99,7 @@ Map in het pakket: `Blok1_Analyseren`.
 | ICT A-ET Kennisclip 9.mp4 (3:02), 10.mp4 (3:02) en ICT A-ET Kaderclip B.mp4 (6:26) | Blok 1, kennisclips | Klaar |
 | ICT A-ET Kennisclip 8b.mp4 (Doel gehaald, bedoeling gemist, 4:29) en ICT A-ET Kennisclip 8c.mp4 (Aanvullen of overlaten?, 4:34), in Janssen-huisstijl | Blok 1, kennisclips, na clip 8; meeleestekst in kennispakket 1 | Klaar |
 | ICT A-ET Kaderclip C.mp4 (De AI-verordening: risicoklasse en rol, 7:12) | Blok 1, kennisclips | Klaar |
-| Kennisclip 11 tot en met 14 | Blok 1 | Ontbreekt: nog op te nemen (opnamekits Blok 1) |
+| ICT A-ET Kennisclip 11.mp4 (3:35), 12.mp4 (2:58), 13.mp4 (2:41) en 14.mp4 (2:48), korte versies in Janssen-huisstijl | Blok 1, kennisclips; meeleestekst in kennispakket 1 | Klaar |
 | ICT A-ET Kennisclip 5b.mp4 (Vijf ethische kaders, 6:42, met ondertitels en twee tussenvragen) | Blok 1, kennisclips, direct na clip 5; meeleestekst staat in kennispakket 1 | Klaar |
 | ICT A-ET Kennisclip 5c.mp4 (Drie soorten black box, 4:45, met ondertitels en twee tussenvragen) | Blok 1, kennisclips, direct na clip 5b; meeleestekst staat in kennispakket 1 | Klaar |
 | ICT A-ET Practicum 2 en 3.zip (suribank_versie_A/B.csv, suribank_testset.csv, practicum2_3.ipynb) | Blok 1, bij practicum 2 en 3 (verdieping) | Klaar |
@@ -132,7 +129,7 @@ Map in het pakket: `Blok2_Ontwerpen`.
 | ICT A-ET College 3.pdf (38 dia's, zonder docentdia; met macht en regels, domeinen met hoog risico en professioneel handelen) | Blok 2, na afloop van college 3 | Klaar; panel, tijd en lokaal vooraf invullen |
 | ICT A-ET Kaderclip D.mp4 (Governance over de levenscyclus, 6:19) en ICT A-ET Kaderclip E.mp4 (ISO/IEC 42001, 6:53) | Blok 2, kennisclips | Klaar |
 | ICT A-ET Kennisclip 20b.mp4 (Wie maakt de regels?, 5:23), 20c.mp4 (Zelfde techniek, ander risico, 4:28) en 20d.mp4 (Iets aankaarten, 4:39), in Janssen-huisstijl | Blok 2, kennisclips, bij de verdieping voor college 3; meeleestekst in kennispakket 2 | Klaar |
-| Kennisclip 15 tot en met 20 | Blok 2, kennisclips | Ontbreekt: nog op te nemen (opnamekits Blok 2); tot dan de meeleestekst in kennispakket 2 |
+| ICT A-ET Kennisclip 15.mp4 (2:52), 16.mp4 (2:47), 17.mp4 (2:51), 18.mp4 (3:03), 19.mp4 (2:27) en 20.mp4 (2:39), korte versies in Janssen-huisstijl | Blok 2, kennisclips; meeleestekst in kennispakket 2 | Klaar |
 | ICT A-ET Sjabloon eindrapport.docx, Werkboek instrumenten.xlsx | Link naar Sjablonen (00_Algemeen) | Klaar |
 | Schriftelijke feedback en cijfer op Assessment 1 | MyCampus, donderdag 18 februari | Docent; feedbackformulieren in de docentmap |
 | ICT A-ET Kennischeck 2 (10 vragen en een standpunt) | Quiz in MyCampus, sluit woensdag 24 februari 23:59 | Aanmaken uit het invoerbestand of GIFT |
@@ -150,7 +147,7 @@ Map in het pakket: `Blok3_Verantwoorden`.
 | Bestand of onderdeel | Waar op MyCampus | Status |
 | --- | --- | --- |
 | ICT A-ET Blok 3 Verantwoorden.pdf (kennispakket 3) | Blok 3, bovenaan; online vanaf vrijdag 26 februari | Klaar |
-| Kennisclip 21 en 22 | Blok 3, kennisclips | Ontbreekt: nog op te nemen (opnamekit Blok 3); tot dan de meeleestekst in kennispakket 3 |
+| ICT A-ET Kennisclip 21.mp4 (2:44) en 22.mp4 (2:36), korte versies in Janssen-huisstijl | Blok 3, kennisclips; meeleestekst in kennispakket 3 | Klaar |
 | ICT A-ET Practicum 5.zip (practicum5.ipynb en de csv's) | Blok 3, bij practicum 5 (optioneel) | Klaar |
 | Hertest (practicum 4b) | Gebruikt het testlogboek uit ICT A-ET Practicum 4.zip (blok 1); moment "hertest" | Klaar |
 | ICT A-ET Sjabloon eindrapport.docx, Sjabloon reflectie.docx, AI-verklaring.docx, Peerbeoordeling.xlsx | Link naar Sjablonen (00_Algemeen) | Klaar |

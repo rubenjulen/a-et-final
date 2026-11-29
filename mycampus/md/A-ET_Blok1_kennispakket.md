@@ -95,11 +95,11 @@ Dit is de studietekst van blok 1: de theorie voor de instrumenten, het rapport e
 | Clip 9 | Fouten per groep | 3 min | Fouten per groep en eerlijkheid |
 | Clip 10 | Uitleg die werkt | 4 min | Uitleg |
 | Kaderclip B | IEEE CertifAIEd: transparantie en bias toetsen | 7 min | K4 snelle scan |
-| Clip 11 (volgt) | Volwassenheid meten, van CMM tot de Janssen-scan | 9 min | Volwassenheid meten |
-| Clip 12 (volgt) | Van dilemma naar risico | 8 min | Gap, dilemma en risico |
-| Clip 13 (volgt) | Risico's scoren en escaleren | 4 min | K6 |
+| Clip 11 | Volwassenheid meten, van CMM tot de Janssen-scan | 4 min | Volwassenheid meten |
+| Clip 12 | Van dilemma naar risico | 3 min | Gap, dilemma en risico |
+| Clip 13 | Risico's scoren en escaleren | 3 min | K6 |
 | Kaderclip C | De AI-verordening: risicoklasse en rol | 7 min | De AI-verordening |
-| Clip 14 (volgt) | Van diagnose naar plan van aanpak | 6 min | Voorlopig oordeel en plan |
+| Clip 14 | Van diagnose naar plan van aanpak | 3 min | Voorlopig oordeel en plan |
 
 ### Waar hebben we het over, en waar komt het vandaan?
 
@@ -1332,7 +1332,7 @@ Denk aan je eigen stakeholderkaart: wie hebben jullie gehoord, en wie niet?
 
 ## Bijlage: tekst van de kennisclips (meelezen)
 
-Hier staat de gesproken tekst van de clips van blok 1, in de volgorde van De kern. Waar de video stopt voor een tussenvraag, staat de vraag erbij. In de video krijg je direct feedback op je antwoord. Clips met (volgt) zijn nog niet opgenomen; lees dan deze tekst.
+Hier staat de gesproken tekst van de clips van blok 1, in de volgorde van De kern. Waar de video stopt voor een tussenvraag, staat de vraag erbij. In de video krijg je direct feedback op je antwoord.
 
 ### Clip 5. Wie beslist er eigenlijk? (3 minuten)
 
@@ -1576,55 +1576,57 @@ Hier staat de gesproken tekst van de clips van blok 1, in de volgorde van De ker
 
 **Dia 6. Samengevat.** Vier onderdelen, die passen bij domein 2, 4, 5 en 6. Kijk naar wat helpt én naar wat tegenwerkt. En onderbouw elke score met bewijs, zoals een echte beoordelaar dat doet.
 
-### Clip 11. Volwassenheid meten, van CMM tot de Janssen-scan (9 minuten) (volgt)
+### Clip 11. Volwassenheid meten, van CMM tot de Janssen-scan (4 minuten)
 
-"Met de snelle scan gaf je een eerste score per domein. Nu maak je die score hard. Eerst: waar komt het idee van volwassenheid vandaan?"
+**Dia 1. Een score die je kunt aantonen.** Met de snelle scan gaf je een eerste score per domein. Nu maak je die score hard. Eerst: waar komt het idee van volwassenheid vandaan?
 
-Eind jaren tachtig ontwikkelt het Software Engineering Institute van Carnegie Mellon University het Capability Maturity Model (CMM), in opdracht van het Amerikaanse ministerie van Defensie. Vraag: kan deze leverancier betrouwbaar software opleveren? Het antwoord zat niet in beloftes, maar in vastgelegde, herhaalbare processen.
+**Dia 2. Volwassenheid: van CMM tot de Janssen-scan.** Eind jaren tachtig ontwikkelt de Carnegie Mellon University het Capability Maturity Model, kortweg CMM, in opdracht van het Amerikaanse ministerie van Defensie. De vraag was: kan deze leverancier betrouwbaar software opleveren? Het antwoord zat niet in beloftes, maar in vastgelegde, herhaalbare processen. Het opvolgende CMMI kijkt per onderdeel: hoe goed beheerst een organisatie precies dit domein? Onze scan leent dat idee. Per domein geef je een score. Nul: niet aanwezig of onbekend. Eén: ad hoc. Twee: gedeeltelijk beheerst. Drie: aantoonbaar beheerst.
 
-De bekende vijf niveaus: van initial (het hangt af van helden) via repeatable en defined naar managed en optimizing. Het opvolgende CMMI kijkt ook per procesgebied naar capability: hoe goed beheerst een organisatie precies dít onderdeel?
+**Dia 3. Zo geef je een score.** Drie regels. Eén: een score zonder bewijs telt niet. Twee: twijfel je tussen twee niveaus, kies dan het laagste, en schrijf op wat ontbreekt. Drie: er is geen totaalscore. Goede beveiliging maakt een ontbrekende bezwaarroute niet goed.
 
-Onze scan leent dat tweede idee. Per domein: 0 niet aanwezig of onbekend, 1 ad hoc, 2 gedeeltelijk beheerst, 3 aantoonbaar beheerst. Vier niveaus, omdat je in een korte module geen fijnere verschillen betrouwbaar kunt aantonen.
+> **Tussenvraag 1.** Je twijfelt bij een domein tussen niveau één en niveau twee. Wat doe je? A. Je kiest niveau twee, want er is al iets geregeld. B. Je kiest niveau één, en schrijft op wat er ontbreekt.
 
-Regel 1: score zonder bewijs telt niet. Regel 2: bij twijfel tussen twee niveaus kies je het laagste en schrijf je op wat ontbreekt. Regel 3: geen totaalscore. Goede beveiliging compenseert geen ontbrekende bezwaarprocedure.
+**Dia 4. Hoe sterk is je bewijs?.** Hoe sterk is je bewijs? Sterk: een document, en waarneming of data die het bevestigen. Goed: een document of een concreet voorbeeld. Beperkt: één interview of uitspraak. Zwak: een aanname. Een voorbeeld bij Suribank. De werkinstructie staat toe dat medewerkers afwijken van het advies. Dat is een document. Maar bij 4 van de 211 aanvragen die een medewerker in oktober beoordeelde, week die af. Dat is data. Het document zegt niveau twee. De praktijk zegt niveau één.
 
-Sterk: document én observatie of data die het bevestigen. Goed: een document of een concreet voorbeeld. Beperkt: één interview of uitspraak. Zwak: aanname of "dat zal wel". Voorbeeld Suribank: de werkinstructie staat afwijken van het advies toe (D3, document), maar bij 4 van de 211 aanvragen die een medewerker in oktober beoordeelde, week die af (D11, data). Het document zegt 2, de praktijk zegt 1.
+**Dia 5. Volwassenheid is niet hetzelfde als risico.** Let op: volwassenheid is niet hetzelfde als risico. Een organisatie kan alles netjes geregeld hebben, en toch een toepassing draaien waarbij een fout onomkeerbaar is. En een organisatie die alles ad hoc doet, loopt met een onschuldige toepassing weinig risico. Daarom maak je ook een risicoregister.
 
-Maturity is niet hetzelfde als risico. Een organisatie kan alles netjes geregeld hebben (maturity 3) en toch een toepassing draaien waarbij een fout onomkeerbaar is. En een ad-hoc-organisatie met een onschuldige toepassing loopt weinig risico. Daarom maak je ook een risicoregister.
+> **Tussenvraag 2.** Een organisatie scoort op alle domeinen een drie. Is haar AI-toepassing daarmee veilig? A. Ja, alles is aantoonbaar beheerst. B. Niet per se: volwassenheid zegt niets over hoe groot het risico van de toepassing is.
 
-"Kies 3 tot 4 domeinen, beantwoord de vier normvragen per domein, en noteer bij elke score je bron en de sterkte van je bewijs."
+**Nu jij.** Kies drie of vier domeinen. Beantwoord per domein de normvragen. En noteer bij elke score je bron, en hoe sterk je bewijs is.
 
-### Clip 12. Van dilemma naar risico (8 minuten) (volgt)
+### Clip 12. Van dilemma naar risico (3 minuten)
 
-"In verslagen zie ik vaak één grote lijst met 'problemen'. Daarin staan waarden, klachten, keuzes en risico's door elkaar. Vandaag halen we ze uit elkaar."
+**Dia 1. Waarden, keuzes en risico's uit elkaar halen.** In verslagen zie ik vaak één grote lijst met problemen. Daarin staan waarden, klachten, keuzes en risico's door elkaar. In deze clip halen we ze uit elkaar.
 
-**Waarde**: wat we belangrijk vinden (gelijke kansen). **Kwestie**: een waarde staat onder druk (aanvragers uit het binnenland worden vaker afgewezen). **Dilemma**: een keuze tussen twee waarden die allebei zwaar wegen, waarbij je niet alles kunt hebben (snel en goedkoop beslissen of iedere aanvrager persoonlijk beoordelen). **Hazard**: een bron van mogelijke schade (een model dat leert van oude goedkeuringen). **Risico**: hazard + kans + schade. **Control**: maatregel die kans of schade verkleint. **Restrisico**: wat overblijft na de control.
+**Dia 2. Van waarde naar dilemma.** Een waarde is wat we belangrijk vinden, zoals gelijke kansen. Een kwestie: een waarde staat onder druk. Aanvragers uit het binnenland worden vaker afgewezen. Een dilemma: een keuze tussen twee waarden die allebei zwaar wegen. Snel en goedkoop beslissen, of iedere aanvrager persoonlijk beoordelen. Een hazard is een bron van mogelijke schade, zoals een model dat leert van oude goedkeuringen. Een risico is een hazard, met een kans en een schade. Een control is een maatregel die de kans of de schade kleiner maakt. Wat daarna overblijft, is het restrisico.
 
-Is het een keuze? Dan is het een dilemma. Kan het gebeuren, met een kans en een schade? Dan is het een risico. Ontbreekt er iets in de organisatie? Dan is het een maturity gap.
+> **Tussenvraag 1.** Snel en goedkoop beslissen, of iedere aanvrager persoonlijk beoordelen. Is dat een dilemma of een risico? A. Een dilemma. B. Een risico.
 
-Schrijf een risico altijd als: *Door [oorzaak] kan [gebeurtenis] optreden, met als gevolg [schade] voor [wie].* Voorbeeld: "Door het leren van historische goedkeuringen waarin binnenlandse aanvragers ondervertegenwoordigd zijn, kan het model kredietwaardige aanvragers uit het binnenland vaker afwijzen, met als gevolg uitsluiting van krediet voor een groep die al minder toegang heeft."
+**Dia 3. Zo schrijf je een risico.** Schrijf een risico altijd in dezelfde vorm: door oorzaak kan gebeurtenis optreden, met als gevolg schade, voor wie. Bijvoorbeeld: door het leren van oude goedkeuringen kan het model aanvragers uit het binnenland vaker onterecht afwijzen, met als gevolg dat een groep die al minder krediet krijgt, verder buiten de boot valt.
 
-Elk dilemma levert risico's op, aan beide kanten van de keuze. Kies je voor snelheid, dan is het risico onterechte afwijzing zonder menselijke blik. Kies je voor persoonlijke beoordeling, dan is het risico langere wachttijden en willekeur tussen medewerkers. Beide horen in het register.
+**Dia 4. Elke keuze heeft eigen risico's.** Elk dilemma levert risico's op, aan beide kanten van de keuze. Kies je voor snelheid, dan is het risico onterechte afwijzing zonder menselijke blik. Kies je voor persoonlijke beoordeling, dan is het risico langere wachttijden, en willekeur tussen medewerkers. Beide horen in het register.
 
-"Een dilemma los je niet op met een control. Je maakt een keuze, en dan beheers je de risico's van die keuze. Dat is het verschil."
+> **Tussenvraag 2.** Welke zin is een goed geschreven risico? A. Het model is niet eerlijk. B. Door ontbrekende inkomensgegevens kan het model mensen met informeel werk vaker afwijzen, met als gevolg dat zij geen krediet krijgen.
 
-"Kies ieder een eigen dilemma voor je canvas, en leid uit elk dilemma minstens één risico af voor het register van de groep."
+**Nu jij.** Kies ieder een eigen dilemma voor je canvas. Leid uit elk dilemma minstens één risico af, aan beide kanten van de keuze. En schrijf het in de vaste vorm in het register van de groep.
 
-### Clip 13. Risico's scoren en escaleren (4 minuten) (volgt)
+### Clip 13. Risico's scoren en escaleren (3 minuten)
 
-"Dit is het register. Elke rij is één risico."
+**Dia 1. Elke rij is één risico.** Dit is het risicoregister. Elke rij is één risico. Je geeft elk risico een kans en een impact.
 
-Kans 1 tot 5: zeldzaam, onwaarschijnlijk, mogelijk, waarschijnlijk, bijna zeker. Onderbouw je kans met iets: een cijfer uit het dossier, een vergelijkbaar geval, een uitkomst uit practicum 2 of 4.
+**Dia 2. Van zeldzaam tot bijna zeker.** De kans scoor je van één tot vijf: zeldzaam, onwaarschijnlijk, mogelijk, waarschijnlijk, bijna zeker. Onderbouw je kans met iets: een cijfer uit het dossier, een vergelijkbaar geval, of een uitkomst uit practicum 2 of 4.
 
-Impact 1 tot 5 (beperkt, matig, ernstig, zeer ernstig, kritiek) op vier dimensies: het individu, een groep of de samenleving, rechten en waardigheid, de organisatie. De totale impact is de **hoogste** van de vier, niet het gemiddelde. Een risico dat de organisatie weinig kost maar iemands rechten zwaar raakt, is een zwaar risico.
+**Dia 3. De hoogste telt, niet het gemiddelde.** De impact scoor je ook van één tot vijf, op vier dimensies: het individu, een groep of de samenleving, rechten en waardigheid, en de organisatie. De totale impact is de hoogste van de vier, niet het gemiddelde. Een risico dat de organisatie weinig kost, maar iemands rechten zwaar raakt, is een zwaar risico.
 
-Score = kans × impact. 1 tot 4 Low, 5 tot 9 Moderate, 10 tot 14 High, 15 tot 19 Very high, 20 tot 25 Critical.
+> **Tussenvraag 1.** Een risico scoort impact één voor de organisatie, maar vijf op rechten en waardigheid. Wat is de totale impact? A. Drie, het gemiddelde. B. Vijf, de hoogste.
 
-Escaleren los van de score als: impact op rechten 4 of hoger; de schade onomkeerbaar is; een kwetsbare groep geraakt wordt met een impact van 4 of hoger; of er geen bezwaarmogelijkheid is en de impact 3 of hoger is. Is de onzekerheid groot, noteer dan welk aanvullend onderzoek nodig is.
+**Dia 4. Vijf klassen.** De score is kans maal impact. Eén tot vier is laag. Vijf tot negen is gemiddeld. Tien tot veertien is hoog. Vijftien tot negentien is zeer hoog. En twintig tot vijfentwintig is kritiek.
 
-Een cijfer lijkt objectief. Maar één getal voor "hoe ethisch" verbergt welke waarde je hebt opgeofferd. Daarom scoren we risico's, en wegen we dilemma's met argumenten.
+**Dia 5. Vier vlaggen.** Sommige risico's escaleer je, los van de score. Als de impact op rechten vier of hoger is. Als de schade onomkeerbaar is. Als een kwetsbare groep wordt geraakt met een impact van vier of hoger. Of als er geen bezwaarmogelijkheid is, en de impact drie of hoger.
 
-"De 5 belangrijkste risico's, inherent gescoord: zonder rekening te houden met maatregelen die er nog niet zijn. Restrisico komt in Assessment 2."
+> **Tussenvraag 2.** Een risico scoort kans één en impact vier, op rechten. De score is vier: laag. Wat doe je? A. Niets, de score is laag. B. Escaleren, want de impact op rechten is vier.
+
+**Nu jij.** Kies jullie vijf belangrijkste risico's. Scoor ze inherent, dus zonder maatregelen die er nog niet zijn. En zet bij elk risico of het escaleert, en waarom.
 
 ### Kaderclip C. De AI-verordening: risicoklasse en rol (7 minuten)
 
@@ -1646,18 +1648,21 @@ Artikel 4 vraagt AI-geletterdheid van iedereen die met het systeem werkt. Mensel
 
 > **Vraag 2 in de clip.** Een maatkledingzaak laat een orderchatbot bouwen en zet die onder eigen naam op haar website. Welke rol heeft de zaak, en welke plicht geldt in elk geval?
 
-### Clip 14. Van diagnose naar plan van aanpak (6 minuten) (volgt)
+### Clip 14. Van diagnose naar plan van aanpak (3 minuten)
 
-"Jullie rapport heeft nu vier hoofdstukken analyse en een risicoregister. Het laatste deel van hoofdstuk 5 zegt: wat betekent dit, en wat gaan we nu doen?"
+**Dia 1. Wat betekent dit, en wat gaan we doen?.** Jullie rapport heeft nu vier hoofdstukken analyse en een risicoregister. Het laatste deel van hoofdstuk 5 zegt: wat betekent dit, en wat gaan we nu doen?
 
-Bewijs, gap, dilemma, risico. Het voorlopig oordeel staat aan het eind van die keten, niet ernaast. Elke zin in het oordeel moet terug te voeren zijn op iets eerder in het rapport.
+**Dia 2. Het oordeel staat aan het eind, niet ernaast.** Volg de keten: bewijs, gap, dilemma, risico. Het voorlopig oordeel staat aan het eind van die keten, niet ernaast. Elke zin in het oordeel moet terug te voeren zijn op iets eerder in het rapport. Er zijn drie oordelen: verantwoord inzetbaar, inzetbaar onder voorwaarden, en nu niet. In Assessment 1 is het oordeel voorlopig. Zeg welk oordeel je nu verwacht, en wat het nog kan veranderen.
 
-Verantwoord inzetbaar; inzetbaar onder voorwaarden; nu niet. In Assessment 1 is het oordeel *voorlopig*: zeg welk oordeel je nu verwacht en wat het zou kunnen veranderen.
+**Dia 3. Een voorlopig oordeel.** Een voorbeeld bij Suribank. Voorlopig: nu niet in de huidige vorm, wel onder voorwaarden. Voorwaarden: een bezwaarroute, een menselijke beoordeling van afwijzingen, en testen per regio. Onzeker: of de verschillen tussen regio's deels terecht zijn.
 
-"Voorlopig: nu niet in de huidige vorm, wel onder voorwaarden. Voorwaarden: een bezwaarroute, menselijke beoordeling van afwijzingen, testen per regio. Onzeker: of de verschillen tussen regio's deels terecht zijn."
+> **Tussenvraag 1.** Wat hoort in een voorlopig oordeel? A. Wat je nu verwacht, en wat het oordeel nog kan veranderen. B. Een definitief eindoordeel, zonder twijfel.
 
-Vijf vragen: welke drie risico's pakken we in het ontwerp eerst aan, en waarom? Welk bewijs ontbreekt nog, en hoe krijgen we het? Welke maatregel bouwen we met A-AI2 in, en willen we de test uit practicum 4 later opnieuw doen? Wie is eigenaar van welk hoofdstuk in Assessment 2? Wat doen we wanneer, tot 11 maart?
+**Dia 4. Vijf vragen.** Dan het plan. Vijf vragen. Welke drie risico's pakken we eerst aan, en waarom? Welk bewijs ontbreekt nog, en hoe krijgen we het? Welke maatregel bouwen we in A-AI2 in? Wie is eigenaar van welk hoofdstuk? En wat doen we wanneer, tot 11 maart?
 
-"Een plan van aanpak is geen lijst met goede voornemens. 'We gaan meer onderzoek doen' is geen plan. 'We vragen vóór 15 februari het afwijzingscijfer per filiaal op bij de afdeling krediet' wel."
+**Dia 5. Wie, wat en wanneer.** Een plan is geen lijst met goede voornemens. We gaan meer onderzoek doen, is geen plan. We vragen vóór 15 februari het afwijzingscijfer per filiaal op bij de afdeling krediet, wel.
 
-"Halve pagina tot een pagina. Kort, concreet, en het volgt uit de rest."
+> **Tussenvraag 2.** Welke regel is een echt plan? A. We gaan beter kijken naar de data. B. Ravi vraagt vóór 15 februari bij de afdeling krediet het afwijzingscijfer per filiaal op.
+
+**Nu jij.** Schrijf jullie voorlopig oordeel, met de voorwaarden en wat onzeker is. Beantwoord de vijf vragen. En houd het kort: een halve pagina tot een pagina.
+

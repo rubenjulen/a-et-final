@@ -31,7 +31,7 @@
 > Zo werk je in dit blok, in deze volgorde:
 >
 > 1. Vul het intakeformulier in. *5 minuten*
-> 2. Bekijk clip 1: Van deel 1 naar AI & Ethics. *8 minuten*
+> 2. Bekijk clip 1: Van deel 1 naar AI & Ethics. *3 minuten*
 > 3. Bekijk clip 2: Waarom maakt AI fouten? Beantwoord de vragen in de clip. *10 minuten*
 > 4. Bekijk clip 3: Fouten tellen. *7 minuten*
 > 5. Bekijk clip 4: Wat is anders bij generatieve AI? *7 minuten*
@@ -108,15 +108,15 @@ Duurt 5 minuten. De antwoorden laten zien aan welke oplossing elke groep werkt, 
 
 Bekijk de clips in deze volgorde. Elke clip stopt bij de tussenvragen; je krijgt direct feedback. De gesproken tekst staat in de bijlage achteraan, om mee te lezen.
 
-### Clip 1. Van deel 1 naar AI & Ethics (6 minuten)
+### Clip 1. Van deel 1 naar AI & Ethics (3 minuten)
 
 **Video:** [link volgt op MyCampus]
 
 **Tussenvragen in de clip**
 
-> **Tussenvraag 1.** Een chatbot beantwoordt vragen van klanten snel en meestal goed, maar klanten weten niet dat ze met een chatbot praten. Welke vraag speelt hier het meest?
->
-> A. Werkt het? B. Is het verantwoord?
+> **Tussenvraag 1.** Welke vraag hoort bij AI & Ethics? A, kan het model sneller antwoorden? B, voor wie gaat het mis als het model zich vergist?
+
+> **Tussenvraag 2.** Wat is het eindproduct van AI & Ethics? A, een nieuw prototype. B, een onderbouwd oordeel: is jullie oplossing verantwoord inzetbaar, en onder welke voorwaarden?
 
 ### Clip 2. Waarom maakt AI fouten? (6 minuten)
 
@@ -342,19 +342,21 @@ De quiz meet de voorkennis en telt niet mee voor het cijfer. Dezelfde 12 vragen 
 
 ## Bijlage: tekst van de kennisclips (meelezen)
 
-### Clip 1. Van deel 1 naar AI & Ethics (6 minuten)
+### Clip 1. Van deel 1 naar AI & Ethics (3 minuten)
 
-**Dia 1. Wat je al kunt.** In deel 1 heb je een prototype gebouwd, met data gewerkt en een proces geautomatiseerd. Je weet hoe een model leert en hoe je een chatbot of agent in elkaar zet. In deel 2 maak je die oplossing beter in A-AI2, en regel je in A-DG de data eromheen. In AI & Ethics stel je de vraag die daaronder ligt: is het verantwoord om deze oplossing zo in te zetten?
+**Dia 1. Van prototype naar verantwoorde inzet.** In deel 1 heb je een prototype gebouwd, met data gewerkt en een proces geautomatiseerd. Je weet hoe een model leert, en hoe je een chatbot of agent in elkaar zet. In deel 2 maak je die oplossing beter in A-AI2, en regel je in A-DG de data eromheen.
 
-**Dia 2. Drie vragen.** A-AI2 vraagt vooral: werkt het, en kan het groter? A-DG vraagt: zijn de data op orde, en mag het van de regels? A-ET vraagt: is het goed om het zo te doen, en voor wie gaat het mis? Een oplossing kan werken en toegestaan zijn, en toch niet verantwoord.
+**Dia 2. Werkt het, mag het, is het verantwoord?.** In AI & Ethics stel je de vraag die daaronder ligt. A-AI2 vraagt vooral: werkt het, en kan het groter? A-DG vraagt: zijn de data op orde, en mag het van de regels? A-ET vraagt: is het goed om het zo te doen, en voor wie gaat het mis? Een oplossing kan werken en toegestaan zijn, en toch niet verantwoord. Denk aan een chatbot die snel antwoordt, maar mensen zonder smartphone buitensluit.
 
-*[Tussenvraag 1: de video stopt; beantwoord de vraag.]*
+> **Tussenvraag 1.** Welke vraag hoort bij AI & Ethics? A, kan het model sneller antwoorden? B, voor wie gaat het mis als het model zich vergist?
 
-**Dia 3. Je begint niet bij nul.** In A-AI1 heb je de ethische kant van je prototype al besproken. Zoek die evaluatie op. Wat jullie toen zagen, is het begin van de nulmeting in blok 1. Nu gaan we dieper: met bewijs, met de mensen die de gevolgen merken, en met maatregelen die jullie echt inbouwen.
+**Dia 3. Van evaluatie in A-AI1 naar nulmeting.** Je begint niet bij nul. In A-AI1 heb je de ethische kant van je prototype al besproken. Zoek die evaluatie op. Wat jullie toen zagen, is het begin van de nulmeting in blok 1. Nu gaan we dieper: met bewijs, met de mensen die de gevolgen merken, en met maatregelen die jullie echt inbouwen.
 
-**Dia 4. Het eindproduct.** Aan het eind van de module beantwoord je één vraag over jullie eigen oplossing: is die verantwoord inzetbaar, en onder welke voorwaarden? De maatregelen die jullie bedenken, bouwen jullie in A-AI2 in en laten jullie zien op de AI Solutions Day.
+**Dia 4. Eén vraag over jullie eigen oplossing.** Aan het eind van de module beantwoord je één vraag over jullie eigen oplossing: is die verantwoord inzetbaar, en onder welke voorwaarden? De maatregelen die jullie bedenken, bouwen jullie in A-AI2 in, en laten jullie zien op de AI Solutions Day.
 
-**Dia 5. Samengevat.** Je kent de techniek. Nu kijk je naar de mensen die de gevolgen merken. We beginnen bij de fouten die AI maakt: daarover gaan clip 2 en 3.
+> **Tussenvraag 2.** Wat is het eindproduct van AI & Ethics? A, een nieuw prototype. B, een onderbouwd oordeel: is jullie oplossing verantwoord inzetbaar, en onder welke voorwaarden?
+
+**Nu jij.** Zoek de ethische evaluatie uit A-AI1 op. Schrijf in één zin wat jullie oplossing doet, en voor wie. En noteer één groep die er misschien minder goed van wordt.
 
 ### Clip 2. Waarom maakt AI fouten? (6 minuten)
 

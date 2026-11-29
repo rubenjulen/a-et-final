@@ -6,7 +6,7 @@ Map in het pakket: `Blok0_Voorbereiden`.
 | --- | --- | --- |
 | ICT A-ET Blok 0 Voorbereiden.pdf (kennispakket 0) | Blok 0, bovenaan | Klaar |
 | Welkomstbericht | In het kennispakket (sectie Welkom); als tekstblok bij blok 0 en per e-mail | Klaar |
-| Kennisclip 1. Van deel 1 naar AI & Ethics | Blok 0 | Ontbreekt: nog opnemen (opnamekit Blok 0, clip 1) |
+| ICT A-ET Kennisclip 1.mp4 (Van deel 1 naar AI & Ethics, 2:50, korte versie in Janssen-huisstijl) | Blok 0 | Klaar |
 | ICT A-ET Kennisclip 2.mp4 | Blok 0 | Klaar |
 | ICT A-ET Kennisclip 3.mp4 | Blok 0 | Klaar |
 | ICT A-ET Kennisclip 4.mp4 (Wat is anders bij generatieve AI?, 2:49) | Blok 0 | Klaar |

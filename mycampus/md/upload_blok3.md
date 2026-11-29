@@ -5,7 +5,7 @@ Map in het pakket: `Blok3_Verantwoorden`.
 | Bestand of onderdeel | Waar op MyCampus | Status |
 | --- | --- | --- |
 | ICT A-ET Blok 3 Verantwoorden.pdf (kennispakket 3) | Blok 3, bovenaan; online vanaf vrijdag 26 februari | Klaar |
-| Kennisclip 21 en 22 | Blok 3, kennisclips | Ontbreekt: nog op te nemen (opnamekit Blok 3); tot dan de meeleestekst in kennispakket 3 |
+| ICT A-ET Kennisclip 21.mp4 (2:44) en 22.mp4 (2:36), korte versies in Janssen-huisstijl | Blok 3, kennisclips; meeleestekst in kennispakket 3 | Klaar |
 | ICT A-ET Practicum 5.zip (practicum5.ipynb en de csv's) | Blok 3, bij practicum 5 (optioneel) | Klaar |
 | Hertest (practicum 4b) | Gebruikt het testlogboek uit ICT A-ET Practicum 4.zip (blok 1); moment "hertest" | Klaar |
 | ICT A-ET Sjabloon eindrapport.docx, Sjabloon reflectie.docx, AI-verklaring.docx, Peerbeoordeling.xlsx | Link naar Sjablonen (00_Algemeen) | Klaar |

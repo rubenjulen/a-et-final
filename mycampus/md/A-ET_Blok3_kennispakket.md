@@ -93,8 +93,8 @@ Dit is de studietekst van blok 3: de theorie voor H8, het beslismemo en kennisch
 
 | Clip | Titel | Duur | Hoort bij |
 | --- | --- | --- | --- |
-| Clip 21 (volgt) | Monitoren met grenzen en acties | 8 min | Waarom een model na een jaar anders werkt; Monitoren met grenzen en acties; Incidentroute en stopcriterium |
-| Clip 22 (volgt) | Het beslismemo | 7 min | Het beslismemo en de drie oordelen; "Nu niet" is een volwaardig advies; Restrisico |
+| Clip 21 | Monitoren met grenzen en acties | 3 min | Waarom een model na een jaar anders werkt; Monitoren met grenzen en acties; Incidentroute en stopcriterium |
+| Clip 22 | Het beslismemo | 3 min | Het beslismemo en de drie oordelen; "Nu niet" is een volwaardig advies; Restrisico |
 
 Kaderclip E over ISO/IEC 42001 bekeek je in blok 2. Hier komt alleen terug wat je voor H8 en het beslismemo nodig hebt.
 
@@ -1089,42 +1089,41 @@ In je eindrapport heb je met al deze onderwerpen gewerkt. Het risicoregister, de
 
 ## Bijlage: tekst van de kennisclips (meelezen)
 
-Hier staat de gesproken tekst van de clips van blok 3, in de volgorde van De kern. Clips met (volgt) zijn nog niet opgenomen; lees dan deze tekst.
+Hier staat de gesproken tekst van de clips van blok 3, in de volgorde van De kern.
 
-### Clip 21. Monitoren met grenzen en acties (8 minuten) (volgt)
+### Clip 21. Monitoren met grenzen en acties (3 minuten)
 
-"Een model dat vandaag goed werkt, werkt over een jaar misschien niet meer. Hoe merk je dat?"
+**Dia 1. Werkt het over een jaar nog?.** Een model dat vandaag goed werkt, werkt over een jaar misschien niet meer. Andere klanten, inflatie, een nieuwe wet, een nieuw filiaal. Het model kent alleen het verleden waarvan het leerde.
 
-**De wereld verandert.** Andere klanten, inflatie, een nieuwe wet, een nieuw filiaal. Het model kent alleen het verleden waarvan het leerde. Er zijn twee soorten verandering: in **wie** er aanvraagt (de invoer), en in **wat** er gebeurt (de uitkomst).
+**Dia 2. Monitor de invoer én de uitkomst.** Wacht niet op de uitkomst. Of een lening wordt terugbetaald, zie je pas na maanden. Wie er aanvraagt, en wat er wordt besloten, zie je meteen. Monitor allebei.
 
-**Niet wachten op de uitkomst.** Uitkomsten, zoals of een lening wordt terugbetaald, zie je pas na maanden of jaren. Invoer en beslissingen zie je meteen: het aandeel aanvragers uit het binnenland, het mediane inkomen, het percentage goedkeuringen per groep. Monitor allebei. Veranderingen in de invoer meet A-DG; jullie zorgen dat iemand besluit als daar een alarm afgaat. Practicum 5 laat zien waarom.
+**Dia 3. Wat volg je?.** Er zijn drie soorten ethische signalen. Groepsverschillen: fouten en afwijzingen per groep. Proces: het aandeel afwijkingen door medewerkers, bezwaren op tijd afgehandeld, overdrachten aan een mens. En mensen: klachten, gegronde bezwaren, en signalen van medewerkers.
 
-**Drie soorten ethische signalen.** Groepsverschillen: fouten en afwijzingen per groep, goedkeuringen per groep. Proces: het aandeel afwijkingen door medewerkers, bezwaren binnen de termijn afgehandeld, en bij een chatbot de overdrachten aan een mens. Mensen: klachten, gegronde bezwaren, signalen van medewerkers. Nauwkeurigheid en storingen meet A-AI2, de kwaliteit van de data A-DG.
+> **Tussenvraag 1.** Het aandeel afwijzingen in het binnenland stijgt. Welk soort signaal is dat? A. Een groepsverschil. B. Een procesignaal.
 
-**Vijf onderdelen.** Wat meet je, hoe vaak, wie meet het, wat is de grens, en wat gebeurt er als die wordt overschreden, door wie? "Zonder grens is het een getal. Zonder actie is het een alarm dat niemand hoort."
+**Dia 4. Een getal wordt pas een signaal met een grens en een actie.** Elk signaal heeft vijf onderdelen: wat meet je, hoe vaak, wie meet het, wat is de grens, en wat gebeurt er als die wordt overschreden, door wie? Zonder grens is het een getal. Zonder actie is het een alarm dat niemand hoort. Er zijn drie niveaus van actie. Onderzoeken. Bijsturen: de drempel aanpassen, of meer gevallen naar een mens. En stilzetten: terug naar handwerk.
 
-**Een grens is een bestuurlijke keuze.** Stel er een voor met een reden: "het verschil dat we in practicum 2 en 4 zagen", of "het niveau van vóór de invoering". Zeg wie hem vaststelt. Begin streng, en versoepel als je meer weet.
+**Dia 5. Incidentroute en stopcriterium.** En twee vaste regels. De incidentroute: wat is een incident, wie meldt het aan wie, en binnen welke termijn? En het stopcriterium: wanneer gaat het systeem uit, en wie beslist dat?
 
-**Drie niveaus.** Onderzoeken. Bijsturen: de drempel aanpassen, meer gevallen naar een mens. Stilzetten, en terug naar handmatig. De RACI zegt wie wat besluit.
+> **Tussenvraag 2.** Een groep meet elke maand het verschil in afwijzingen tussen regio's, maar spreekt geen grens af. Wat ontbreekt? A. Een grens, en wat er gebeurt als die wordt overschreden. B. Een tweede meting per week.
 
-**Twee vaste regels.** De incidentroute: wat is een incident, wie meldt het aan wie, en binnen welke termijn? En het stopcriterium: wanneer gaat het systeem uit of terug naar handwerk, en wie beslist dat? Zo sluit je de cyclus van ISO/IEC 42001.
+**Nu jij.** Kies vijf tot acht ethische signalen, uit alle drie de soorten. Geef elk signaal de vijf onderdelen. En schrijf een incidentroute en een stopcriterium. Dat is hoofdstuk 8.
 
-"Vijf tot acht ethische signalen, uit alle drie de soorten, elk met de vijf onderdelen. En een incidentroute en een stopcriterium. Dat is hoofdstuk 8."
+### Clip 22. Het beslismemo (3 minuten)
 
-### Clip 22. Het beslismemo (7 minuten) (volgt)
+**Dia 1. Wat leest een directeur wel?.** Een directeur leest jullie rapport van twaalf pagina's niet. Wel één pagina. Wat moet daar staan?
 
-"Een directeur leest jullie rapport van 12 pagina's niet. Wel één pagina. Wat moet daar staan?"
+**Dia 2. Kies het oordeel dat uit het rapport volgt.** Eerst het oordeel. Er zijn er drie. Verantwoord inzetbaar: de risico's zijn beheerst, doorgaan met monitoring. Inzetbaar onder voorwaarden: doorgaan mag, mits bepaalde maatregelen er op tijd zijn. En nu niet: de risico's zijn te groot, of niet te beheersen binnen redelijke tijd. Nu niet telt even zwaar als de andere twee.
 
-**Drie oordelen.** Verantwoord inzetbaar: de risico's zijn beheerst; doorgaan, met monitoring. Inzetbaar onder voorwaarden: doorgaan mag, mits bepaalde maatregelen er op tijd zijn; zo niet, dan stoppen of terugschalen. Nu niet: de risico's zijn te groot, of niet te beheersen binnen redelijke tijd; stoppen, herontwerpen of niet beginnen.
+**Dia 3. De opbouw van het memo.** Het memo heeft zeven vaste onderdelen. Het oordeel in de eerste zin. Waarom, met twee of drie redenen, waarvan minstens één uit een eigen test. Wat het oplevert. De voorwaarden. Het restrisico, en wie het accepteert. Wat het oordeel kan veranderen. En de volgende review, met het stopcriterium.
 
-**Zeven vaste onderdelen.** Het oordeel in de eerste zin. Dan waarom: twee of drie redenen, waarvan minstens één uit een eigen test, of uit de hertest als jullie die deden. Dan wat het oplevert, en de voorwaarden: toetsbaar, met termijn en eigenaar. Dan het restrisico en wie het accepteert, en wat het oordeel kan veranderen. Tot slot de managementreview, met het stopcriterium en de datum van de volgende review.
+> **Tussenvraag 1.** Waar staat het oordeel in het beslismemo? A. In de eerste zin. B. Aan het eind, na de onderbouwing.
 
-**Toetsbare voorwaarden.** "De bezwaarroute werkt binnen drie maanden" is beter dan "er komt een bezwaarroute". Nog beter: "Werkt de bezwaarroute op 1 juli niet, dan gaan alle afwijzingen weer handmatig."
+**Dia 4. Van belofte naar afspraak.** Maak de voorwaarden toetsbaar. De bezwaarroute werkt binnen drie maanden, is beter dan: er komt een bezwaarroute. Nog beter: werkt de bezwaarroute op 1 juli niet, dan gaan alle afwijzingen weer handmatig.
 
-**Noem de baten.** Een memo dat alleen risico's noemt, overtuigt geen directeur. Bij Suribank ging de doorlooptijd van 14 naar 1,6 werkdagen, en dat is voor klanten echt iets waard.
+**Dia 5. Wat levert het op?.** Noem ook de baten. Een memo dat alleen risico's noemt, overtuigt geen directeur. Bij Suribank ging de doorlooptijd van veertien naar 1,6 werkdagen. Dat is voor klanten echt iets waard. En verwijs naar het rapport, in plaats van het te herhalen.
 
-**Verwijzen, niet herhalen.** Het memo herhaalt het rapport niet. Het verwijst ernaar: "zie hoofdstuk 8".
+> **Tussenvraag 2.** Welke voorwaarde is het sterkst? A. Er komt een bezwaarroute. B. Werkt de bezwaarroute op 1 juli niet, dan gaan alle afwijzingen weer handmatig.
 
-**"Nu niet" telt even zwaar.** Kies het oordeel dat uit het rapport volgt, niet het oordeel dat de organisatie wil horen.
+**Nu jij.** Schrijf het memo op één pagina. Kies het oordeel dat uit het rapport volgt, niet het oordeel dat de organisatie wil horen. En lees het voor aan iemand die het rapport niet kent.
 
-"Eén pagina. Lees hem voor aan iemand die het rapport niet kent. Begrijpt die wat er moet gebeuren, door wie, en wanneer?"

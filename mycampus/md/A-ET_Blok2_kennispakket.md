@@ -80,13 +80,13 @@ Dit is de studietekst van blok 2: de theorie voor de instrumenten, het rapport e
 
 | Clip | Titel | Duur | Hoort bij |
 | --- | --- | --- | --- |
-| Clip 15 (volgt) | De gewenste situatie bepalen | 7 min | De gewenste situatie en proportionaliteit |
-| Clip 16 (volgt) | Van risico naar toetsbare eis | 8 min | Van risico naar toetsbare eis |
-| Clip 17 (volgt) | Maatregelen ontwerpen, en wat overblijft | 8 min | Maatregelen en restrisico |
+| Clip 15 | De gewenste situatie bepalen | 3 min | De gewenste situatie en proportionaliteit |
+| Clip 16 | Van risico naar toetsbare eis | 3 min | Van risico naar toetsbare eis |
+| Clip 17 | Maatregelen ontwerpen, en wat overblijft | 3 min | Maatregelen en restrisico |
 | Kaderclip D | Governance over de levenscyclus: leveranciers en AI-agents (AIGP) | 6 min | Governance, leveranciers en AI-agents |
-| Clip 18 (volgt) | Menselijke controle die werkt | 9 min | Menselijke controle die werkt |
-| Clip 19 (volgt) | Bezwaar en herstel | 7 min | Bezwaar en herstel |
-| Clip 20 (volgt) | Transparantie en rolverdeling | 8 min | Transparantie en rolverdeling |
+| Clip 18 | Menselijke controle die werkt | 3 min | Menselijke controle die werkt |
+| Clip 19 | Bezwaar en herstel | 2 min | Bezwaar en herstel |
+| Clip 20 | Transparantie en rolverdeling | 3 min | Transparantie en rolverdeling |
 | Kaderclip E | ISO/IEC 42001: van maatregel naar managementsysteem | 7 min | Van maatregel naar managementsysteem |
 | Clip 20b | Wie maakt de regels? | 5 min | Verdieping bij college 3: macht, governance en regels |
 | Clip 20c | Zelfde techniek, ander risico | 4 min | Verdieping bij college 3: AI in domeinen met hoog risico |
@@ -1009,57 +1009,59 @@ Denk aan je eigen maatregelen: welke maatregel kost iets aan nauwkeurigheid of s
 
 ## Bijlage: tekst van de kennisclips (meelezen)
 
-Hier staat de gesproken tekst van de clips van blok 2, in de volgorde van De kern. Waar de clip een vraag stelt, staat de vraag erbij. Clips met (volgt) zijn nog niet opgenomen; lees dan deze tekst.
+Hier staat de gesproken tekst van de clips van blok 2, in de volgorde van De kern. Waar de clip een vraag stelt, staat de vraag erbij.
 
-### Clip 15. De gewenste situatie bepalen (7 minuten) (volgt)
+### Clip 15. De gewenste situatie bepalen (3 minuten)
 
-"In blok 1 maten jullie waar de organisatie staat. Nu de vraag: waar moet ze staan? Niet overal op 3."
+**Dia 1. Waar moet de organisatie staan?.** In blok 1 maten jullie waar de organisatie staat. Nu de vraag: waar moet ze staan? Het antwoord is niet: overal op niveau drie.
 
-**Twee bronnen voor de norm.** Wat de norm vraagt: de UNESCO-aanbeveling (menselijk toezicht, transparantie, non-discriminatie, verantwoording), het NIST AI RMF, en in Suriname de Grondwet (artikel 8 lid 2, non-discriminatie). Een privacywet is er nog niet; het ontwerp ligt er wel. Een organisatie die vooruitkijkt, houdt daar al rekening mee. Bij generatieve AI geldt ter vergelijking de transparantieplicht uit de Europese AI-verordening: gebruikers moeten weten dat ze met AI te maken hebben. Wat er op het spel staat: de risico's uit jullie register.
+**Dia 2. Wat de norm vraagt, wat er op het spel staat.** De norm haal je uit twee bronnen. Eén: wat de norm vraagt. De UNESCO-aanbeveling, het NIST AI RMF, en in Suriname de Grondwet, met artikel 8 over non-discriminatie. Een privacywet is er nog niet, het ontwerp wel. Twee: wat er op het spel staat. Dat zijn de risico's uit jullie register.
 
-**Proportionaliteit.** Vuistregel: doelniveau 3 voor domeinen waar een High of hoger risico ligt, of een escalatievlag staat. Niveau 2 waar een basisniveau genoeg is. Niveau 1 alleen als het domein voor deze toepassing nauwelijks speelt, en zeg dan waarom. Niveau 3 overal is niet ambitieus maar onrealistisch: het kost geld en aandacht die naar de echte risico's moet.
+**Dia 3. Zwaar waar het moet, licht waar het kan.** Dan de proportionaliteit. Een vuistregel. Doelniveau drie voor domeinen met een hoog risico of een escalatievlag. Niveau twee waar een basis genoeg is. Niveau één alleen als het domein nauwelijks speelt, en zeg dan waarom. Overal niveau drie is niet ambitieus, maar onrealistisch. Het kost geld en aandacht die naar de echte risico's moet.
 
-**Gap en prioriteit.** Gap = doelniveau min huidig niveau. Prioriteit is niet hetzelfde als de grootte van de gap. Een gap van 1 in een domein met een kritisch risico gaat voor een gap van 2 in een domein zonder groot risico. Kies hoog, midden of laag, en zeg waarom.
+> **Tussenvraag 1.** Een groep zet het doelniveau op drie voor alle elf domeinen. Wat is het probleem? A. Er is geen probleem: hoe hoger, hoe beter. B. Het is onrealistisch, en de aandacht gaat niet naar de echte risico's.
 
-**Voorbeeld Suribank.** Domein 7 (menselijke controle en bezwaar): nu 1, doel 3, prioriteit hoog, want vier risico's escaleren (deels) omdat bezwaar ontbreekt. Domein 8 (security): nu 2, doel 2, geen gap. Dat mag.
+**Dia 4. Gap = doel − nu. Prioriteit volgt het risico..** De gap is het doelniveau min het huidige niveau. Maar prioriteit is niet hetzelfde als de grootte van de gap. Een gap van één in een domein met een kritisch risico gaat voor een gap van twee in een domein zonder groot risico.
 
-"Doelniveau, gap en prioriteit voor alle elf domeinen, met één zin onderbouwing per domein. Gebruik het als onderbouwing van de eisen in hoofdstuk 6."
+**Dia 5. Twee domeinen.** Een voorbeeld bij Suribank. Menselijke controle en bezwaar: nu één, doel drie, prioriteit hoog, want vier risico's escaleren omdat bezwaar ontbreekt. Security: nu twee, doel twee. Geen gap. Dat mag.
 
-### Clip 16. Van risico naar toetsbare eis (8 minuten) (volgt)
+> **Tussenvraag 2.** Welke gap gaat voor? A. Een gap van twee in een domein zonder groot risico. B. Een gap van één in een domein met een kritisch risico.
 
-"Een risico zegt wat er mis kan gaan. Een eis zegt wat er waar moet zijn om dat te voorkomen. Vandaag de stap daartussen."
+**Nu jij.** Geef voor alle elf domeinen een doelniveau, de gap en een prioriteit. Onderbouw elk domein met één zin. En gebruik dat als basis voor de eisen in hoofdstuk 6.
 
-**Vier responsen.** Vermijden: de activiteit stoppen of het risicovolle deel eruit halen (geslacht niet meer gebruiken). Verminderen: kans of impact verkleinen met maatregelen. Delen: een deel van de gevolgen bij een ander leggen, zoals via een contract. Accepteren: bewust niets extra doen, met een eigenaar die dat besluit draagt. In het werkboek heten ze Avoid/stop, Treat of Redesign, Transfer en Accept.
+### Clip 16. Van risico naar toetsbare eis (3 minuten)
 
-**Delen is zelden genoeg.** Een contract met de leverancier verschuift kosten, maar de klant die onterecht wordt afgewezen, heeft daar niets aan. Bij risico's voor mensen is delen hooguit een aanvulling.
+**Dia 1. Van wat mis kan gaan naar wat waar moet zijn.** Een risico zegt wat er mis kan gaan. Een eis zegt wat er waar moet zijn om dat te voorkomen. In deze clip de stap daartussen.
 
-**Ontwerpdoel.** Het ontwerpdoel is het risico omgedraaid, in gewone taal: "Aanvragers uit het binnenland worden niet vaker onterecht afgewezen dan aanvragers aan de kust."
+**Dia 2. Vermijden, verminderen, delen of accepteren.** Per risico kies je eerst een respons. Vermijden: het risicovolle deel stoppen, zoals geslacht niet meer gebruiken. Verminderen: kans of impact kleiner maken met maatregelen. Delen: een deel van de gevolgen bij een ander leggen, zoals via een contract. Of accepteren: bewust niets extra doen, met een eigenaar die dat besluit draagt. Let op: delen is zelden genoeg. Een contract met de leverancier verschuift kosten. Maar de klant die onterecht wordt afgewezen, heeft daar niets aan.
 
-**De eis.** Een eis zegt wat er aantoonbaar waar moet zijn, en heeft een acceptatiecriterium: hoe weet je dat het gelukt is? Voorbeeld: "Vóór ingebruikname worden prestaties en fouttypen per relevante groep getest; overschrijding van vooraf bepaalde grenzen blokkeert ingebruikname of vereist herontwerp."
+> **Tussenvraag 1.** Een bank sluit een contract waarin de leverancier de kosten van fouten betaalt. Welke respons is dat? A. Verminderen. B. Delen.
 
-**Toets voor een eis.** Kan iemand anders over drie maanden zeggen of hieraan is voldaan? Zo nee, dan is het een wens. "Het model moet eerlijk zijn" is een wens.
+**Dia 3. Het risico omgedraaid, en toetsbaar gemaakt.** Dan het ontwerpdoel: het risico omgedraaid, in gewone taal. Aanvragers uit het binnenland worden niet vaker onterecht afgewezen dan aanvragers aan de kust. En de eis: wat er aantoonbaar waar moet zijn, met een acceptatiecriterium. Vóór ingebruikname worden de prestaties per groep getest. Wordt een vooraf bepaalde grens overschreden, dan gaat het systeem niet live.
 
-**Grenzen.** Moet je een grens noemen, zoals een maximaal verschil tussen groepen? Stel er een voor met een reden, en zeg wie hem moet vaststellen. Een grens is een bestuurlijke keuze, geen technisch feit.
+**Dia 4. Kan iemand anders nagaan of eraan is voldaan?.** De toets voor een eis: kan iemand anders over drie maanden zeggen of hieraan is voldaan? Zo nee, dan is het een wens. Het model moet eerlijk zijn, is een wens. En een grens, zoals een maximaal verschil tussen groepen, is een bestuurlijke keuze. Stel er een voor, met een reden, en zeg wie hem vaststelt.
 
-"Voor elk van je vijf risico's: respons, ontwerpdoel, en een of twee eisen met acceptatiecriterium."
+> **Tussenvraag 2.** Welke zin is een toetsbare eis? A. Het model moet eerlijk zijn. B. Vóór livegang wordt per regio getest, en bij meer dan vijf procentpunt verschil in onterechte afwijzingen gaat het systeem niet live.
 
-### Clip 17. Maatregelen ontwerpen, en wat overblijft (8 minuten) (volgt)
+**Nu jij.** Kies voor elk van je vijf risico's een respons. Schrijf het ontwerpdoel. En formuleer één of twee eisen, met een acceptatiecriterium.
 
-"'Maak beleid' en 'zorg voor transparantie' zijn geen maatregelen. Vandaag: wat wel."
+### Clip 17. Maatregelen ontwerpen, en wat overblijft (3 minuten)
 
-**Drie functies.** Voorkomen: het gaat niet mis (geslacht uit het model). Opsporen: je merkt het als het misgaat (subgroeptest per kwartaal). Herstellen: je maakt het goed (herbeoordeling van afgewezen aanvragen). Een sterk ontwerp heeft per belangrijk risico minstens twee van de drie.
+**Dia 1. “Maak beleid” is geen maatregel.** Maak beleid, en zorg voor transparantie, zijn geen maatregelen. In deze clip: wat wel.
 
-**Vijf soorten.** Techniek, data en model, proces, mens, governance. Een risico dat ontstaat door hoe mensen werken (automation bias), los je niet alleen met techniek op. Bij generatieve AI zijn typische maatregelen: een AI-melding, overdracht aan een mens, beperkte kennisbronnen, geen persoonsgegevens naar een externe dienst, en een vaste testset met lastige vragen.
+**Dia 2. Voorkomen, opsporen, herstellen.** Een maatregel heeft een functie. Voorkomen: het gaat niet mis, zoals geslacht uit het model halen. Opsporen: je merkt het als het misgaat, zoals een test per groep, elk kwartaal. Herstellen: je maakt het goed, zoals een herbeoordeling van afgewezen aanvragen. Een sterk ontwerp heeft per belangrijk risico minstens twee van de drie.
 
-**Wanneer is een maatregel bruikbaar?** Vijf vragen: wat is het doel, wie is eigenaar, hoe werkt het precies, welk bewijs laat zien dat het gebeurt, en hoe controleer je dat het werkt? Voor jullie project komt er één bij: wie bouwt het in, het team in A-AI2 of de partner?
+**Dia 3. Niet alles is techniek.** Er zijn vijf soorten: techniek, data en model, proces, mens, en governance. Een risico dat ontstaat door hoe mensen werken, los je niet alleen met techniek op. Bij een chatbot zijn typische maatregelen: een AI-melding, overdracht aan een mens, en geen persoonsgegevens naar een externe dienst.
 
-**Control\_Catalog.** Het tabblad geeft patronen als "menselijke beoordeling verplicht", "bezwaar en herbeoordeling" en "subgroeptest". "Gebruik het als inspiratie, niet als boodschappenlijst."
+> **Tussenvraag 1.** Een kwartaaltest die verschillen tussen groepen laat zien. Welke functie heeft die maatregel? A. Voorkomen. B. Opsporen.
 
-**Restrisico.** Schat na de maatregelen opnieuw kans en impact. Maatregelen die opsporen of herstellen, verlagen vaak de impact; maatregelen die voorkomen vooral de kans. Blijft de impact op rechten hoog, dan blijft het besluit bij de directie.
+**Dia 4. Zes vragen bij elke maatregel.** Wanneer is een maatregel bruikbaar? Stel zes vragen. Wat is het doel? Wie is eigenaar? Hoe werkt het precies? Welk bewijs laat zien dat het gebeurt? Hoe controleer je dat het werkt? En wie bouwt het in: het team in A-AI2, of de partner?
 
-"Een restrisico van 1 bij alles is niet geloofwaardig. Wat kan er ondanks je maatregelen nog misgaan?"
+**Dia 5. Wat blijft er over?.** Dan het restrisico. Schat na de maatregelen opnieuw de kans en de impact. Maatregelen die voorkomen, verlagen vooral de kans. Maatregelen die opsporen of herstellen, verlagen vaak de impact. Blijft de impact op rechten hoog, dan blijft het besluit bij de directie. En een restrisico van één bij alles, is niet geloofwaardig.
 
-"Twee tot drie maatregelen per risico, met eigenaar, verificatie en een afspraak met A-AI2, en een eerste inschatting van het restrisico."
+> **Tussenvraag 2.** Een groep zet het restrisico van alle risico's op één. Wat zeg je? A, prima, de maatregelen werken. B, niet geloofwaardig: wat kan er ondanks de maatregelen nog misgaan?
+
+**Nu jij.** Kies twee tot drie maatregelen per risico, met een eigenaar en een controle. Maak een afspraak met A-AI2 over wat jullie inbouwen. En schat eerlijk het restrisico.
 
 ### Kaderclip D. Governance over de levenscyclus: leveranciers en AI-agents (AIGP) (6 minuten)
 
@@ -1081,53 +1083,51 @@ Hier staat de gesproken tekst van de clips van blok 2, in de volgorde van De ker
 
 > **Vraag 2 in de clip.** Een orderagent mag zelf bestellingen plaatsen, tot elk bedrag. Welke maatregelen passen het best?
 
-### Clip 18. Menselijke controle die werkt (9 minuten) (volgt)
+### Clip 18. Menselijke controle die werkt (3 minuten)
 
-"Bijna elk AI-ontwerp zegt: er zit een mens tussen. Vandaag: wanneer betekent dat iets, en wanneer is het een stempel?"
+**Dia 1. Controle, of een stempel?.** Bijna elk AI-ontwerp zegt: er zit een mens tussen. Maar wanneer betekent dat iets, en wanneer is het een stempel?
 
-**Drie posities.** Mens in de lus: elk besluit gaat langs een mens. Mens op de lus: het systeem beslist, een mens houdt toezicht en kan ingrijpen. Mens aan het roer: een mens bepaalt of, waar en hoe het systeem wordt ingezet. Welke past, hangt af van de impact van het besluit.
+**Dia 2. In, op of aan het roer.** Er zijn drie posities. Mens in de lus: elk besluit gaat langs een mens. Mens op de lus: het systeem beslist, een mens houdt toezicht en kan ingrijpen. Mens aan het roer: een mens bepaalt of, waar en hoe het systeem wordt ingezet. Welke past, hangt af van de impact van het besluit. Het gevaar is automation bias. Mensen volgen een systeem vaker dan goed is, vooral bij tijdsdruk. Bij Suribank weken medewerkers bij 4 van de 211 dossiers af. Een medewerker zei: als het model het zegt, ligt het niet bij mij.
 
-**Automation bias.** Mensen volgen een systeem vaker dan goed is, vooral bij tijdsdruk, als afwijken moeite kost, of als zij de verantwoordelijkheid krijgen wanneer het misgaat. Suribank: 4 afwijkingen op 211 dossiers, en "als het model het zegt, ligt het niet bij mij" (D8).
+> **Tussenvraag 1.** Bij welke positie beslist het systeem zelf, en kijkt een mens mee om in te grijpen? A. Mens in de lus. B. Mens op de lus.
 
-**Zes voorwaarden.** Informatie: ziet waarom het systeem dit adviseert. Tijd: genoeg om echt te kijken. Kennis: weet wanneer het systeem niet te vertrouwen is. Bevoegdheid: mag afwijken zonder toestemming vooraf. Cultuur: afwijken met een reden is normaal en wordt niet afgestraft. Registratie: afwijkingen worden bijgehouden, zodat je ziet of de controle werkt. Mist er één, dan wordt de mens een stempel. De AI-verordening vraagt bij hoog risico hetzelfde: wie toezicht houdt, begrijpt wat het systeem kan, kent automation bias, mag afwijken en kan het systeem stoppen (artikel 14).
+**Dia 3. Mist er één, dan wordt de mens een stempel.** Zes voorwaarden maken controle echt. Informatie: zie je waarom het systeem dit adviseert? Tijd: genoeg om echt te kijken. Kennis: weet je wanneer het systeem niet te vertrouwen is? Bevoegdheid: mag je afwijken? Cultuur: is afwijken normaal? En registratie: worden afwijkingen bijgehouden? Mist er één, dan wordt de mens een stempel.
 
-**Wanneer moet een mens kijken?** Leg vooraf vast welke gevallen altijd naar een mens gaan: afwijzingen, scores dicht bij de drempel, kwetsbare groepen, onvolledige gegevens. Dat is de reviewtrigger. En wanneer gaat het hoger op? Dat is de escalatietrigger.
+**Dia 4. Vooraf vastleggen, en testen.** Leg vooraf vast welke gevallen altijd naar een mens gaan: afwijzingen, scores dicht bij de drempel, kwetsbare groepen. Bij een chatbot betekent controle vooral: wanneer draagt hij over aan een mens? Bij bezwaar, bij boosheid, bij een kwetsbare situatie, en altijd als de gebruiker erom vraagt. En test of het werkt. Leg medewerkers een dossier voor waarin het model aantoonbaar fout zit. Wijken ze af? Zo niet, dan werkt de controle niet.
 
-**Bij een chatbot.** Een chatbot beslist vaak niet, maar praat. Menselijke controle betekent hier vooral: wanneer draagt de chatbot over aan een mens? Bij bezwaar, bij boosheid, bij een kwetsbare situatie, bij een belangrijke beslissing, en altijd als de gebruiker erom vraagt. De zes voorwaarden gelden ook: wie leest gesprekken mee, wanneer grijpt een medewerker in, en wordt elke overdracht geregistreerd?
+> **Tussenvraag 2.** Medewerkers hebben vijftien seconden per dossier, en worden afgerekend op elke afwijking. Welke voorwaarden ontbreken? A. Tijd en cultuur. B. Informatie en kennis.
 
-**Testen.** Test of de controle werkt: leg medewerkers een dossier voor waarin het model aantoonbaar fout zit. Wijken ze af? Zo niet, dan werkt de controle niet. Bij een chatbot: de vragen over mens spreken uit de testset van practicum 4.
+**Nu jij.** Kies de belangrijkste beslissing in jullie toepassing. Kies de positie van de mens. En ontwerp de controle met alle zes voorwaarden, en een test die laat zien of het werkt.
 
-"Ontwerp de menselijke controle voor de belangrijkste beslissing in jullie toepassing, met alle zes de voorwaarden."
+### Clip 19. Bezwaar en herstel (2 minuten)
 
-### Clip 19. Bezwaar en herstel (7 minuten) (volgt)
+**Dia 1. Wat gebeurt er met wie geraakt wordt?.** Elk systeem maakt fouten. De vraag is: wat gebeurt er dan met de mens die geraakt wordt?
 
-"Elk systeem maakt fouten. De vraag is: wat gebeurt er dan met de mens die geraakt wordt?"
+**Dia 2. Een bezwaarroute die werkt.** Een goede bezwaarroute heeft zes kenmerken. Bekend: het staat in het besluit zelf. Laagdrempelig: geen advocaat of formulier van vijf pagina's nodig. Met uitleg: je weet waartegen je bezwaar maakt. Onafhankelijk: iemand die niet bij het eerste besluit betrokken was. Snel: met een vaste termijn. En herstellend: krijg je gelijk, dan wordt de schade goedgemaakt.
 
-**Zes kenmerken van een goede route.** Bekend: het staat in het besluit zelf. Laagdrempelig: geen advocaat of formulier van vijf pagina's nodig. Met uitleg: je weet waartegen je bezwaar maakt. Onafhankelijk: iemand die niet bij het eerste besluit betrokken was. Snel: een vaste termijn. Herstellend: bij gelijk wordt de schade goedgemaakt.
+> **Tussenvraag 1.** Een klant moet een formulier van vijf pagina's invullen, en weet niet waarom ze is afgewezen. Welke kenmerken ontbreken? A. Laagdrempelig en met uitleg. B. Snel en onafhankelijk.
 
-**De zevende: leren.** Elk gegrond bezwaar is een signaal. Hoeveel bezwaren, waarover, en wat doen we ermee in het model en het proces? Zonder die terugkoppeling blijft dezelfde fout terugkomen.
+**Dia 3. Leren van elk bezwaar.** Er is een zevende: leren. Elk gegrond bezwaar is een signaal. Hoeveel bezwaren komen er, waarover, en wat doen we ermee in het model en het proces? Zonder die terugkoppeling komt dezelfde fout steeds terug. In de toeslagenaffaire kregen ouders lang geen inzicht in hun dossier. En als ze het kregen, was veel zwartgelakt. Ze wisten niet waartegen ze bezwaar maakten.
 
-**Toeslagenaffaire.** Ouders kregen lang geen inzicht in hun dossier, en als ze het kregen, was veel zwartgelakt. Ze wisten niet waartegen ze bezwaar maakten. Zie de kerncasus.
+**Dia 4. Herstel is meer dan geld.** En herstel is meer dan geld. Een excuus. Het besluit herzien. Gegevens corrigeren. Een label verwijderen. Vraag je af: wat is herstel voor jouw getroffene?
 
-**Herstel is meer dan geld.** Een excuus, het besluit herzien, gegevens corrigeren, een label verwijderen. Vraag: wat is herstel voor jouw getroffene?
+> **Tussenvraag 2.** Een bank telt elk gegrond bezwaar, en past het model aan als dezelfde fout vaak terugkomt. Welk kenmerk is dat? A. Leren. B. Onafhankelijk.
 
-"Ontwerp de bezwaarroute en toets hem aan de zes kenmerken."
+**Nu jij.** Ontwerp de bezwaarroute voor jullie getroffene. Toets hem aan de zes kenmerken, plus leren. En schrijf op wat herstel voor deze persoon betekent.
 
-### Clip 20. Transparantie en rolverdeling (8 minuten) (volgt)
+### Clip 20. Transparantie en rolverdeling (3 minuten)
 
-"Transparantie is niet: alles publiceren. Het is: elke doelgroep weet wat zij nodig heeft om te begrijpen, te controleren of bezwaar te maken."
+**Dia 1. Niet alles publiceren, maar het juiste delen.** Transparantie is niet: alles publiceren. Het is: elke doelgroep weet wat ze nodig heeft om te begrijpen, te controleren, of bezwaar te maken.
 
-**Drie doelgroepen.** Getroffenen: dat er een systeem meebeslist, waarvoor, wat de uitkomst betekent, hoe bezwaar werkt. Gebruikers (medewerkers): wat het systeem kan en niet kan, en waarom het dit adviseert. Toezicht en directie: hoe het werkt, hoe het presteert, wat er is gelogd. In blok 2 schrijven jullie de verklaring voor de eerste groep.
+**Dia 2. Wie moet wat weten?.** Er zijn drie doelgroepen. Getroffenen: dat er een systeem meebeslist, waarvoor, en hoe bezwaar werkt. Medewerkers: wat het systeem kan en niet kan, en waarom het dit adviseert. Toezicht en directie: hoe het werkt, hoe het presteert, en wat er is gelogd. In blok 2 schrijven jullie de verklaring voor de eerste groep. Schrijf begrijpelijk: korte zinnen, geen vakjargon, de belangrijkste informatie eerst. Bij een chatbot moeten mensen weten dat ze met AI praten, aan het begin van het gesprek. En de organisatie blijft verantwoordelijk voor wat haar chatbot zegt.
 
-**Begrijpelijk schrijven.** Korte zinnen, geen vakjargon, de belangrijkste informatie eerst. Toets: kan iemand zonder opleiding in IT na één keer lezen zeggen wat er gebeurt en wat ze kan doen?
+> **Tussenvraag 1.** Waar meldt een chatbot het best dat hij AI is? A. In de privacyverklaring op de website. B. Aan het begin van het gesprek.
 
-**Bij een chatbot.** Mensen moeten weten dat ze met AI praten, op het moment dat het speelt: aan het begin van het gesprek, niet alleen in een verklaring op de website. In Europa is dat een plicht (AI-verordening, artikel 50); in Suriname een goede maatstaf. En de organisatie blijft verantwoordelijk voor wat haar chatbot zegt: denk aan Air Canada uit blok 1.
+**Dia 3. De RACI.** Dan de rolverdeling, in een RACI. Per besluit of activiteit: Responsible voert uit. Accountable is eindverantwoordelijk, en dat is er precies één. Consulted wordt vooraf gevraagd. Informed hoort het achteraf. De belangrijkste vragen voor de RACI: wie mag het systeem stoppen? Wie besluit over hertraining? Wie accepteert het restrisico? Bij Suribank wist niemand het. Ik neem aan de directie, zei een medewerker.
 
-**RACI.** Per besluit of activiteit: Responsible (voert uit), Accountable (eindverantwoordelijk, precies één), Consulted (wordt vooraf gevraagd), Informed (wordt achteraf geïnformeerd). Werkboek, tabblad Governance\_RACI.
+> **Tussenvraag 2.** Bij het besluit om het systeem te stoppen staan drie mensen als Accountable. Wat is het probleem? A. Er moet precies één eindverantwoordelijke zijn. B. Er moeten meer mensen Consulted zijn.
 
-**Beslisbevoegdheden.** De belangrijkste vragen voor de RACI: wie mag het systeem stoppen, wie besluit over hertraining, wie accepteert restrisico? Suribank wist het niet: "Ik neem aan de directie" (D7). De RACI gaat over deze ethische beslissingen; technisch beheer staat in A-AI2, databeheer in A-DG.
-
-"Een transparantieverklaring van één A4, en een RACI met minstens acht activiteiten."
+**Nu jij.** Schrijf een transparantieverklaring van één A4 voor de getroffenen. Maak een RACI met minstens acht activiteiten. En zet bij stoppen, hertrainen en restrisico precies één A.
 
 ### Kaderclip E. ISO/IEC 42001: van maatregel naar managementsysteem (7 minuten)
 

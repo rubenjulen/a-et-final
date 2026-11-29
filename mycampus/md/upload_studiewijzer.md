@@ -40,10 +40,7 @@ De bronbestanden in de scratchpad hebben nog hun werknaam; `mycampus/tools/build
 
 ## Opnamekits (docent, niet uploaden)
 
-In `99_Docent_niet_uploaden/Opnamekits/` staan de opnamekits als pdf met sprekersnotities na elke dia, per blok:
-Opnamekit Blok 0 clip 1, Opnamekit Blok 1 clips 11-13, Opnamekit Blok 1 clip 14, Opnamekit Blok 2 clips 15-17, Opnamekit Blok 2 clips 18-20, Opnamekit Blok 3 clips 21-22.
-**Let op:** de scripts in de opnamekits zijn gemaakt voor de oude weekindeling en noemen hier en daar nog een week of online sessie. Lees ze vóór het opnemen na en vervang die verwijzingen door het blok of college. Om op te nemen in PowerPoint: open het deck op claude.ai, exporteer via Share › Export naar pptx, en neem per clip op (Opnemen › Vanaf huidige dia; Exporteren › Video maken, 1080p). De mp4 komt daarna bij het blok op MyCampus.
-
+Alle kennisclips zijn nu als video gemaakt, ook clip 1 en 11 tot en met 22 (korte versies van 2,5 tot 3,5 minuut, in Janssen-huisstijl, ingesproken met dezelfde stem). De opnamekits in `99_Docent_niet_uploaden/Opnamekits/` zijn daarom alleen nog nodig als je een clip liever zelf, langer of met eigen beeld opneemt. Let op: die scripts zijn gemaakt voor de oude weekindeling en noemen hier en daar nog een week of online sessie.
 
 ## Naslag en hulpmiddelen (map 00_Algemeen/Naslag, onder Lesmateriaal)
 

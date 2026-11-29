@@ -48,6 +48,7 @@ cp "$PDF/A-ET_Blok3_kennispakket.pdf" "$B3/$P Blok 3 Verantwoorden.pdf"
 cp "$PDF/A-ET_College1_dias.pdf" "$B1/$P College 1.pdf"
 cp "$PDF/A-ET_College2_dias.pdf" "$B1/$P College 2.pdf"
 cp "$PDF/A-ET_College3_dias.pdf" "$B2/$P College 3.pdf"
+cp "$OUT/week0/Kennisclip1_Van_deel_1_naar_AI_en_Ethics_Matilda.mp4" "$B0/$P Kennisclip 1.mp4"
 cp "$OUT/week0/Kennisclip2_Waarom_maakt_AI_fouten_Matilda.mp4" "$B0/$P Kennisclip 2.mp4"
 cp "$OUT/week0/Kennisclip3_Fouten_tellen_Matilda.mp4"          "$B0/$P Kennisclip 3.mp4"
 cp "$OUT/week0/Kennisclip4_Wat_is_anders_bij_generatieve_AI_Matilda.mp4" "$B0/$P Kennisclip 4.mp4"
@@ -63,6 +64,12 @@ cp "$OUT/blok2/Kaderclip_E_ISO_42001_Matilda.mp4" "$B2/$P Kaderclip E.mp4"
 cp "$OUT/blok2/Kennisclip20b_Wie_maakt_de_regels_Matilda.mp4" "$B2/$P Kennisclip 20b.mp4"
 cp "$OUT/blok2/Kennisclip20c_Zelfde_techniek_ander_risico_Matilda.mp4" "$B2/$P Kennisclip 20c.mp4"
 cp "$OUT/blok2/Kennisclip20d_Iets_aankaarten_Matilda.mp4" "$B2/$P Kennisclip 20d.mp4"
+for f in Kennisclip11_Volwassenheid_meten:11 Kennisclip12_Van_dilemma_naar_risico:12 Kennisclip13_Risicos_scoren_en_escaleren:13 Kennisclip14_Van_diagnose_naar_plan_van_aanpak:14; do
+  cp "$OUT/blok1/${f%%:*}_Matilda.mp4" "$B1/$P Kennisclip ${f#*:}.mp4"; done
+for f in Kennisclip15_De_gewenste_situatie_bepalen:15 Kennisclip16_Van_risico_naar_toetsbare_eis:16 Kennisclip17_Maatregelen_ontwerpen:17 Kennisclip18_Menselijke_controle_die_werkt:18 Kennisclip19_Bezwaar_en_herstel:19 Kennisclip20_Transparantie_en_rolverdeling:20; do
+  cp "$OUT/blok2/${f%%:*}_Matilda.mp4" "$B2/$P Kennisclip ${f#*:}.mp4"; done
+for f in Kennisclip21_Monitoren_met_grenzen_en_acties:21 Kennisclip22_Het_beslismemo:22; do
+  cp "$OUT/blok3/${f%%:*}_Matilda.mp4" "$B3/$P Kennisclip ${f#*:}.mp4"; done
 cp "$OUT/blok1/Kennisclip5b_Vijf_ethische_kaders_Matilda.mp4"   "$B1/$P Kennisclip 5b.mp4"
 cp "$OUT/blok1/Kennisclip5c_Drie_soorten_black_box_Matilda.mp4"  "$B1/$P Kennisclip 5c.mp4"
 # Practica als zip; binnen de zip blijven de originele namen (notebooks lezen de csv's op naam)

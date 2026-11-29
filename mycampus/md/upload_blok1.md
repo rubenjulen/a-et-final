@@ -13,7 +13,7 @@ Map in het pakket: `Blok1_Analyseren`.
 | ICT A-ET Kennisclip 9.mp4 (3:02), 10.mp4 (3:02) en ICT A-ET Kaderclip B.mp4 (6:26) | Blok 1, kennisclips | Klaar |
 | ICT A-ET Kennisclip 8b.mp4 (Doel gehaald, bedoeling gemist, 4:29) en ICT A-ET Kennisclip 8c.mp4 (Aanvullen of overlaten?, 4:34), in Janssen-huisstijl | Blok 1, kennisclips, na clip 8; meeleestekst in kennispakket 1 | Klaar |
 | ICT A-ET Kaderclip C.mp4 (De AI-verordening: risicoklasse en rol, 7:12) | Blok 1, kennisclips | Klaar |
-| Kennisclip 11 tot en met 14 | Blok 1 | Ontbreekt: nog op te nemen (opnamekits Blok 1) |
+| ICT A-ET Kennisclip 11.mp4 (3:35), 12.mp4 (2:58), 13.mp4 (2:41) en 14.mp4 (2:48), korte versies in Janssen-huisstijl | Blok 1, kennisclips; meeleestekst in kennispakket 1 | Klaar |
 | ICT A-ET Kennisclip 5b.mp4 (Vijf ethische kaders, 6:42, met ondertitels en twee tussenvragen) | Blok 1, kennisclips, direct na clip 5; meeleestekst staat in kennispakket 1 | Klaar |
 | ICT A-ET Kennisclip 5c.mp4 (Drie soorten black box, 4:45, met ondertitels en twee tussenvragen) | Blok 1, kennisclips, direct na clip 5b; meeleestekst staat in kennispakket 1 | Klaar |
 | ICT A-ET Practicum 2 en 3.zip (suribank_versie_A/B.csv, suribank_testset.csv, practicum2_3.ipynb) | Blok 1, bij practicum 2 en 3 (verdieping) | Klaar |
