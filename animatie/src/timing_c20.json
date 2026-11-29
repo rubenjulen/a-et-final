@@ -25,60 +25,60 @@
    "key": "V3",
    "text": "Schrijf begrijpelijk: korte zinnen, geen vakjargon, de belangrijkste informatie eerst. Bij een chatbot moeten mensen weten dat ze met AI praten, aan het begin van het gesprek. En de organisatie blijft verantwoordelijk voor wat haar chatbot zegt.",
    "start": 41.203,
-   "dur": 16.196,
+   "dur": 15.726,
    "audio": true
   },
   {
    "key": "Q1",
    "text": "Tussenvraag. Waar meldt een chatbot het best dat hij AI is? A, in de privacyverklaring op de website. B, aan het begin van het gesprek.",
-   "start": 58.299,
-   "dur": 10.762,
+   "start": 57.829,
+   "dur": 11.076,
    "audio": true
   },
   {
    "key": "Q1b",
    "text": "Het antwoord is B. Mensen moeten het weten op het moment dat het speelt.",
-   "start": 77.061,
+   "start": 76.905,
    "dur": 4.519,
    "audio": true
   },
   {
    "key": "V4",
    "text": "Dan de rolverdeling, in een RACI. Per besluit of activiteit: Responsible voert uit. Accountable is eindverantwoordelijk, en dat is er precies één. Consulted wordt vooraf gevraagd. Informed hoort het achteraf.",
-   "start": 82.48,
+   "start": 82.324,
    "dur": 16.771,
    "audio": true
   },
   {
    "key": "V5",
    "text": "De belangrijkste vragen voor de RACI: wie mag het systeem stoppen? Wie besluit over hertraining? Wie accepteert het restrisico? Bij Suribank wist niemand het. Ik neem aan de directie, zei een medewerker.",
-   "start": 99.851,
+   "start": 99.695,
    "dur": 15.073,
    "audio": true
   },
   {
    "key": "Q2",
    "text": "Tussenvraag. Bij het besluit om het systeem te stoppen staan drie mensen als Accountable. Wat is het probleem? A, er moet precies één eindverantwoordelijke zijn. B, er moeten meer mensen Consulted zijn.",
-   "start": 115.824,
+   "start": 115.668,
    "dur": 14.524,
    "audio": true
   },
   {
    "key": "Q2b",
    "text": "Het antwoord is A. Met drie eindverantwoordelijken is niemand het echt.",
-   "start": 138.348,
+   "start": 138.192,
    "dur": 4.598,
    "audio": true
   },
   {
    "key": "N1",
    "text": "Nu jij. Schrijf een transparantieverklaring van één A4 voor de getroffenen. Maak een RACI met minstens acht activiteiten. En zet bij stoppen, hertrainen en restrisico precies één A.",
-   "start": 143.845,
+   "start": 143.689,
    "dur": 13.793,
    "audio": true
   }
  ],
- "total": 158.94,
+ "total": 158.78,
  "audioDir": "aud_c20",
  "estimated": []
 }

@@ -18,235 +18,235 @@
    "key": "d1b",
    "text": "In AI ontstaat bias zelden doordat iemand het zo wil.",
    "start": 13.463,
-   "dur": 3.709,
+   "dur": 3.631,
    "audio": true
   },
   {
    "key": "d1c",
    "text": "Het sluipt erin via de data, het label, de keuzes van de bouwer of het gebruik.",
-   "start": 17.573,
+   "start": 17.495,
    "dur": 5.329,
    "audio": true
   },
   {
    "key": "d1d",
    "text": "We bekijken zes bronnen, en daarna drie die ontstaan als het systeem draait.",
-   "start": 23.302,
+   "start": 23.224,
    "dur": 4.598,
    "audio": true
   },
   {
    "key": "d2a",
    "text": "Eén: historische bias. De data weerspiegelt een verleden dat al ongelijk was.",
-   "start": 28.799,
+   "start": 28.721,
    "dur": 6.034,
    "audio": true
   },
   {
    "key": "d2b",
    "text": "Als Suribank vroeger weinig leningen gaf aan mensen met informeel werk, leert een model dat die groep minder kredietwaardig is, ook als dat vooral een gevolg was van eerdere keuzes.",
-   "start": 35.333,
+   "start": 35.255,
    "dur": 11.311,
    "audio": true
   },
   {
    "key": "d3a",
    "text": "Twee: representatiebias. Een groep komt te weinig voor in de data.",
-   "start": 47.544,
+   "start": 47.466,
    "dur": 5.146,
    "audio": true
   },
   {
    "key": "d3b",
    "text": "In de Suribank-data komt 17% van de aanvragen uit het binnenland.",
-   "start": 53.191,
+   "start": 53.113,
    "dur": 4.284,
    "audio": true
   },
   {
    "key": "d3c",
    "text": "Over die groep weet het model dus minder. Dit was ook de oorzaak bij Gender Shades.",
-   "start": 57.975,
+   "start": 57.897,
    "dur": 4.911,
    "audio": true
   },
   {
    "key": "d4a",
    "text": "Drie: meetbias. Een kenmerk wordt voor de ene groep slechter gemeten dan voor de andere.",
-   "start": 63.786,
+   "start": 63.708,
    "dur": 5.799,
    "audio": true
   },
   {
    "key": "d4b",
    "text": "Wie een vaste baan heeft, kan het inkomen met een loonstrook aantonen.",
-   "start": 70.085,
+   "start": 70.007,
    "dur": 3.971,
    "audio": true
   },
   {
    "key": "d4c",
    "text": "Wie informeel werkt, vaak niet: het inkomen ontbreekt of wordt te laag ingeschat.",
-   "start": 74.456,
+   "start": 74.378,
    "dur": 5.486,
    "audio": true
   },
   {
    "key": "q1",
    "text": "Tussenvraag één. Bij mensen met informeel werk ontbreekt vaker het inkomen in de data. Welke bron van bias is dit? A: meetbias. B: gebruiksbias.",
-   "start": 80.841,
+   "start": 80.763,
    "dur": 13.087,
    "audio": true
   },
   {
    "key": "a1",
    "text": "Het antwoord is A: meetbias. Het inkomen wordt voor die groep slechter gemeten.",
-   "start": 101.929,
+   "start": 101.851,
    "dur": 6.609,
    "audio": true
   },
   {
    "key": "d5a",
    "text": "Vier: labelbias. Het label zelf is scheef.",
-   "start": 109.438,
+   "start": 109.36,
    "dur": 3.788,
    "audio": true
   },
   {
    "key": "d5b",
    "text": "De bank weet alleen of iemand terugbetaalde als die persoon destijds een lening kreeg.",
-   "start": 113.625,
+   "start": 113.547,
    "dur": 4.911,
    "audio": true
   },
   {
    "key": "d5c",
    "text": "Wie werd afgewezen, ontbreekt. Het model leert dus van een voorselectie.",
-   "start": 118.936,
+   "start": 118.858,
    "dur": 4.833,
    "audio": true
   },
   {
    "key": "d6a",
    "text": "Vijf: aggregatiebias. Eén model voor iedereen kan voor de meeste mensen goed werken en voor een kleine groep slecht.",
-   "start": 124.669,
+   "start": 124.591,
    "dur": 8.046,
    "audio": true
   },
   {
    "key": "d6b",
    "text": "Het gemiddelde verbergt dat. Daarom meet je prestaties per groep.",
-   "start": 133.215,
+   "start": 133.137,
    "dur": 4.127,
    "audio": true
   },
   {
    "key": "d7a",
    "text": "Zes: gebruiksbias. Een model wordt gebruikt voor een situatie waarvoor het niet gemaakt is, of anders dan bedoeld.",
-   "start": 138.242,
+   "start": 138.164,
    "dur": 8.124,
    "audio": true
   },
   {
    "key": "d7b",
    "text": "Bijvoorbeeld een model dat in de stad is getraind en nu ook in het binnenland wordt ingezet.",
-   "start": 146.866,
+   "start": 146.788,
    "dur": 4.754,
    "audio": true
   },
   {
    "key": "d7c",
    "text": "Als het systeem draait, komen er nog drie bij.",
-   "start": 152.52,
+   "start": 152.442,
    "dur": 2.691,
    "audio": true
   },
   {
    "key": "d7d",
    "text": "Algoritmische bias: het doel van het model bevoordeelt de grootste groep, omdat die het gemiddelde bepaalt.",
-   "start": 155.711,
+   "start": 155.633,
    "dur": 6.687,
    "audio": true
   },
   {
    "key": "d7e",
    "text": "Interactiebias: gebruikers sturen het systeem bij met hun vragen en feedback, en fouten versterken zichzelf.",
-   "start": 162.798,
+   "start": 162.72,
    "dur": 7.158,
    "audio": true
   },
   {
    "key": "d7f",
    "text": "Bevestigingsbias: het systeem bevestigt wat de makers of gebruikers al dachten.",
-   "start": 170.356,
+   "start": 170.278,
    "dur": 5.329,
    "audio": true
   },
   {
    "key": "d7g",
    "text": "Samen vormen ze een feedbacklus. Laat een fraudemodel vooral in één wijk controleren, dan vind je daar meer fraude, en leert het model dat die wijk riskanter is.",
-   "start": 176.185,
+   "start": 176.107,
    "dur": 10.031,
    "audio": true
   },
   {
    "key": "d8a",
    "text": "Bias is een technisch begrip. Discriminatie is een juridisch en ethisch begrip: een ongerechtvaardigd onderscheid.",
-   "start": 187.116,
+   "start": 187.038,
    "dur": 7.889,
    "audio": true
   },
   {
    "key": "d8b",
    "text": "De Surinaamse Grondwet verbiedt in artikel 8 discriminatie op onder meer geboorte, geslacht, ras en godsdienst, maar ook op economische positie en sociale omstandigheden.",
-   "start": 195.505,
+   "start": 195.427,
    "dur": 11.651,
    "audio": true
   },
   {
    "key": "d8c",
    "text": "Voor een kredietmodel is dat interessant: rekening houden met inkomen is nodig om te beoordelen of iemand kan terugbetalen.",
-   "start": 207.656,
+   "start": 207.578,
    "dur": 7.158,
    "audio": true
   },
   {
    "key": "d8d",
    "text": "De vraag is dus niet of er onderscheid is, maar of het gerechtvaardigd en proportioneel is.",
-   "start": 215.213,
+   "start": 215.135,
    "dur": 5.068,
    "audio": true
   },
   {
    "key": "q2",
    "text": "Tussenvraag twee. Een kredietmodel houdt rekening met inkomen. Is dat discriminatie op grond van economische positie? A: ja, altijd. B: niet zonder meer: terugbetaalcapaciteit is een legitiem doel, maar het onderscheid moet proportioneel zijn en niet verder gaan dan nodig.",
-   "start": 221.181,
+   "start": 221.103,
    "dur": 20.767,
    "audio": true
   },
   {
    "key": "a2",
    "text": "Het antwoord is B. Onderscheid is niet altijd discriminatie; het moet gerechtvaardigd en proportioneel zijn.",
-   "start": 249.948,
+   "start": 249.87,
    "dur": 7.314,
    "audio": true
   },
   {
    "key": "d9a",
    "text": "Samengevat. Zes bronnen: historisch, representatie, meting, label, aggregatie en gebruik. En als het systeem draait: algoritmische bias, interactiebias en bevestigingsbias.",
-   "start": 258.162,
+   "start": 258.084,
    "dur": 15.882,
    "audio": true
   },
   {
    "key": "d9b",
    "text": "Bias is technisch; of het discriminatie is, vraagt om een ethische en juridische afweging.",
-   "start": 274.545,
+   "start": 274.467,
    "dur": 5.878,
    "audio": true
   }
  ],
- "total": 282.42,
+ "total": 282.34,
  "audioDir": "aud_c6",
  "estimated": []
 }

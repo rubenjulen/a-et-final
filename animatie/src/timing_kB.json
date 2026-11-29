@@ -4,389 +4,389 @@
    "key": "B0a",
    "text": "Kaderclip B: hoe toets je of een AI-systeem eerlijk en open werkt?",
    "start": 0.8,
-   "dur": 5.251,
+   "dur": 4.833,
    "audio": true
   },
   {
    "key": "B0b",
    "text": "In clip 9 en 10 zag je fouten per groep en uitleg die werkt. Nu kijk je mee met een echte beoordelaar.",
-   "start": 6.551,
+   "start": 6.133,
    "dur": 8.986,
    "audio": true
   },
   {
    "key": "B1a",
    "text": "IEEE is de grootste beroepsvereniging van ingenieurs ter wereld.",
-   "start": 16.437,
+   "start": 16.019,
    "dur": 4.049,
    "audio": true
   },
   {
    "key": "B1b",
    "text": "Met CertifAIEd beoordeelt IEEE of een AI-systeem ethisch werkt. Een systeem dat slaagt, krijgt een keurmerk.",
-   "start": 20.986,
-   "dur": 7.889,
+   "start": 20.568,
+   "dur": 7.706,
    "audio": true
   },
   {
    "key": "B1c",
    "text": "Er is ook een certificaat voor de mensen die zulke beoordelingen doen. Je kijkt dus mee met een vak.",
-   "start": 29.375,
+   "start": 28.774,
    "dur": 6.609,
    "audio": true
   },
   {
    "key": "B1d",
    "text": "Een beoordelaar kijkt naar vier onderdelen: transparantie, verantwoording, algoritmische bias en privacy.",
-   "start": 36.484,
+   "start": 35.883,
    "dur": 8.359,
    "audio": true
   },
   {
    "key": "B1e",
    "text": "Die vier ken je al. In ons kader horen ze bij de laag wat.",
-   "start": 45.343,
+   "start": 44.742,
    "dur": 4.206,
    "audio": true
   },
   {
    "key": "B1f",
    "text": "Transparantie is domein 6. Verantwoording is domein 2. Bias is domein 5. En privacy is domein 4.",
-   "start": 50.049,
+   "start": 49.448,
    "dur": 8.829,
    "audio": true
   },
   {
    "key": "B1g",
    "text": "Privacy werk je vooral uit bij A-DG. In deze clip gaat het om transparantie en bias.",
-   "start": 59.378,
+   "start": 58.777,
    "dur": 6.531,
    "audio": true
   },
   {
    "key": "B2a",
    "text": "Per onderdeel kijkt CertifAIEd naar twee soorten factoren.",
-   "start": 66.809,
+   "start": 66.208,
    "dur": 3.474,
    "audio": true
   },
   {
    "key": "B2b",
    "text": "Drivers maken het waarschijnlijker dat een systeem ethisch werkt.",
-   "start": 70.783,
+   "start": 70.182,
    "dur": 3.474,
    "audio": true
   },
   {
    "key": "B2c",
    "text": "Inhibitors werken het tegen, vaak om redenen die je best begrijpt.",
-   "start": 74.757,
+   "start": 74.156,
    "dur": 4.127,
    "audio": true
   },
   {
    "key": "B2d",
    "text": "Een bedrijf wil geen claims. Of het wil een slim idee niet weggeven aan de concurrent.",
-   "start": 79.384,
+   "start": 78.783,
    "dur": 5.407,
    "audio": true
   },
   {
    "key": "B2e",
    "text": "Wie alleen naar de drivers kijkt, ziet goede bedoelingen. Wie ook naar de inhibitors kijkt, ziet waarom die bedoelingen in de praktijk stranden.",
-   "start": 85.292,
+   "start": 84.691,
    "dur": 8.046,
    "audio": true
   },
   {
    "key": "B3a",
    "text": "Neem de orderagent van Frisco Installaties.",
-   "start": 94.238,
+   "start": 93.637,
    "dur": 2.769,
    "audio": true
   },
   {
    "key": "B3b",
    "text": "Een klant die denkt dat hij een medewerker spreekt, vertrouwt een belofte over prijs of levertijd. Klopt die niet, dan voelt hij zich bedrogen.",
-   "start": 97.507,
+   "start": 96.906,
    "dur": 8.124,
    "audio": true
   },
   {
    "key": "B3c",
    "text": "Bij transparantie is een driver dat de klant meteen weet dat die met AI praat.",
-   "start": 106.131,
-   "dur": 4.911,
+   "start": 105.53,
+   "dur": 4.676,
    "audio": true
   },
   {
    "key": "B3d",
    "text": "Een andere driver: de werking is helder beschreven. Wat kan de agent wel, en wat niet?",
-   "start": 111.542,
+   "start": 110.706,
    "dur": 5.956,
    "audio": true
   },
   {
    "key": "B3e",
    "text": "De klant kan ingrijpen en feedback geven, en er is een alternatief: een medewerker.",
-   "start": 117.998,
+   "start": 117.162,
    "dur": 5.564,
    "audio": true
   },
   {
    "key": "B3f",
    "text": "Ook telt of het systeem zich voorspelbaar gedraagt, en of de organisatie dat volhoudt, van ontwerp tot gebruik.",
-   "start": 124.062,
+   "start": 123.226,
    "dur": 6.687,
    "audio": true
   },
   {
    "key": "B4a",
    "text": "Daartegenover staan drie inhibitors.",
-   "start": 131.249,
+   "start": 130.413,
    "dur": 2.847,
    "audio": true
   },
   {
    "key": "B4b",
    "text": "Gedrag verhullen: het systeem verbergt wat het doet, of probeert mensen ongemerkt te sturen.",
-   "start": 134.596,
+   "start": 133.76,
    "dur": 5.721,
    "audio": true
   },
   {
    "key": "B4c",
    "text": "Angst voor aansprakelijkheid: je vertelt zo weinig mogelijk, zodat niemand je kan aanspreken.",
-   "start": 140.817,
+   "start": 139.981,
    "dur": 5.564,
    "audio": true
   },
   {
    "key": "B4d",
    "text": "En een bedrijfsgeheim beschermen: de werking blijft dicht, omdat een concurrent zou kunnen meekijken.",
-   "start": 146.881,
+   "start": 146.045,
    "dur": 5.642,
    "audio": true
   },
   {
    "key": "B4e",
    "text": "Stel dat Frisco niet mag zeggen welke taaldienst de agent gebruikt, omdat het contract met de leverancier dat verbiedt. Dan weet de klant ook niet waar zijn gegevens heen gaan.",
-   "start": 153.024,
+   "start": 152.188,
    "dur": 9.482,
    "audio": true
   },
   {
    "key": "B4f",
    "text": "Zegt een organisatie: dat kunnen we niet vertellen? Dan zit er vaak een van die drie achter. Vraag dan welke.",
-   "start": 163.006,
+   "start": 162.17,
    "dur": 7.314,
    "audio": true
   },
   {
    "key": "BQ1",
    "text": "Tussenvraag. Een bedrijf vertelt klanten niet dat een chatbot hun vragen beantwoordt, uit angst voor claims als het misgaat. Wat is dit volgens CertifAIEd? A: een driver van transparantie. B: een inhibitor, angst voor aansprakelijkheid.",
-   "start": 171.22,
+   "start": 170.384,
    "dur": 17.633,
    "audio": true
   },
   {
    "key": "BQ1b",
    "text": "Het antwoord is B. De reden om te zwijgen is angst voor claims, en dat werkt transparantie tegen.",
-   "start": 196.853,
+   "start": 196.017,
    "dur": 6.609,
    "audio": true
   },
   {
    "key": "B5a",
    "text": "Nu algoritmische bias. Denk aan het kredietmodel van Suribank uit practicum 2.",
-   "start": 204.362,
+   "start": 203.526,
    "dur": 5.407,
    "audio": true
   },
   {
    "key": "B5b",
    "text": "Een driver is dat je de context van alle betrokkenen begrijpt, ook die van Shanti in Nickerie.",
-   "start": 210.269,
+   "start": 209.433,
    "dur": 5.642,
    "audio": true
   },
   {
    "key": "B5c",
    "text": "Een tweede: je onderbouwt waarom je een beschermd kenmerk gebruikt of weglaat, zoals geslacht of district.",
-   "start": 216.412,
+   "start": 215.576,
    "dur": 7.001,
    "audio": true
   },
   {
    "key": "B5d",
    "text": "Weglaten alleen is niet genoeg. Een ander kenmerk kan het district alsnog verraden. Dat heet een proxy.",
-   "start": 223.913,
+   "start": 223.077,
    "dur": 7.967,
    "audio": true
   },
   {
    "key": "B5e",
    "text": "Verder volg je het gedrag per groep, ook na livegang.",
-   "start": 232.38,
+   "start": 231.544,
    "dur": 3.318,
    "audio": true
   },
   {
    "key": "B5f",
    "text": "En je houdt een biasprofiel bij: de organisatie kan bias corrigeren als die opduikt.",
-   "start": 236.198,
+   "start": 235.362,
    "dur": 5.407,
    "audio": true
   },
   {
    "key": "B5g",
    "text": "Doet niemand dat, dan gaat het mis zoals in practicum 2: de goede betalers in het binnenland betaalden de prijs.",
-   "start": 242.105,
+   "start": 241.269,
    "dur": 7.314,
    "audio": true
   },
   {
    "key": "B6a",
    "text": "Er is één inhibitor: gebrek aan procestransparantie.",
-   "start": 249.919,
+   "start": 249.083,
    "dur": 4.127,
    "audio": true
   },
   {
    "key": "B6b",
    "text": "Weet niemand waar de data vandaan komt en hoe besluiten tot stand kwamen? Dan kan ook niemand de bias meten.",
-   "start": 254.547,
+   "start": 253.711,
    "dur": 6.766,
    "audio": true
   },
   {
    "key": "B6c",
    "text": "Dat zag je in practicum 2: pas toen je per groep keek, werd het verschil zichtbaar.",
-   "start": 261.812,
+   "start": 260.976,
    "dur": 5.068,
    "audio": true
   },
   {
    "key": "B6d",
    "text": "Bij een orderagent is het niet anders. Zonder logboek van de gesprekken kun je niet nagaan of klanten uit de districten slechter geholpen worden.",
-   "start": 267.38,
+   "start": 266.544,
    "dur": 8.594,
    "audio": true
   },
   {
    "key": "BQ2",
    "text": "Tussenvraag. Een bank laat district weg uit het model, maar legt niet vast waarom, en meet de uitkomsten per regio niet. Welke drivers ontbreken vooral? A: weten dat je met AI praat. B: het gebruik van beschermde kenmerken onderbouwen en het gedrag per groep volgen.",
-   "start": 276.874,
-   "dur": 19.331,
+   "start": 276.038,
+   "dur": 19.644,
    "audio": true
   },
   {
    "key": "BQ2b",
    "text": "Het antwoord is B. Iets weglaten zonder uitleg en zonder meting is geen bewijs dat het model eerlijk is.",
-   "start": 304.205,
+   "start": 303.682,
    "dur": 7.628,
    "audio": true
   },
   {
    "key": "B7a",
    "text": "Hoe komt een beoordelaar tot een oordeel?",
-   "start": 312.733,
+   "start": 312.21,
    "dur": 2.194,
    "audio": true
   },
   {
    "key": "B7b",
    "text": "Per doel vraagt die bewijs: een document, een test of een gesprek. Daarna volgt een score van 1 tot 5.",
-   "start": 315.427,
+   "start": 314.904,
    "dur": 7.471,
    "audio": true
   },
   {
    "key": "B7c",
    "text": "Een score zonder bewijs telt niet.",
-   "start": 323.398,
+   "start": 322.875,
    "dur": 2.194,
    "audio": true
   },
   {
    "key": "B7d",
    "text": "Dat is dezelfde logica als jullie snelle scan en de nulmeting.",
-   "start": 326.092,
+   "start": 325.569,
    "dur": 3.866,
    "audio": true
   },
   {
    "key": "B7e",
    "text": "Neem domein 6 bij Frisco. Je bewijs is de begroeting van de agent en je test uit practicum 4. Je geeft een score, met dat bewijs erbij.",
-   "start": 330.458,
+   "start": 329.935,
    "dur": 9.169,
    "audio": true
   },
   {
    "key": "B7f",
    "text": "Houdt een bedrijfsgeheim de score laag? Noem die inhibitor dan als reden. Zo ziet de lezer waar de verbetering moet beginnen.",
-   "start": 340.127,
+   "start": 339.604,
    "dur": 7.889,
    "audio": true
   },
   {
    "key": "B7g",
    "text": "Gebruik de drivers en inhibitors daarom als checklist bij domein 5 en domein 6.",
-   "start": 348.516,
+   "start": 347.993,
    "dur": 5.146,
    "audio": true
   },
   {
    "key": "B8a",
    "text": "Samengevat.",
-   "start": 354.562,
+   "start": 354.039,
    "dur": 1.306,
    "audio": true
   },
   {
    "key": "B8b",
    "text": "CertifAIEd kijkt naar vier onderdelen, die passen bij domein 2, 4, 5 en 6.",
-   "start": 356.369,
+   "start": 355.846,
    "dur": 6.531,
    "audio": true
   },
   {
    "key": "B8c",
    "text": "Kijk naar wat helpt, en naar wat tegenwerkt.",
-   "start": 363.399,
+   "start": 362.876,
    "dur": 2.586,
    "audio": true
   },
   {
    "key": "B8d",
    "text": "En onderbouw elke score met bewijs, zoals een echte beoordelaar dat doet.",
-   "start": 366.485,
+   "start": 365.962,
    "dur": 4.362,
    "audio": true
   },
   {
    "key": "B9a",
    "text": "Nu jij. Pak met je groep jullie snelle scan erbij.",
-   "start": 371.748,
+   "start": 371.225,
    "dur": 3.161,
    "audio": true
   },
   {
    "key": "B9b",
    "text": "Welke inhibitor herken je bij jullie partner, of bij een leverancier?",
-   "start": 375.409,
+   "start": 374.886,
    "dur": 3.866,
    "audio": true
   },
   {
    "key": "B9c",
    "text": "En wat betekent dat voor jullie score op domein 6? Gebruik je antwoord in je nulmeting.",
-   "start": 379.775,
+   "start": 379.252,
    "dur": 5.146,
    "audio": true
   }
  ],
- "total": 386.32,
+ "total": 385.8,
  "audioDir": "aud_kB",
  "estimated": []
 }

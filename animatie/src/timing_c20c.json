@@ -39,81 +39,81 @@
    "key": "V5",
    "text": "Zo werkt ook de Europese AI-verordening. Hoog risico hangt niet aan een techniek, maar aan de toepassing: krediet, werving, onderwijs, politie en migratie.",
    "start": 72.1,
-   "dur": 12.121,
+   "dur": 11.468,
    "audio": true
   },
   {
    "key": "Q1",
    "text": "Tussenvraag. Welke toepassing heeft het hoogste risico? A, een chatbot die films aanraadt. B, een systeem dat bepaalt welke patiënt als eerste een specialist ziet.",
-   "start": 85.12,
+   "start": 84.467,
    "dur": 12.434,
    "audio": true
   },
   {
    "key": "Q1b",
    "text": "Het antwoord is B. De schade kan onomkeerbaar zijn, en de patiënt heeft weinig macht.",
-   "start": 105.555,
+   "start": 104.902,
    "dur": 5.878,
    "audio": true
   },
   {
    "key": "V6",
    "text": "Neem de zorg. In de Verenigde Staten schatte een veelgebruikt algoritme de zorgbehoefte van patiënten in aan de hand van hun zorgkosten. Aan zwarte patiënten werd minder uitgegeven, dus leken ze gezonder dan ze waren. Zonder die vertekening zou het aandeel zwarte patiënten in het programma voor extra zorg stijgen van bijna achttien naar ruim zesenveertig procent.",
-   "start": 112.332,
+   "start": 111.679,
    "dur": 24.189,
    "audio": true
   },
   {
    "key": "V7",
    "text": "En de beste modellen zijn vaak het minst uitlegbaar. Een sepsismodel dat in honderden Amerikaanse ziekenhuizen werd gebruikt, miste in een onafhankelijke test twee derde van de patiënten met sepsis. In Suriname stappen het AZP en de RGD over op het digitale patiëntdossier. Mag dat later een model trainen? Er is nog geen privacywet.",
-   "start": 137.022,
+   "start": 136.369,
    "dur": 24.451,
    "audio": true
   },
   {
    "key": "V8",
    "text": "Bij de politie kost een fout je vrijheid. Een model dat leert van oude politiecijfers, stuurt meer patrouilles naar dezelfde wijken. Dat geeft meer registraties, en dus nog meer patrouilles: een feedbacklus. In een Amerikaanse stad klopte minder dan een half procent van de voorspellingen. In de Europese Unie is het sinds 2025 verboden om te voorspellen of iemand een strafbaar feit pleegt, alleen op basis van een profiel.",
-   "start": 162.072,
+   "start": 161.419,
    "dur": 27.873,
    "audio": true
   },
   {
    "key": "V9",
    "text": "Op sociale media raakt een fout een hele samenleving. Een tijdlijn die stuurt op reacties, laat boze berichten winnen. In Myanmar versterkten de algoritmes van Facebook de haat tegen de Rohingya, aldus Amnesty International. En in Suriname deed een politica in 2025 aangifte om een AI-video met haar nagemaakte stem, zes weken voor de verkiezingen.",
-   "start": 190.545,
-   "dur": 25.626,
+   "start": 189.892,
+   "dur": 25.469,
    "audio": true
   },
   {
    "key": "Q2",
    "text": "Tussenvraag. Een politiesysteem stuurt patrouilles naar wijken waar vroeger veel is geregistreerd. Daar wordt dan nog meer geregistreerd. Hoe heet dit? A, een feedbacklus. B, een adversarial aanval.",
-   "start": 217.071,
+   "start": 216.261,
    "dur": 15.386,
    "audio": true
   },
   {
    "key": "Q2b",
    "text": "Het antwoord is A, een feedbacklus. Het systeem bevestigt zijn eigen verleden.",
-   "start": 240.457,
+   "start": 239.647,
    "dur": 5.878,
    "audio": true
   },
   {
    "key": "V10",
    "text": "Stel daarom bij elke toepassing vier vragen. Wie profiteert? Wie kan schade lijden? Wat gebeurt er als het misgaat? En wie draagt dan het risico?",
-   "start": 247.235,
+   "start": 246.425,
    "dur": 10.371,
    "audio": true
   },
   {
    "key": "N1",
    "text": "Nu jij. Hoe hoog staat jullie oplossing op de ladder? Welke van de zes factoren gelden? En welke maatregel past daarbij?",
-   "start": 258.405,
+   "start": 257.595,
    "dur": 7.967,
    "audio": true
   }
  ],
- "total": 267.67,
+ "total": 266.86,
  "audioDir": "aud_c20c",
  "estimated": []
 }

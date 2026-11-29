@@ -74,25 +74,25 @@
    "key": "Q2",
    "text": "Tussenvraag. Een organisatie scoort op alle domeinen een drie. Is haar AI-toepassing daarmee veilig? A, ja, alles is aantoonbaar beheerst. B, niet per se: volwassenheid zegt niets over hoe groot het risico van de toepassing is.",
    "start": 172.42,
-   "dur": 17.554,
+   "dur": 18.129,
    "audio": true
   },
   {
    "key": "Q2b",
    "text": "Het antwoord is B. Daarom horen de nulmeting en het risicoregister bij elkaar.",
-   "start": 197.975,
+   "start": 198.55,
    "dur": 5.564,
    "audio": true
   },
   {
    "key": "N1",
    "text": "Nu jij. Kies drie of vier domeinen. Beantwoord per domein de normvragen. En noteer bij elke score je bron, en hoe sterk je bewijs is.",
-   "start": 204.439,
+   "start": 205.014,
    "dur": 9.482,
    "audio": true
   }
  ],
- "total": 215.22,
+ "total": 215.8,
  "audioDir": "aud_c11",
  "estimated": []
 }

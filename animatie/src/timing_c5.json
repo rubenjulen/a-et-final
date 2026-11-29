@@ -11,165 +11,165 @@
    "key": "p1",
    "text": "Bij elke AI-oplossing kun je drie dingen onderscheiden: wat het systeem maakt, wat er daarna mee gebeurt, en wat mensen daarvan merken.",
    "start": 4.247,
-   "dur": 8.908,
+   "dur": 9.796,
    "audio": true
   },
   {
    "key": "p1b",
    "text": "In het K1-canvas schrijf je die apart op.",
-   "start": 13.655,
+   "start": 14.543,
    "dur": 2.691,
    "audio": true
   },
   {
    "key": "p1c",
    "text": "Wie ze door elkaar haalt, ziet niet waar het mis kan gaan.",
-   "start": 16.746,
+   "start": 17.634,
    "dur": 2.926,
    "audio": true
   },
   {
    "key": "p2",
    "text": "Het model geeft een kans.",
-   "start": 20.571,
+   "start": 21.459,
    "dur": 1.489,
    "audio": true
   },
   {
    "key": "p2b",
    "text": "De organisatie kiest een drempel.",
-   "start": 22.46,
+   "start": 23.348,
    "dur": 1.881,
    "audio": true
   },
   {
    "key": "p2c",
    "text": "Soms volgt het advies automatisch, soms beslist een medewerker.",
-   "start": 24.741,
+   "start": 25.629,
    "dur": 4.127,
    "audio": true
   },
   {
    "key": "p2d",
    "text": "De beslissing is dus van de organisatie, ook als niemand er meer naar kijkt.",
-   "start": 29.369,
+   "start": 30.257,
    "dur": 5.068,
    "audio": true
   },
   {
    "key": "p3",
    "text": "Een chatbot maakt een antwoord.",
-   "start": 35.336,
+   "start": 36.224,
    "dur": 2.194,
    "audio": true
   },
   {
    "key": "p3b",
    "text": "Soms leest een medewerker mee, vaak niet.",
-   "start": 37.931,
+   "start": 38.819,
    "dur": 2.691,
    "audio": true
   },
   {
    "key": "p3c",
    "text": "De klant doet er iets mee: een formulier invullen, een betaling doen, een klacht laten vallen.",
-   "start": 41.021,
+   "start": 41.909,
    "dur": 6.113,
    "audio": true
   },
   {
    "key": "p3d",
    "text": "Daar valt de beslissing: bij de klant, op basis van wat de organisatie heeft laten zeggen.",
-   "start": 47.634,
+   "start": 48.522,
    "dur": 5.486,
    "audio": true
   },
   {
    "key": "q1",
    "text": "Tussenvraag één. Een medewerker laat een assistent een antwoord op een klachtbrief schrijven en stuurt dat ongewijzigd door. Wie heeft beslist wat de klant leest? A, de assistent. B, de medewerker en de organisatie.",
-   "start": 54.02,
+   "start": 54.908,
    "dur": 15.569,
    "audio": true
   },
   {
    "key": "a1",
    "text": "Het antwoord is B: de medewerker en de organisatie.",
-   "start": 77.589,
+   "start": 78.477,
    "dur": 3.866,
    "audio": true
   },
   {
    "key": "p4",
    "text": "Gebruikers werken met het systeem.",
-   "start": 82.355,
+   "start": 83.243,
    "dur": 1.881,
    "audio": true
   },
   {
    "key": "p4b",
    "text": "Betrokkenen merken de gevolgen, ook als ze het systeem nooit zien: een aanvrager, een klant over wie een samenvatting wordt gemaakt, een medewerker die een rooster krijgt.",
-   "start": 84.636,
+   "start": 85.524,
    "dur": 10.841,
    "audio": true
   },
   {
    "key": "p4c",
    "text": "Zet in K1 altijd beide groepen.",
-   "start": 95.976,
+   "start": 96.864,
    "dur": 2.586,
    "audio": true
   },
   {
    "key": "p5",
    "text": "Bij generatieve AI hoort bij de input ook: welke instructies en documenten het model meekrijgt, en of gegevens naar een externe dienst gaan.",
-   "start": 99.462,
-   "dur": 9.091,
+   "start": 100.35,
+   "dur": 9.326,
    "audio": true
   },
   {
    "key": "p5b",
    "text": "Dat bepaalt later veel van je risico's.",
-   "start": 109.053,
+   "start": 110.176,
    "dur": 2.429,
    "audio": true
   },
   {
    "key": "q2",
    "text": "Tussenvraag twee. Welke informatie hoort in K1 bij een chatbot? A, alleen welke dienst wordt gebruikt. B, ook welke gegevens naar die dienst gaan, wie het antwoord ziet en wat er daarna mee gebeurt.",
-   "start": 112.382,
+   "start": 113.505,
    "dur": 15.073,
    "audio": true
   },
   {
    "key": "a2",
    "text": "Het antwoord is B.",
-   "start": 135.455,
+   "start": 136.578,
    "dur": 1.802,
    "audio": true
   },
   {
    "key": "p6",
    "text": "Uitkomst, beslissing, gevolg: schrijf ze apart op.",
-   "start": 138.158,
+   "start": 139.281,
    "dur": 4.049,
    "audio": true
   },
   {
    "key": "p6b",
    "text": "Noem gebruikers én betrokkenen.",
-   "start": 142.607,
+   "start": 143.73,
    "dur": 2.847,
    "audio": true
   },
   {
    "key": "p6c",
    "text": "En bij generatieve AI: wat gaat erin, waar gaat het heen, en wat doet iemand met het antwoord?",
-   "start": 145.854,
-   "dur": 6.687,
+   "start": 146.977,
+   "dur": 7.236,
    "audio": true
   }
  ],
- "total": 154.04,
+ "total": 155.71,
  "audioDir": "aud_c5",
  "estimated": []
 }

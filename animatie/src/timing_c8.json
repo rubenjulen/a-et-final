@@ -123,46 +123,46 @@
    "key": "d6a",
    "text": "Bij generatieve AI. Een chatbot schrijft vloeiend en zelfverzekerd, ook als het antwoord niet klopt.",
    "start": 126.594,
-   "dur": 6.269,
+   "dur": 6.191,
    "audio": true
   },
   {
    "key": "d6b",
    "text": "Dat maakt automation bias sterker: wie een overtuigend antwoord krijgt, controleert minder.",
-   "start": 133.263,
+   "start": 133.185,
    "dur": 5.799,
    "audio": true
   },
   {
    "key": "d6c",
    "text": "Een medewerker die een brief verstuurt die AI heeft geschreven, blijft verantwoordelijk voor de inhoud.",
-   "start": 139.462,
-   "dur": 5.642,
+   "start": 139.384,
+   "dur": 5.486,
    "audio": true
   },
   {
    "key": "d7a",
    "text": "Samengevat. Een mens in het proces is nog geen controle.",
-   "start": 146.005,
+   "start": 145.771,
    "dur": 4.127,
    "audio": true
   },
   {
    "key": "d7b",
    "text": "Kijk naar informatie, tijd, kennis, bevoegdheid, cultuur en registratie.",
-   "start": 150.532,
+   "start": 150.298,
    "dur": 5.956,
    "audio": true
   },
   {
    "key": "d7c",
    "text": "En hoe overtuigender het antwoord, hoe belangrijker de controle.",
-   "start": 156.888,
+   "start": 156.654,
    "dur": 3.788,
    "audio": true
   }
  ],
- "total": 162.68,
+ "total": 162.45,
  "audioDir": "aud_c8",
  "estimated": []
 }

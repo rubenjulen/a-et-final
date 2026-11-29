@@ -39,200 +39,200 @@
    "key": "A5",
    "text": "De tweede laag is hoe. Hoe pak je het aan? Met het NIST AI Risk Management Framework: besturen, in kaart brengen, meten en beheersen.",
    "start": 34.864,
-   "dur": 11.154,
+   "dur": 10.527,
    "audio": true
   },
   {
    "key": "A6",
    "text": "De derde laag is waarom. Waarom vind je iets goed of fout? Dat onderbouw je met de UNESCO-aanbeveling en de vier ethische lenzen.",
-   "start": 46.518,
+   "start": 45.891,
    "dur": 9.091,
    "audio": true
   },
   {
    "key": "A7",
    "text": "De vierde laag is waar. Welke regels gelden hier? Dat zijn de Surinaamse wet en het beleid, en buitenlandse regels als die nodig zijn.",
-   "start": 56.109,
+   "start": 55.482,
    "dur": 9.326,
    "audio": true
   },
   {
    "key": "A8",
    "text": "Wat, hoe, waarom en waar. Met die vier vragen kun je elke AI-toepassing doorlichten, ook die van jullie eigen groep.",
-   "start": 65.935,
-   "dur": 8.202,
+   "start": 65.308,
+   "dur": 8.751,
    "audio": true
   },
   {
    "key": "A8b",
    "text": "Een voorbeeld bij Shanti. Wordt ze vaker afgewezen omdat ze in Nickerie woont? Dat is een vraag in de laag wat, bij het domein fairness.",
-   "start": 75.037,
+   "start": 74.959,
    "dur": 9.796,
    "audio": true
   },
   {
    "key": "A9",
    "text": "In de praktijk kom je meer kaders tegen. Het goede nieuws: ze passen allemaal in deze vier lagen.",
-   "start": 85.733,
+   "start": 85.655,
    "dur": 6.426,
    "audio": true
   },
   {
    "key": "A10",
    "text": "IEEE CertifAIEd hoort bij wat. Het toetst vier dingen: transparantie, verantwoording, algoritmische bias en privacy. In blok 1 gebruik je die vier als checklist bij de nulmeting.",
-   "start": 92.659,
+   "start": 92.581,
    "dur": 14.289,
    "audio": true
   },
   {
    "key": "A11",
    "text": "ISO/IEC 42001 en AIGP horen bij hoe. Ze laten zien hoe een organisatie AI bestuurt, van ontwikkeling tot gebruik.",
-   "start": 107.448,
-   "dur": 12.199,
+   "start": 107.37,
+   "dur": 10.031,
    "audio": true
   },
   {
    "key": "A11b",
    "text": "Denk aan de orderagent van Frisco Installaties. Wie mag de agent aanpassen, en wie zet hem uit als het misgaat? Dat zijn vragen in de laag hoe.",
-   "start": 120.147,
+   "start": 117.901,
    "dur": 9.796,
    "audio": true
   },
   {
    "key": "A12",
    "text": "De Europese AI-verordening hoort bij waar. Die wet geldt niet in Suriname. Wij gebruiken haar als vergelijking: wat zou daar verplicht zijn?",
-   "start": 130.443,
-   "dur": 9.326,
+   "start": 128.197,
+   "dur": 9.874,
    "audio": true
   },
   {
    "key": "A13",
    "text": "Heeft een organisatie Europese klanten of data, dan kan de verordening wel gelden.",
-   "start": 140.269,
+   "start": 138.571,
    "dur": 4.911,
    "audio": true
   },
   {
    "key": "A13b",
    "text": "Voor Suribank zou de verordening streng zijn. Een model dat de kredietwaardigheid van mensen beoordeelt, geldt daar als hoog risico.",
-   "start": 145.68,
+   "start": 143.982,
    "dur": 7.889,
    "audio": true
   },
   {
    "key": "A14",
    "text": "Je leert ze kennen in blok 1 en blok 2, telkens in een korte kaderclip. Je hoeft ze niet uit je hoofd te kennen.",
-   "start": 154.069,
+   "start": 152.371,
    "dur": 7.811,
    "audio": true
   },
   {
    "key": "AQ1",
    "text": "Tussenvraag. Een organisatie wil weten hoe ze AI stap voor stap bestuurt, van ontwikkeling tot gebruik. In welke laag zoek je? A, wat. B, hoe. C, waarom.",
-   "start": 162.78,
-   "dur": 14.524,
+   "start": 161.082,
+   "dur": 14.211,
    "audio": true
   },
   {
    "key": "AQ1b",
    "text": "Het antwoord is B, hoe. Daar horen het NIST-kader, ISO/IEC 42001 en AIGP.",
-   "start": 185.304,
+   "start": 183.293,
    "dur": 9.482,
    "audio": true
   },
   {
    "key": "A15",
    "text": "Kijk nog even naar de laag waarom. De vier lenzen komen uit de ethiek, en elke lens heeft een naam.",
-   "start": 195.686,
+   "start": 193.675,
    "dur": 6.922,
    "audio": true
   },
   {
    "key": "A16",
    "text": "Gevolgen is utilitarisme. Je kijkt naar baten en schade, voor iedereen die geraakt wordt.",
-   "start": 203.109,
+   "start": 201.098,
    "dur": 6.766,
    "audio": true
   },
   {
    "key": "A17",
    "text": "Rechten en plichten is deontologie. Sommige grenzen gelden altijd, hoe nuttig iets ook is.",
-   "start": 210.374,
+   "start": 208.363,
    "dur": 6.531,
    "audio": true
   },
   {
    "key": "A18",
    "text": "Rechtvaardigheid is de rechtvaardigheidstheorie van Rawls. Zijn kansen en lasten eerlijk verdeeld, ook voor wie het zwakst staat?",
-   "start": 217.405,
+   "start": 215.394,
    "dur": 8.359,
    "audio": true
   },
   {
    "key": "A19",
    "text": "Professionele integriteit is deugdethiek, samen met beroepscodes. Wat doet een goede vakman in deze situatie?",
-   "start": 226.264,
+   "start": 224.253,
    "dur": 7.706,
    "audio": true
   },
   {
    "key": "A20",
    "text": "In het dilemma-canvas noem je straks de lens én de theorie. Zo laat je zien waar je oordeel op rust, en kan een ander je redenering volgen.",
-   "start": 234.47,
+   "start": 232.459,
    "dur": 9.404,
    "audio": true
   },
   {
    "key": "AQ2",
    "text": "Tussenvraag. Welke theorie hoort bij de lens rechten en plichten? A, utilitarisme. B, deontologie. C, deugdethiek.",
-   "start": 244.774,
+   "start": 242.763,
    "dur": 10.841,
    "audio": true
   },
   {
    "key": "AQ2b",
    "text": "Het antwoord is B, deontologie: grenzen die gelden, ongeacht het nut.",
-   "start": 263.615,
+   "start": 261.604,
    "dur": 5.564,
    "audio": true
   },
   {
    "key": "A21",
    "text": "Samengevat: één kader met vier lagen, en elk ander kader past erin.",
-   "start": 270.079,
+   "start": 268.068,
    "dur": 5.486,
    "audio": true
   },
   {
    "key": "A21b",
    "text": "Kom je een nieuwe norm tegen? Vraag dan: in welke laag hoort deze? Zo raak je het overzicht niet kwijt.",
-   "start": 276.065,
+   "start": 274.054,
    "dur": 7.236,
    "audio": true
   },
   {
    "key": "A22",
    "text": "Er zijn ook certificeringen, zoals CEET. Die toetsen of iemand het geheel beheerst. Voor ons zijn ze een kompas, geen examenstof.",
-   "start": 283.801,
+   "start": 281.79,
    "dur": 10.188,
    "audio": true
   },
   {
    "key": "A23",
    "text": "In kennispakket 3 zie je welke certificeringen er zijn, als je na de minor verder wilt.",
-   "start": 294.489,
+   "start": 292.478,
    "dur": 5.486,
    "audio": true
   },
   {
    "key": "A24",
    "text": "Pak nu jullie eigen oplossing erbij. Bij welke laag liggen jullie grootste vragen? Schrijf er één op voor het college.",
-   "start": 300.874,
+   "start": 298.863,
    "dur": 7.549,
    "audio": true
   }
  ],
- "total": 309.42,
+ "total": 307.41,
  "audioDir": "aud_kA",
  "estimated": []
 }

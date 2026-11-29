@@ -18,312 +18,312 @@
    "key": "D0c",
    "text": "Deze clip volgt de indeling van de AIGP. Dat is een certificering van de IAPP, een internationale beroepsvereniging voor privacy en AI.",
    "start": 18.362,
-   "dur": 10.841,
+   "dur": 10.762,
    "audio": true
   },
   {
    "key": "D0d",
    "text": "Je hoeft die certificering niet te halen. Maar de manier van kijken helpt je bij K3 en K7.",
-   "start": 29.702,
+   "start": 29.623,
    "dur": 6.034,
    "audio": true
   },
   {
    "key": "D1a",
    "text": "AIGP verdeelt governance in twee fasen.",
-   "start": 36.637,
+   "start": 36.558,
    "dur": 3.318,
    "audio": true
   },
   {
    "key": "D1b",
    "text": "De eerste fase is de ontwikkeling. Wat is de use case? Wie wordt geraakt? Welke eisen stel je? En is het systeem getest voordat het live gaat?",
-   "start": 40.454,
+   "start": 40.375,
    "dur": 10.606,
    "audio": true
   },
   {
    "key": "D1c",
    "text": "De tweede fase is het gebruik. Dan gaat het om monitoring, om incidenten, om instructie voor de mensen die ermee werken, en om het besluit om het systeem uit te zetten.",
-   "start": 51.56,
+   "start": 51.481,
    "dur": 11.154,
    "audio": true
   },
   {
    "key": "D1d",
    "text": "Jullie rapport doet allebei. K1 tot en met K7 gaan vooral over de ontwikkeling. K8 en het beslismemo gaan vooral over het gebruik.",
-   "start": 63.214,
+   "start": 63.135,
    "dur": 10.371,
    "audio": true
   },
   {
    "key": "D1e",
    "text": "Governance stopt dus niet bij de livegang. Veel problemen ontstaan pas als een systeem een paar maanden draait.",
-   "start": 74.085,
+   "start": 74.006,
    "dur": 6.426,
    "audio": true
   },
   {
    "key": "D2a",
    "text": "Wie beslist er? Dat hangt af van de rol.",
-   "start": 81.411,
+   "start": 81.332,
    "dur": 2.847,
    "audio": true
   },
   {
    "key": "D2b",
    "text": "De ontwikkelaar bouwt het systeem. Bij jullie is dat het team in A-AI2.",
-   "start": 84.758,
+   "start": 84.679,
    "dur": 5.146,
    "audio": true
   },
   {
    "key": "D2c",
    "text": "De aanbieder brengt het systeem onder eigen naam in gebruik. De gebruiksverantwoordelijke zet het in, in de eigen organisatie. Die twee rollen ken je uit kaderclip C.",
-   "start": 90.404,
+   "start": 90.325,
    "dur": 10.527,
    "audio": true
   },
   {
    "key": "D2d",
    "text": "En dan de gebruiker: de medewerker die met de agent werkt, en de klant die ermee praat.",
-   "start": 101.432,
+   "start": 101.353,
    "dur": 5.878,
    "audio": true
   },
   {
    "key": "D2e",
    "text": "Bij Frisco Installaties bouwen jullie de orderagent, en Frisco zet hem in. Frisco is dus gebruiksverantwoordelijke, en vaak ook aanbieder.",
-   "start": 107.809,
+   "start": 107.73,
    "dur": 10.031,
    "audio": true
   },
   {
    "key": "D2f",
    "text": "Elke rol heeft eigen plichten. Een maatregel zonder rol is een wens.",
-   "start": 118.34,
+   "start": 118.261,
    "dur": 4.519,
    "audio": true
   },
   {
    "key": "D3a",
    "text": "Kijk nu naar een orderagent zoals jullie die bouwen. Het lijkt één systeem, maar het zijn er meer.",
-   "start": 123.76,
+   "start": 123.681,
    "dur": 5.721,
    "audio": true
   },
   {
    "key": "D3b",
    "text": "n8n regelt de workflow. Een taalmodel-API van een externe aanbieder schrijft de antwoorden. Een vectordatabase bewaart de productinformatie. En alles draait ergens op een server: de hosting.",
-   "start": 129.98,
+   "start": 129.901,
    "dur": 13.479,
    "audio": true
   },
   {
    "key": "D3c",
    "text": "Elke dienst is een leverancier, met eigen voorwaarden.",
-   "start": 143.96,
+   "start": 143.881,
    "dur": 3.396,
    "audio": true
   },
   {
    "key": "D3d",
    "text": "Stel: een klant stuurt zijn naam, zijn adres en een foto van de kapotte koelinstallatie. Waar gaat dat allemaal naartoe?",
-   "start": 147.856,
+   "start": 147.777,
    "dur": 7.811,
    "audio": true
   },
   {
    "key": "D3e",
    "text": "Teken de diensten in K3. Zet bij elke dienst welke gegevens erheen gaan, en waar ze worden opgeslagen.",
-   "start": 156.166,
+   "start": 156.087,
    "dur": 6.844,
    "audio": true
   },
   {
    "key": "D4a",
    "text": "Daarvoor is de leverancierscheck. Vier vragen, voor elke externe dienst.",
-   "start": 163.91,
+   "start": 163.831,
    "dur": 5.068,
    "audio": true
   },
   {
    "key": "D4b",
    "text": "Eén: wat doet de leverancier met onze gegevens? Gebruikt hij ze ook om zijn eigen model te trainen?",
-   "start": 169.478,
+   "start": 169.399,
    "dur": 6.269,
    "audio": true
   },
   {
    "key": "D4c",
    "text": "Twee: waar staan de gegevens? In Suriname, in de Verenigde Staten, of ergens anders?",
-   "start": 176.247,
+   "start": 176.168,
    "dur": 6.687,
    "audio": true
   },
   {
    "key": "D4d",
    "text": "Drie: wat wordt gelogd, en wie kan daarbij?",
-   "start": 183.435,
+   "start": 183.356,
    "dur": 3.161,
    "audio": true
   },
   {
    "key": "D4e",
    "text": "Vier: wat mag de agent zelf doen, zonder mens?",
-   "start": 187.096,
+   "start": 187.017,
    "dur": 3.631,
    "audio": true
   },
   {
    "key": "D4f",
    "text": "Het antwoord staat vaak in de voorwaarden, of in de instellingen van je account. Weet je een antwoord niet? Dan is dat geen fout in je rapport. Het is een risico voor je register.",
-   "start": 191.227,
+   "start": 191.148,
    "dur": 11.076,
    "audio": true
   },
   {
    "key": "DQ1",
    "text": "Een vraag voor jou. Een groep gebruikt een taalmodel-API om e-mails van klanten samen te vatten. Welke vraag uit de leverancierscheck is hier het belangrijkst?",
-   "start": 203.202,
+   "start": 203.123,
    "dur": 9.953,
    "audio": true
   },
   {
    "key": "DQ1b",
    "text": "Wat de leverancier met de gegevens doet, ook voor training. De e-mails bevatten persoonsgegevens van klanten. Waar ze staan, volgt direct daarna.",
-   "start": 221.155,
+   "start": 221.076,
    "dur": 9.639,
    "audio": true
   },
   {
    "key": "D5a",
    "text": "Nu het bijzondere van een AI-agent. Een chatbot geeft antwoord. Een agent zet zelf stappen.",
-   "start": 231.694,
-   "dur": 7.001,
+   "start": 231.615,
+   "dur": 6.531,
    "audio": true
   },
   {
    "key": "D5b",
    "text": "Hij maakt een offerte, stuurt een mail, plant een monteur in, of plaatst een bestelling.",
-   "start": 239.195,
+   "start": 238.646,
    "dur": 6.113,
    "audio": true
   },
   {
    "key": "D5c",
    "text": "Hoe meer de agent zelf mag, hoe belangrijker de grenzen.",
-   "start": 245.808,
+   "start": 245.259,
    "dur": 3.396,
    "audio": true
   },
   {
    "key": "D5d",
    "text": "Een offerte opstellen mag de agent zelf, als een medewerker meekijkt voordat die de deur uit gaat. Een bestelling plaatsen of een betaling doen is anders. Daar tekent een mens.",
-   "start": 249.704,
+   "start": 249.155,
    "dur": 10.998,
    "audio": true
   },
   {
    "key": "D5e",
    "text": "Je legt dus vast: welke acties pas na bevestiging door een mens, tot welk bedrag, en voor welke klanten.",
-   "start": 261.201,
+   "start": 260.652,
    "dur": 7.079,
    "audio": true
   },
   {
    "key": "D5f",
    "text": "En elke actie van de agent wordt gelogd. Dan kun je achteraf zien wat er gebeurde.",
-   "start": 268.78,
+   "start": 268.231,
    "dur": 5.407,
    "audio": true
   },
   {
    "key": "D5g",
    "text": "Nog één ding. Een contract met de leverancier kan een deel van de gevolgen naar hem verschuiven. Maar de schade voor de klant verdwijnt er niet door. Wie de agent inzet, blijft verantwoordelijk.",
-   "start": 274.688,
+   "start": 274.139,
    "dur": 11.807,
    "audio": true
   },
   {
    "key": "DQ2",
    "text": "Nog een vraag. Een orderagent mag zelf bestellingen plaatsen, tot elk bedrag. Welke maatregelen passen het best?",
-   "start": 287.395,
+   "start": 286.846,
    "dur": 8.202,
    "audio": true
   },
   {
    "key": "DQ2b",
    "text": "Een grens. Bijvoorbeeld: boven een vast bedrag, of bij een nieuwe klant, bevestigt een medewerker de bestelling eerst. Dat voorkomt fouten. En elke actie van de agent wordt gelogd. Zo spoor je fouten op.",
-   "start": 303.598,
+   "start": 303.049,
    "dur": 14.106,
    "audio": true
   },
   {
    "key": "D6a",
    "text": "Tot slot de kolom Kader in K7. Geef elke maatregel een verwijzing naar een erkend kader.",
-   "start": 318.604,
+   "start": 318.055,
    "dur": 7.158,
    "audio": true
   },
   {
    "key": "D6b",
    "text": "De grens voor bestellingen gaat over menselijk toezicht. Bij een systeem met hoog risico eist de AI-verordening dat, in artikel 14. Voor jullie agent is het geen plicht, maar wel goed ontwerp.",
-   "start": 326.261,
-   "dur": 12.669,
+   "start": 325.712,
+   "dur": 13.244,
    "audio": true
   },
   {
    "key": "D6c",
    "text": "De leverancierscheck hoort bij ISO 42001, bij het deel over derde partijen. En de logging past bij het deel over de levenscyclus van het systeem.",
-   "start": 339.431,
+   "start": 339.457,
    "dur": 10.841,
    "audio": true
   },
   {
    "key": "D6d",
    "text": "Zo laat je zien dat een maatregel niet uit de lucht komt vallen.",
-   "start": 350.771,
+   "start": 350.797,
    "dur": 3.161,
    "audio": true
   },
   {
    "key": "D7a",
    "text": "Wat doe je nu met je groep?",
-   "start": 354.832,
+   "start": 354.858,
    "dur": 1.306,
    "audio": true
   },
   {
    "key": "D7b",
    "text": "Eén: zet in K3 bij elke externe dienst wat erheen gaat en waar het staat.",
-   "start": 356.638,
+   "start": 356.664,
    "dur": 5.251,
    "audio": true
   },
   {
    "key": "D7c",
    "text": "Twee: vul in K7 voor elke dienst de leverancierscheck in.",
-   "start": 362.389,
+   "start": 362.415,
    "dur": 4.676,
    "audio": true
   },
   {
    "key": "D7d",
    "text": "Drie: geef elke maatregel in de kolom Kader een verwijzing.",
-   "start": 367.565,
+   "start": 367.591,
    "dur": 4.519,
    "audio": true
   },
   {
    "key": "D7e",
    "text": "Bespreek met je groep welke stap jullie agent zelf mag zetten, zonder mens.",
-   "start": 372.584,
+   "start": 372.61,
    "dur": 4.833,
    "audio": true
   }
  ],
- "total": 378.82,
+ "total": 378.85,
  "audioDir": "aud_kD",
  "estimated": []
 }

@@ -25,60 +25,60 @@
    "key": "V3",
    "text": "Er zijn vijf soorten: techniek, data en model, proces, mens, en governance. Een risico dat ontstaat door hoe mensen werken, los je niet alleen met techniek op. Bij een chatbot zijn typische maatregelen: een AI-melding, overdracht aan een mens, en geen persoonsgegevens naar een externe dienst.",
    "start": 39.218,
-   "dur": 21.316,
+   "dur": 21.159,
    "audio": true
   },
   {
    "key": "Q1",
    "text": "Tussenvraag. Een kwartaaltest die verschillen tussen groepen laat zien. Welke functie heeft die maatregel? A, voorkomen. B, opsporen.",
-   "start": 61.433,
+   "start": 61.276,
    "dur": 10.684,
    "audio": true
   },
   {
    "key": "Q1b",
    "text": "Het antwoord is B, opsporen. Je merkt het als het misgaat.",
-   "start": 80.118,
+   "start": 79.961,
    "dur": 4.989,
    "audio": true
   },
   {
    "key": "V4",
    "text": "Wanneer is een maatregel bruikbaar? Stel zes vragen. Wat is het doel? Wie is eigenaar? Hoe werkt het precies? Welk bewijs laat zien dat het gebeurt? Hoe controleer je dat het werkt? En wie bouwt het in: het team in A-AI2, of de partner?",
-   "start": 86.007,
+   "start": 85.85,
    "dur": 17.319,
    "audio": true
   },
   {
    "key": "V5",
    "text": "Dan het restrisico. Schat na de maatregelen opnieuw de kans en de impact. Maatregelen die voorkomen, verlagen vooral de kans. Maatregelen die opsporen of herstellen, verlagen vaak de impact. Blijft de impact op rechten hoog, dan blijft het besluit bij de directie. En een restrisico van één bij alles, is niet geloofwaardig.",
-   "start": 103.926,
+   "start": 103.769,
    "dur": 22.596,
    "audio": true
   },
   {
    "key": "Q2",
    "text": "Tussenvraag. Een groep zet het restrisico van alle risico's op één. Wat zeg je? A, prima, de maatregelen werken. B, niet geloofwaardig: wat kan er ondanks de maatregelen nog misgaan?",
-   "start": 127.422,
+   "start": 127.265,
    "dur": 15.308,
    "audio": true
   },
   {
    "key": "Q2b",
    "text": "Het antwoord is B. Eerlijk restrisico maakt een ontwerp juist sterker.",
-   "start": 150.73,
+   "start": 150.573,
    "dur": 4.989,
    "audio": true
   },
   {
    "key": "N1",
    "text": "Nu jij. Kies twee tot drie maatregelen per risico, met een eigenaar en een controle. Maak een afspraak met A-AI2 over wat jullie inbouwen. En schat eerlijk het restrisico.",
-   "start": 156.619,
+   "start": 156.462,
    "dur": 13.009,
    "audio": true
   }
  ],
- "total": 170.93,
+ "total": 170.77,
  "audioDir": "aud_c17",
  "estimated": []
 }
