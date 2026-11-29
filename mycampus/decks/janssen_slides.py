@@ -171,7 +171,7 @@ class Deck:
 # ---------- kaders: levenscyclusstrip en kaderdekking ----------
 LEVENSCYCLUS = [
     ('Blok 1 · Analyseren', 'NIST Map, Measure · ISO 42001 cl. 4, 6.1, A.5 · AIGP I, III.A–B'),
-    ('Blok 2 · Ontwerpen', 'NIST Manage, Govern · ISO 42001 cl. 8, Annex A · AIGP III.A, IV.B'),
+    ('Blok 2 · Ontwerpen', 'NIST Manage, Govern · ISO 42001 cl. 6.1.3, 8, Annex A · AIGP I.C, III.A, IV.B'),
     ('Blok 3 · Verantwoorden', 'NIST Measure, Manage · ISO 42001 cl. 9–10 · AIGP III.C, IV.C'),
 ]
 
@@ -181,7 +181,7 @@ def levenscyclus(actief):
     segs = ''.join(
         f'<div style="flex:1;background:{NAVY if i + 1 == actief else CARD};border:1px solid {NAVY if i + 1 == actief else LINE};border-radius:12px;padding:12px 18px;display:flex;flex-direction:column;gap:4px">'
         f'<p style="font-size:22px;font-weight:700;color:{GOLD if i + 1 == actief else NAVY}">{e(t)}{" · vandaag" if i + 1 == actief else ""}</p>'
-        f'<p style="font-size:18px;line-height:1.25;color:{ON_NAVY if i + 1 == actief else MUTED}">{e(s)}</p></div>'
+        f'<p style="font-size:17px;line-height:1.2;color:{ON_NAVY if i + 1 == actief else MUTED}">{e(s)}</p></div>'
         for i, (t, s) in enumerate(LEVENSCYCLUS))
     return (f'<div style="display:flex;flex-direction:column;gap:8px">'
             f'<p style="font-size:18px;font-weight:700;color:{BLUE_T};letter-spacing:1.5px;text-transform:uppercase">Levenscyclus · uitgelijnd met NIST AI RMF, ISO/IEC 42001 en AIGP</p>'

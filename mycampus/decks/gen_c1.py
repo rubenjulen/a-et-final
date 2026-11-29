@@ -566,7 +566,7 @@ D.frame('bronnen-2', H('Bronnen (2/2)') + UL([
     'Suribank en de oefendataset suribank_kredietaanvragen.csv zijn fictief (A-ET, 2026).'], 22),
     '''[niet tonen tenzij gevraagd] Vervolg van de bronnen.''')
 
-kaderdekking(D, [['1 · Dilemma Suribank', 'I.A', 'MAP 1, MAP 5', 'cl. 4, 6.1.4; A.5', 'Bijlage III, 5b (krediet)', 'CEET 1'], ['2 · Ethische kaders', 'I.A, II.D', 'GOVERN 1, MAP 1', 'cl. 5.2; A.2', 'Ethiek, recht en compliance', 'CEET 2'], ['3 · Bias en eerlijkheid', 'II.B, III.B', 'MEASURE 2.11', 'A.5.4, A.7', 'art. 10', 'CEET 3 · IEEE bias'], ['4 · Black box', 'III.B, IV.C', 'MEASURE 2.8, 2.9', 'A.8', 'art. 13, 86', 'IEEE transparantie'], ['5 · K1, jullie casus', 'III.A', 'MAP 1, MAP 2', 'cl. 6.1.4; A.5.2', 'art. 6 (klasse, blok 1)', 'CEET 3'], ['6 · Afsluiting', 'I.B', 'GOVERN 2', 'cl. 7.3', 'art. 4 (AI-geletterdheid)', '—']],
+kaderdekking(D, [['1 · Dilemma Suribank', 'I.A', 'MAP 1.1', 'A.5.4', '—', 'CEET 2.4'], ['2 · Ethische kaders', 'I.A', 'MAP 1.1', '—', '—', 'CEET 1.2, 2.2'], ['3 · Bias en eerlijkheid', 'II.B, III.B', 'MEASURE 2.11', 'A.5.4', 'art. 10', 'CEET 3.4 · IEEE bias'], ['4 · Black box', 'III.B', 'MEASURE 2.8, 2.9', 'A.8', 'art. 86', 'CEET 3.3 · IEEE transparantie'], ['5 · K1, jullie casus', 'III.A', 'MAP 1, MAP 2.1', 'cl. 4; A.9.4', '—', '—'], ['6 · Afsluiting', '—', '—', '—', '—', '—']],
     '''[niet tonen tenzij gevraagd] Deze dia laat zien hoe college 1 aansluit op de kaders, bijvoorbeeld voor een examencommissie of accreditatie. De codes zijn die van de kruistabel. Het college is uitgelijnd met deze kaders; het is geen voorbereiding op een examen, en de module beoordeelt één AI-oplossing, geen heel managementsysteem.''')
 
 D.frame('docent-voorbereiding', K('Docent · niet tonen') + H('Voorbereiding college 1') + G([
