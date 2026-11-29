@@ -416,7 +416,7 @@ De vraag uit de les: *een AI-systeem vindt 10% meer kanker, maar werkt 15% slech
 
 ### Waar ging het om?
 
-Kort herhaald. In Nederland krijgen werkende ouders een toeslag van de overheid voor de kosten van kinderopvang. De Belastingdienst (afdeling Toeslagen) betaalt die als voorschot en stelt later het definitieve bedrag vast. Tussen ongeveer 2013 en 2019 werden tienduizenden ouders ten onrechte behandeld als fraudeur. De parlementaire ondervragingscommissie sprak in december 2020 van "ongekend onrecht" aan meer dan 25.000 ouders. Ze concludeerde dat grondbeginselen van de rechtsstaat waren geschonden.
+Kort herhaald. In Nederland krijgen werkende ouders een toeslag van de overheid voor de kosten van kinderopvang. De Belastingdienst (afdeling Toeslagen) betaalt die als voorschot en stelt later het definitieve bedrag vast. Tussen ongeveer 2013 en 2019 werden tienduizenden ouders ten onrechte behandeld als fraudeur. De parlementaire ondervragingscommissie sprak in december 2020 van "ongekend onrecht". Ze concludeerde dat grondbeginselen van de rechtsstaat waren geschonden. Bij de herstelorganisatie meldden zich later bijna 70.000 mensen.
 
 ![Het risicomodel was één schakel; de erkenning kwam pas jaren later (toeslagenaffaire, 2013 tot 2024)](img/w07_tijdlijn_toeslagen.png)
 
@@ -428,7 +428,7 @@ Kort herhaald. In Nederland krijgen werkende ouders een toeslag van de overheid 
 
 **2. Alles of niets.** Bij een fout moesten ouders vaak de volledige toeslag van een heel jaar terugbetalen, soms tienduizenden euro's. Kreeg een ouder het label "opzet of grove schuld", dan was een betalingsregeling niet mogelijk. Een interne notitie uit 2017 waarschuwde dat deze aanpak onrechtvaardig was. Die werd niet opgevolgd.
 
-**3. Selectie met een risicomodel.** De Belastingdienst gebruikte een risicoclassificatiemodel om aanvragen te selecteren voor extra controle. Volgens de Autoriteit Persoonsgegevens (AP) gebruikte dit model van maart 2016 tot oktober 2018 nationaliteit (Nederlands of niet-Nederlands) als indicator. De AP noemde de verwerking van (dubbele) nationaliteit onrechtmatig, discriminerend en onbehoorlijk. In december 2021 legde ze een boete op van 2,75 miljoen euro. Ouders met een migratieachtergrond werden onevenredig hard geraakt.
+**3. Selectie met een risicomodel.** De Belastingdienst gebruikte een risicoclassificatiemodel om aanvragen te selecteren voor extra controle. Volgens de Autoriteit Persoonsgegevens (AP) gebruikte dit model tot oktober 2018 nationaliteit (Nederlands of niet-Nederlands) als indicator; volgens de staatssecretaris in ieder geval vanaf maart 2016. De AP noemde de verwerking van (dubbele) nationaliteit onrechtmatig, discriminerend en onbehoorlijk. In december 2021 legde ze een boete op van 2,75 miljoen euro. Ouders met een migratieachtergrond werden onevenredig hard geraakt.
 
 **4. Geen tegenspraak.** Ouders kregen lang geen inzicht in hun dossier. Als ze het kregen, was veel zwartgelakt. Ze wisten niet waarom ze als fraudeur werden behandeld, en dus ook niet waartegen ze bezwaar maakten. Bezwaren bleven liggen. Rechters volgden lange tijd de strenge uitleg van de wet. Pas in oktober 2019 veranderde de Raad van State van lijn.
 
@@ -519,7 +519,7 @@ Heb je meer feedback dan tijd? Werk dan in deze volgorde.
 
 ## Instrumenten
 
-In blok 2 maak je K7, het Responsible AI Design Package. K7 deel 1 wordt hoofdstuk 6, K7 deel 2 wordt hoofdstuk 7 van het eindrapport. Je werkt verder in ICT A-ET Werkboek instrumenten.xlsx. Het rapport schrijf je in ICT A-ET Sjabloon eindrapport.docx. Hoe H6 en H7 er in een rapport uitzien, zie je in het ICT A-ET Voorbeeldrapport (ClaimWacht). Gebruik het als voorbeeld van niveau, niet als tekst om over te nemen.
+In blok 2 maak je K7, het Responsible AI Design Package. K7 deel 1 wordt hoofdstuk 6, K7 deel 2 wordt hoofdstuk 7 van het eindrapport. Je werkt verder in ICT A-ET Werkboek instrumenten.xlsx. Het rapport schrijf je in ICT A-ET Sjabloon eindrapport.docx. Hoe H6 en H7 er in een rapport uitzien, zie je in het ICT A-ET Voorbeeldrapport (ClaimWacht), en in het ICT A-ET Voorbeeldrapport Toeslagen, dat de kerncasus van dit blok uitwerkt tot een volledig eindrapport. Gebruik het als voorbeeld van niveau, niet als tekst om over te nemen.
 
 | Instrument | Professionele vraag | Tabblad | In het rapport |
 | --- | --- | --- | --- |

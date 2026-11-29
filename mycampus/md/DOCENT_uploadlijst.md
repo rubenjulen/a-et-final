@@ -7,7 +7,7 @@ Conventie uit de handleiding van Janssen: **Studierichting Vakcode Naam**, zonde
 
 | Onderdeel | Opbouw | Namen voor A-ET |
 | --- | --- | --- |
-| Lesmateriaal | Studierichting Vakcode Documentnaam | ICT A-ET Studiewijzer · ICT A-ET Beoordelingsrubric · ICT A-ET Voorbeeldrapport · ICT A-ET Casusdossier Suribank · ICT A-ET Werkboek instrumenten · ICT A-ET K1 Canvas · ICT A-ET K5 Dilemma Canvas · ICT A-ET Sjabloon tussenrapport · ICT A-ET Sjabloon eindrapport · ICT A-ET Sjabloon reflectie · ICT A-ET AI-verklaring · ICT A-ET Evidence card · ICT A-ET Peerbeoordeling · ICT A-ET Blok 0 Voorbereiden · ICT A-ET Blok 1 Analyseren · ICT A-ET Blok 2 Ontwerpen · ICT A-ET Blok 3 Verantwoorden · ICT A-ET Practicum 1 · ICT A-ET Practicum 2 en 3 · ICT A-ET Practicum 4 · ICT A-ET Practicum 5 · ICT A-ET Kennisclip N en ICT A-ET Kaderclip A tot en met E (per blok) |
+| Lesmateriaal | Studierichting Vakcode Documentnaam | ICT A-ET Studiewijzer · ICT A-ET Beoordelingsrubric · ICT A-ET Voorbeeldrapport · ICT A-ET Voorbeeldrapport Toeslagen · ICT A-ET Casusdossier Suribank · ICT A-ET Werkboek instrumenten · ICT A-ET K1 Canvas · ICT A-ET K5 Dilemma Canvas · ICT A-ET Sjabloon tussenrapport · ICT A-ET Sjabloon eindrapport · ICT A-ET Sjabloon reflectie · ICT A-ET AI-verklaring · ICT A-ET Evidence card · ICT A-ET Peerbeoordeling · ICT A-ET Blok 0 Voorbereiden · ICT A-ET Blok 1 Analyseren · ICT A-ET Blok 2 Ontwerpen · ICT A-ET Blok 3 Verantwoorden · ICT A-ET Practicum 1 · ICT A-ET Practicum 2 en 3 · ICT A-ET Practicum 4 · ICT A-ET Practicum 5 · ICT A-ET Kennisclip N en ICT A-ET Kaderclip A tot en met E (per blok) |
 | Slides | Studierichting Vakcode Collegenummer | ICT A-ET College 1 (7 jan) · ICT A-ET College 2 (14 jan) · ICT A-ET College 3 (25 feb). Genummerd per college; er zijn geen online sessies meer |
 | Assignments | Studierichting Vakcode Assignmentnaam | ICT A-ET Intake · ICT A-ET Beginquiz · ICT A-ET K1 · ICT A-ET Voorbereiding college 2 · ICT A-ET Concept K2-K4 · ICT A-ET Kennischeck 1 tot en met ICT A-ET Kennischeck 3 · ICT A-ET Exit ticket college 1 tot en met ICT A-ET Exit ticket college 3 · ICT A-ET Assessment 1 groep · ICT A-ET Assessment 1 individueel · ICT A-ET Peerbeoordeling 1 · ICT A-ET Design Review · ICT A-ET Assessment 2 groep · ICT A-ET Assessment 2 reflectie · ICT A-ET Peerbeoordeling 2 |
 | Eindcijfer | vast | ICT A-ET Eindtoets Assignment (niet aanpassen) |
@@ -21,6 +21,7 @@ Practica staan als zip op MyCampus; binnen de zip houden de bestanden hun oorspr
 | ICT A-ET Studiewijzer.pdf | Startpagina van de module | mycampus/pdf/ |
 | ICT A-ET Beoordelingsrubric.pdf | Startpagina, onder Toetsing; ook link in blok 1 en 2 | mycampus/pdf/ |
 | ICT A-ET Voorbeeldrapport.pdf | Startpagina, onder Toetsing; delen bij de start | out/ |
+| ICT A-ET Voorbeeldrapport Toeslagen.pdf (tweede voorbeeld: echte casus, openbare bronnen, oordeel "nu niet") | Startpagina, onder Toetsing, naast het eerste voorbeeldrapport | out/ |
 | ICT A-ET Casusdossier Suribank.pdf | Startpagina, onder Casus; ook link in blok 0 en 1 | mycampus/pdf/ |
 | ICT A-ET Werkboek instrumenten.xlsx | Startpagina, onder Sjablonen | out/instrumenten/ |
 | ICT A-ET K1 Canvas.docx | Sjablonen (en blok 1) | out/instrumenten/ |

@@ -27,6 +27,7 @@ mkdir -p "$A/Naslag"
 for f in "$OUT/algemeen/"*; do b="$(basename "$f")"; cp "$f" "$A/Naslag/$P ${b#* A-ET }"; done
 cp "$PDF/A-ET_Beoordelingsrubric_studenten.pdf"      "$A/$P Beoordelingsrubric.pdf"
 cp "$OUT/Voorbeeldrapport_ClaimWacht_A-ET_2026-2027.pdf" "$A/$P Voorbeeldrapport.pdf"
+cp "$OUT/Voorbeeldrapport_Toeslagen_A-ET_2026-2027.pdf" "$A/$P Voorbeeldrapport Toeslagen.pdf"
 cp "$PDF/A-ET_Casusdossier_Suribank.pdf"             "$A/$P Casusdossier Suribank.pdf"
 cp "$I/A-ET_werkboek_instrumenten_2026-2027.xlsx"    "$S/$P Werkboek instrumenten.xlsx"
 cp "$I/K1_AI_Use_Case_en_Scope_Canvas.docx"          "$S/$P K1 Canvas.docx"

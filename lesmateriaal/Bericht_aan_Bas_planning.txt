@@ -1,0 +1,36 @@
+Onderwerp: Voorstel planning AI & Ethics (A-ET): vaste momenten met de docenten
+
+Beste Bas,
+
+Hierbij stuur ik je de planning voor AI & Ethics (januari tot en met maart 2027) zoals ik die nodig denk te hebben. Het belangrijkste zijn de vaste momenten met de docenten van A-AI2 en A-DG. A-ET leunt op hun vakken: groepen onderzoeken hun eigen oplossing uit A-AI2 en bouwen daar maatregelen in, en gebruiken het werk uit A-DG als bewijs. Dat lukt alleen als we op een paar vaste momenten afstemmen, in plaats van ad hoc.
+
+Vaste momenten met de docenten (voorstel, steeds een half uur tot drie kwartier, online kan):
+
+| Wanneer | Met wie | Waarover |
+| --- | --- | --- |
+| Begin december 2026 | Docenten A-AI2 en A-DG | Taakverdeling, toetsweken naast elkaar leggen, testomgeving zonder echte klantgegevens |
+| Maandag 4 januari 2027 | Docenten A-AI2 en A-DG | Laatste check vóór college 1: groepen, partners, deadlines |
+| Rond maandag 18 januari | Docent A-AI2 | De test met een vaste testset (practicum 4, eind januari): wat kan in de testomgeving? |
+| Woensdag 10 februari | Docent A-AI2 | Welke ethische maatregelen groepen in februari echt inbouwen (minstens twee per groep) |
+| Rond donderdag 11 februari | Tweede beoordelaar | Kalibratie beoordeling Assessment 1, vóór de feedback van 18 februari |
+| Dinsdag 23 februari | Panel Design Review | Concepten lezen en vragen per groep verdelen |
+| Donderdag 25 februari | Panel, bij voorkeur ook docenten A-AI2 en A-DG | College 3 met de Design Review |
+| Woensdag 3 maart | Docent A-AI2 | Hertest, stopknop en de AI Solutions Day |
+| Rond donderdag 18 maart | Tweede beoordelaar, docenten A-AI2 en A-DG | Kalibratie Assessment 2 en evaluatie van de module |
+
+Vaste momenten voor studenten (staan al in het lesplan):
+- Maandag 11 januari: feedforward per groep op K1.
+- Maandag 25 januari: feedforward op het concept van K2 tot en met K4.
+- Donderdag 18 februari: feedback en cijfer op Assessment 1.
+- Donderdag 25 februari: feedback in college 3 en de Design Review.
+- Dinsdag 9 maart: peerfeedback op het concept eindrapport.
+
+Daarnaast heb ik twee vragen:
+1. Kunnen deze afstemmingsmomenten in de jaarplanning van de docenten worden opgenomen, zodat ze niet afhangen van losse afspraken?
+2. Is er een tweede beoordelaar beschikbaar voor de kalibratie van Assessment 1 en 2?
+
+Ik hoor graag wat jij ervan vindt. Zijn dit de juiste momenten, mist er iets, of is het te veel voor de docenten? Ik pas het graag aan op jouw ervaring en op de planning van de minor. Als het makkelijker is, lichten we het samen in een kort overleg toe.
+
+Met vriendelijke groet,
+
+Ruben
