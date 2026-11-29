@@ -1,0 +1,57 @@
+[
+[
+"V0",
+"Kennisclip 20: transparantie en rolverdeling.",
+2.0
+],
+[
+"V1",
+"Transparantie is niet: alles publiceren. Het is: elke doelgroep weet wat ze nodig heeft om te begrijpen, te controleren, of bezwaar te maken.",
+0.5
+],
+[
+"V2",
+"Er zijn drie doelgroepen. Getroffenen: dat er een systeem meebeslist, waarvoor, en hoe bezwaar werkt. Medewerkers: wat het systeem kan en niet kan, en waarom het dit adviseert. Toezicht en directie: hoe het werkt, hoe het presteert, en wat er is gelogd. In blok 2 schrijven jullie de verklaring voor de eerste groep.",
+0.6
+],
+[
+"V3",
+"Schrijf begrijpelijk: korte zinnen, geen vakjargon, de belangrijkste informatie eerst. Bij een chatbot moeten mensen weten dat ze met AI praten, aan het begin van het gesprek. En de organisatie blijft verantwoordelijk voor wat haar chatbot zegt.",
+0.9
+],
+[
+"Q1",
+"Tussenvraag. Waar meldt een chatbot het best dat hij AI is? A, in de privacyverklaring op de website. B, aan het begin van het gesprek.",
+8
+],
+[
+"Q1b",
+"Het antwoord is B. Mensen moeten het weten op het moment dat het speelt.",
+0.9
+],
+[
+"V4",
+"Dan de rolverdeling, in een RACI. Per besluit of activiteit: Responsible voert uit. Accountable is eindverantwoordelijk, en dat is er precies één. Consulted wordt vooraf gevraagd. Informed hoort het achteraf.",
+0.6
+],
+[
+"V5",
+"De belangrijkste vragen voor de RACI: wie mag het systeem stoppen? Wie besluit over hertraining? Wie accepteert het restrisico? Bij Suribank wist niemand het. Ik neem aan de directie, zei een medewerker.",
+0.9
+],
+[
+"Q2",
+"Tussenvraag. Bij het besluit om het systeem te stoppen staan drie mensen als Accountable. Wat is het probleem? A, er moet precies één eindverantwoordelijke zijn. B, er moeten meer mensen Consulted zijn.",
+8
+],
+[
+"Q2b",
+"Het antwoord is A. Met drie eindverantwoordelijken is niemand het echt.",
+0.9
+],
+[
+"N1",
+"Nu jij. Schrijf een transparantieverklaring van één A4 voor de getroffenen. Maak een RACI met minstens acht activiteiten. En zet bij stoppen, hertrainen en restrisico precies één A.",
+0.8
+]
+]

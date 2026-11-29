@@ -1,0 +1,278 @@
+{
+ "clip": "Kennisclip 11",
+ "blok": "blok 1",
+ "title": [
+  "Volwassenheid",
+  "meten"
+ ],
+ "sub": "van CMM tot de Janssen-scan",
+ "scenes": [
+  {
+   "key": "V1",
+   "kicker": "Van snelle scan naar nulmeting",
+   "title": "Een score die je kunt aantonen",
+   "panels": [
+    {
+     "kind": "quote",
+     "label": "Waar we staan",
+     "text": "Met de snelle scan gaf je een eerste score per domein. Nu maak je die score hard.",
+     "w": "Nu maak"
+    }
+   ]
+  },
+  {
+   "key": "V2",
+   "kicker": "Waar komt het vandaan?",
+   "title": "Volwassenheid: van CMM tot de Janssen-scan",
+   "panels": [
+    {
+     "kind": "flow",
+     "items": [
+      {
+       "t": "Eind jaren 80",
+       "s": "Carnegie Mellon, voor Defensie",
+       "w": "Eind jaren"
+      },
+      {
+       "t": "CMM",
+       "s": "herhaalbare processen, geen beloftes",
+       "w": "Het antwoord"
+      },
+      {
+       "t": "CMMI",
+       "s": "per domein: hoe goed beheerst?",
+       "w": "Het opvolgende"
+      },
+      {
+       "t": "Janssen-scan",
+       "s": "elf domeinen, vier niveaus",
+       "w": "dit domein",
+       "hi": true
+      }
+     ]
+    },
+    {
+     "at": "V3",
+     "kind": "cards",
+     "cols": 4,
+     "num": true,
+     "numLabel": "Niveau ",
+     "items": [
+      {
+       "t": "0 · Niet aanwezig",
+       "s": "of onbekend",
+       "w": "Nul",
+       "accent": "red",
+       "label": "Niveau 0"
+      },
+      {
+       "t": "1 · Ad hoc",
+       "s": "hangt af van personen",
+       "w": "Eén: ad",
+       "accent": "gold",
+       "label": "Niveau 1"
+      },
+      {
+       "t": "2 · Gedeeltelijk",
+       "s": "deels geregeld",
+       "w": "Twee: gedeeltelijk",
+       "accent": "blue",
+       "label": "Niveau 2"
+      },
+      {
+       "t": "3 · Aantoonbaar",
+       "s": "beheerst, met bewijs",
+       "w": "Drie: aantoonbaar",
+       "accent": "green",
+       "label": "Niveau 3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "V4",
+   "kicker": "Drie regels",
+   "title": "Zo geef je een score",
+   "panels": [
+    {
+     "kind": "cards",
+     "cols": 3,
+     "num": true,
+     "numLabel": "Regel ",
+     "items": [
+      {
+       "t": "Geen score zonder bewijs",
+       "w": "Eén: een score"
+      },
+      {
+       "t": "Bij twijfel: het laagste niveau",
+       "s": "en schrijf op wat ontbreekt",
+       "w": "Twee: twijfel"
+      },
+      {
+       "t": "Geen totaalscore",
+       "s": "goede beveiliging maakt een ontbrekende bezwaarroute niet goed",
+       "w": "Drie: er is"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "key": "Q1",
+   "a": "Q1b",
+   "question": "Je twijfelt bij een domein tussen niveau 1 en niveau 2. Wat doe je?",
+   "options": [
+    "A. Niveau 2: er is al iets geregeld",
+    "B. Niveau 1, en opschrijven wat ontbreekt"
+   ],
+   "good": 1,
+   "note": "Bij twijfel: het laagste niveau"
+  },
+  {
+   "key": "V5",
+   "kicker": "Bewijssterkte",
+   "title": "Hoe sterk is je bewijs?",
+   "panels": [
+    {
+     "kind": "table",
+     "head": [
+      "Sterkte",
+      "Wat je hebt"
+     ],
+     "widths": [
+      "28%",
+      "72%"
+     ],
+     "rows": [
+      {
+       "c": [
+        "Sterk",
+        "Document én waarneming of data die het bevestigen"
+       ],
+       "w": "Sterk"
+      },
+      {
+       "c": [
+        "Goed",
+        "Een document of een concreet voorbeeld"
+       ],
+       "w": "Goed:"
+      },
+      {
+       "c": [
+        "Beperkt",
+        "Eén interview of uitspraak"
+       ],
+       "w": "Beperkt"
+      },
+      {
+       "c": [
+        "Zwak",
+        "Een aanname: “dat zal wel”"
+       ],
+       "w": "Zwak"
+      }
+     ]
+    },
+    {
+     "at": "V6",
+     "kind": "compare",
+     "left": {
+      "label": "Document (D3)",
+      "t": "De werkinstructie staat afwijken toe",
+      "items": [
+       {
+        "t": "zegt: niveau 2",
+        "w": "Het document"
+       }
+      ],
+      "w": "werkinstructie"
+     },
+     "right": {
+      "label": "Data (D11)",
+      "t": "4 van de 211 aanvragen: afgeweken",
+      "items": [
+       {
+        "t": "zegt: niveau 1",
+        "w": "De praktijk"
+       }
+      ],
+      "w": "Maar bij",
+      "dark": true
+     }
+    }
+   ]
+  },
+  {
+   "key": "V7",
+   "kicker": "Let op",
+   "title": "Volwassenheid is niet hetzelfde als risico",
+   "panels": [
+    {
+     "kind": "compare",
+     "left": {
+      "label": "Alles geregeld",
+      "t": "Niveau 3 overal",
+      "items": [
+       {
+        "t": "en toch een fout die niet terug te draaien is",
+        "w": "onomkeerbaar"
+       }
+      ],
+      "accent": "green",
+      "w": "netjes"
+     },
+     "right": {
+      "label": "Alles ad hoc",
+      "t": "Niveau 1",
+      "items": [
+       {
+        "t": "met een onschuldige toepassing: weinig risico",
+        "w": "onschuldige"
+       }
+      ],
+      "accent": "gold",
+      "w": "ad hoc"
+     }
+    }
+   ],
+   "banner": {
+    "t": "Daarom maak je naast de nulmeting een risicoregister.",
+    "w": "Daarom"
+   }
+  },
+  {
+   "kind": "quiz",
+   "key": "Q2",
+   "a": "Q2b",
+   "question": "Een organisatie scoort op alle domeinen een 3. Is haar AI-toepassing daarmee veilig?",
+   "options": [
+    "A. Ja, alles is aantoonbaar beheerst",
+    "B. Niet per se: volwassenheid zegt niets over het risico van de toepassing"
+   ],
+   "good": 1,
+   "note": "Nulmeting en risicoregister horen bij elkaar"
+  },
+  {
+   "kind": "nowyou",
+   "key": "N1",
+   "items": [
+    {
+     "t": "Kies drie of vier domeinen.",
+     "w": "Kies drie"
+    },
+    {
+     "t": "Beantwoord per domein de normvragen.",
+     "w": "Beantwoord"
+    },
+    {
+     "t": "Noteer bij elke score je bron en de sterkte van je bewijs.",
+     "w": "En noteer"
+    }
+   ]
+  }
+ ]
+}

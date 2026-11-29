@@ -1,0 +1,187 @@
+{
+ "clip": "Kennisclip 19",
+ "blok": "blok 2",
+ "title": [
+  "Bezwaar",
+  "en herstel"
+ ],
+ "scenes": [
+  {
+   "key": "V1",
+   "kicker": "Elk systeem maakt fouten",
+   "title": "Wat gebeurt er met wie geraakt wordt?",
+   "panels": [
+    {
+     "kind": "quote",
+     "label": "De vraag",
+     "text": "Wat gebeurt er met de mens die door een fout wordt geraakt?",
+     "w": "De vraag"
+    }
+   ]
+  },
+  {
+   "key": "V2",
+   "kicker": "Zes kenmerken",
+   "title": "Een bezwaarroute die werkt",
+   "panels": [
+    {
+     "kind": "cards",
+     "cols": 3,
+     "minH": 160,
+     "size": 40,
+     "items": [
+      {
+       "t": "Bekend",
+       "s": "staat in het besluit",
+       "w": "Bekend"
+      },
+      {
+       "t": "Laagdrempelig",
+       "s": "geen advocaat nodig",
+       "w": "Laagdrempelig"
+      },
+      {
+       "t": "Met uitleg",
+       "s": "waartegen bezwaar?",
+       "w": "Met uitleg"
+      },
+      {
+       "t": "Onafhankelijk",
+       "s": "niet de eerste beslisser",
+       "w": "Onafhankelijk",
+       "accent": "gold"
+      },
+      {
+       "t": "Snel",
+       "s": "vaste termijn",
+       "w": "Snel",
+       "accent": "gold"
+      },
+      {
+       "t": "Herstellend",
+       "s": "schade goedmaken",
+       "w": "herstellend",
+       "accent": "gold"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "key": "Q1",
+   "a": "Q1b",
+   "question": "Een formulier van vijf pagina's, en geen uitleg waarom je bent afgewezen. Welke kenmerken ontbreken?",
+   "options": [
+    "A. Laagdrempelig en met uitleg",
+    "B. Snel en onafhankelijk"
+   ],
+   "good": 0,
+   "note": "Zonder uitleg geen echt bezwaar"
+  },
+  {
+   "key": "V3",
+   "kicker": "De zevende",
+   "title": "Leren van elk bezwaar",
+   "panels": [
+    {
+     "kind": "flow",
+     "items": [
+      {
+       "t": "Bezwaar",
+       "w": "Elk gegrond"
+      },
+      {
+       "t": "Tellen",
+       "s": "hoeveel, waarover?",
+       "w": "Hoeveel"
+      },
+      {
+       "t": "Aanpassen",
+       "s": "model en proces",
+       "w": "wat doen we"
+      },
+      {
+       "t": "Minder fouten",
+       "hi": true,
+       "w": "Zonder die"
+      }
+     ]
+    },
+    {
+     "at": "V4",
+     "kind": "quote",
+     "label": "Kerncasus · de toeslagenaffaire",
+     "text": "Ouders kregen lang geen inzicht in hun dossier. Wat ze kregen, was vaak zwartgelakt.",
+     "w": "In de toeslagenaffaire",
+     "sub": "Ze wisten niet waartegen ze bezwaar maakten.",
+     "subW": "Ze wisten"
+    }
+   ]
+  },
+  {
+   "key": "V5",
+   "kicker": "Herstel",
+   "title": "Herstel is meer dan geld",
+   "panels": [
+    {
+     "kind": "cards",
+     "cols": 4,
+     "items": [
+      {
+       "t": "Een excuus",
+       "w": "Een excuus"
+      },
+      {
+       "t": "Besluit herzien",
+       "w": "Het besluit"
+      },
+      {
+       "t": "Gegevens corrigeren",
+       "w": "Gegevens"
+      },
+      {
+       "t": "Label verwijderen",
+       "w": "Een label",
+       "dark": true
+      }
+     ]
+    }
+   ],
+   "banner": {
+    "t": "Wat is herstel voor jouw getroffene?",
+    "w": "Vraag je af"
+   }
+  },
+  {
+   "kind": "quiz",
+   "key": "Q2",
+   "a": "Q2b",
+   "question": "Een bank telt gegronde bezwaren en past het model aan als een fout vaak terugkomt. Welk kenmerk is dat?",
+   "options": [
+    "A. Leren",
+    "B. Onafhankelijk"
+   ],
+   "good": 0,
+   "note": "Elk gegrond bezwaar is een signaal"
+  },
+  {
+   "kind": "nowyou",
+   "key": "N1",
+   "items": [
+    {
+     "t": "Ontwerp de bezwaarroute voor jullie getroffene.",
+     "w": "Ontwerp"
+    },
+    {
+     "t": "Toets hem aan de zes kenmerken, plus leren.",
+     "w": "Toets"
+    },
+    {
+     "t": "Schrijf op wat herstel voor deze persoon betekent.",
+     "w": "En schrijf"
+    }
+   ]
+  }
+ ]
+}

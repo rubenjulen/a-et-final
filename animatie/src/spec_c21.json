@@ -1,0 +1,244 @@
+{
+ "clip": "Kennisclip 21",
+ "blok": "blok 3",
+ "title": [
+  "Monitoren met",
+  "grenzen en acties"
+ ],
+ "scenes": [
+  {
+   "key": "V1",
+   "kicker": "De wereld verandert",
+   "title": "Werkt het over een jaar nog?",
+   "panels": [
+    {
+     "kind": "cards",
+     "cols": 4,
+     "items": [
+      {
+       "t": "Andere klanten",
+       "w": "Andere klanten"
+      },
+      {
+       "t": "Inflatie",
+       "w": "inflatie"
+      },
+      {
+       "t": "Een nieuwe wet",
+       "w": "een nieuwe wet"
+      },
+      {
+       "t": "Een nieuw filiaal",
+       "w": "een nieuw filiaal",
+       "accent": "gold"
+      }
+     ]
+    }
+   ],
+   "banner": {
+    "t": "Het model kent alleen het verleden waarvan het leerde.",
+    "w": "Het model kent"
+   }
+  },
+  {
+   "key": "V2",
+   "kicker": "Niet wachten",
+   "title": "Monitor de invoer én de uitkomst",
+   "panels": [
+    {
+     "kind": "compare",
+     "left": {
+      "label": "Later zichtbaar",
+      "t": "De uitkomst",
+      "items": [
+       {
+        "t": "terugbetaald? pas na maanden",
+        "w": "pas na"
+       }
+      ],
+      "w": "Of een lening"
+     },
+     "right": {
+      "label": "Meteen zichtbaar",
+      "t": "Invoer en beslissing",
+      "items": [
+       {
+        "t": "wie er aanvraagt, wat er wordt besloten",
+        "w": "Wie er"
+       }
+      ],
+      "dark": true,
+      "w": "zie je meteen"
+     }
+    }
+   ]
+  },
+  {
+   "key": "V3",
+   "kicker": "Drie soorten ethische signalen",
+   "title": "Wat volg je?",
+   "panels": [
+    {
+     "kind": "cards",
+     "cols": 3,
+     "items": [
+      {
+       "label": "Groepen",
+       "t": "Fouten en afwijzingen per groep",
+       "w": "Groepsverschillen"
+      },
+      {
+       "label": "Proces",
+       "t": "Afwijkingen, bezwaartermijnen, overdrachten",
+       "w": "Proces",
+       "accent": "gold"
+      },
+      {
+       "label": "Mensen",
+       "t": "Klachten, gegronde bezwaren, signalen",
+       "w": "En mensen",
+       "accent": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "key": "Q1",
+   "a": "Q1b",
+   "question": "Het aandeel afwijzingen in het binnenland stijgt. Welk soort signaal is dat?",
+   "options": [
+    "A. Een groepsverschil",
+    "B. Een procesignaal"
+   ],
+   "good": 0,
+   "note": "Een groepsverschil"
+  },
+  {
+   "key": "V4",
+   "kicker": "Vijf onderdelen per signaal",
+   "title": "Een getal wordt pas een signaal met een grens en een actie",
+   "titleSize": 54,
+   "panels": [
+    {
+     "kind": "flow",
+     "size": 34,
+     "items": [
+      {
+       "t": "Wat",
+       "w": "wat meet je"
+      },
+      {
+       "t": "Hoe vaak",
+       "w": "hoe vaak"
+      },
+      {
+       "t": "Wie meet",
+       "w": "wie meet"
+      },
+      {
+       "t": "Grens",
+       "w": "wat is de grens"
+      },
+      {
+       "t": "Actie, door wie",
+       "w": "wat gebeurt",
+       "hi": true
+      }
+     ]
+    },
+    {
+     "at": "V5",
+     "kind": "ladder",
+     "items": [
+      {
+       "t": "Onderzoeken",
+       "w": "Onderzoeken",
+       "accent": "blue"
+      },
+      {
+       "t": "Bijsturen",
+       "s": "drempel aanpassen, meer naar een mens",
+       "w": "Bijsturen",
+       "accent": "gold"
+      },
+      {
+       "t": "Stilzetten",
+       "s": "terug naar handwerk",
+       "w": "stilzetten",
+       "accent": "red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "V6",
+   "kicker": "Twee vaste regels",
+   "title": "Incidentroute en stopcriterium",
+   "panels": [
+    {
+     "kind": "compare",
+     "left": {
+      "label": "Incidentroute",
+      "t": "Wat is een incident?",
+      "items": [
+       {
+        "t": "wie meldt aan wie",
+        "w": "wie meldt"
+       },
+       {
+        "t": "binnen welke termijn",
+        "w": "binnen welke"
+       }
+      ],
+      "w": "De incidentroute"
+     },
+     "right": {
+      "label": "Stopcriterium",
+      "t": "Wanneer gaat het uit?",
+      "items": [
+       {
+        "t": "en wie beslist dat",
+        "w": "wie beslist"
+       }
+      ],
+      "dark": true,
+      "w": "het stopcriterium"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "key": "Q2",
+   "a": "Q2b",
+   "question": "Een groep meet elke maand het verschil in afwijzingen tussen regio's, zonder grens. Wat ontbreekt?",
+   "options": [
+    "A. Een grens, en wat er gebeurt als die wordt overschreden",
+    "B. Een tweede meting per week"
+   ],
+   "good": 0,
+   "note": "Zonder grens en actie: alleen een getal"
+  },
+  {
+   "kind": "nowyou",
+   "key": "N1",
+   "items": [
+    {
+     "t": "Vijf tot acht ethische signalen, uit alle drie de soorten.",
+     "w": "Kies"
+    },
+    {
+     "t": "Elk signaal met de vijf onderdelen.",
+     "w": "Geef"
+    },
+    {
+     "t": "Een incidentroute en een stopcriterium: hoofdstuk 8.",
+     "w": "En schrijf"
+    }
+   ]
+  }
+ ]
+}

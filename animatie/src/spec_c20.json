@@ -1,0 +1,217 @@
+{
+ "clip": "Kennisclip 20",
+ "blok": "blok 2",
+ "title": [
+  "Transparantie",
+  "en rolverdeling"
+ ],
+ "scenes": [
+  {
+   "key": "V1",
+   "kicker": "Transparantie",
+   "title": "Niet alles publiceren, maar het juiste delen",
+   "panels": [
+    {
+     "kind": "flow",
+     "items": [
+      {
+       "t": "Begrijpen",
+       "w": "begrijpen"
+      },
+      {
+       "t": "Controleren",
+       "w": "controleren"
+      },
+      {
+       "t": "Bezwaar maken",
+       "w": "bezwaar te maken",
+       "hi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "V2",
+   "kicker": "Drie doelgroepen",
+   "title": "Wie moet wat weten?",
+   "panels": [
+    {
+     "kind": "cards",
+     "cols": 3,
+     "items": [
+      {
+       "label": "Getroffenen",
+       "t": "Dat er AI meebeslist, en hoe bezwaar werkt",
+       "w": "Getroffenen",
+       "dark": true
+      },
+      {
+       "label": "Medewerkers",
+       "t": "Wat het kan en niet kan, en waarom dit advies",
+       "w": "Medewerkers",
+       "accent": "gold"
+      },
+      {
+       "label": "Toezicht en directie",
+       "t": "Hoe het werkt, presteert en wat is gelogd",
+       "w": "Toezicht"
+      }
+     ]
+    },
+    {
+     "at": "V3",
+     "kind": "compare",
+     "left": {
+      "label": "Begrijpelijk",
+      "t": "Korte zinnen, geen jargon",
+      "items": [
+       {
+        "t": "belangrijkste informatie eerst",
+        "w": "de belangrijkste"
+       }
+      ],
+      "w": "Schrijf"
+     },
+     "right": {
+      "label": "Bij een chatbot",
+      "t": "AI-melding aan het begin",
+      "items": [
+       {
+        "t": "de organisatie blijft verantwoordelijk voor wat de chatbot zegt",
+        "w": "verantwoordelijk"
+       }
+      ],
+      "w": "Bij een chatbot",
+      "dark": true
+     }
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "key": "Q1",
+   "a": "Q1b",
+   "question": "Waar meldt een chatbot het best dat hij AI is?",
+   "options": [
+    "A. In de privacyverklaring op de website",
+    "B. Aan het begin van het gesprek"
+   ],
+   "good": 1,
+   "note": "Op het moment dat het speelt"
+  },
+  {
+   "key": "V4",
+   "kicker": "Rolverdeling",
+   "title": "De RACI",
+   "panels": [
+    {
+     "kind": "cards",
+     "cols": 4,
+     "items": [
+      {
+       "label": "R",
+       "t": "Responsible",
+       "s": "voert uit",
+       "w": "Responsible"
+      },
+      {
+       "label": "A",
+       "t": "Accountable",
+       "s": "eindverantwoordelijk: precies één",
+       "w": "Accountable",
+       "dark": true
+      },
+      {
+       "label": "C",
+       "t": "Consulted",
+       "s": "vooraf gevraagd",
+       "w": "Consulted",
+       "accent": "gold"
+      },
+      {
+       "label": "I",
+       "t": "Informed",
+       "s": "achteraf geïnformeerd",
+       "w": "Informed",
+       "accent": "green"
+      }
+     ]
+    },
+    {
+     "at": "V5",
+     "kind": "table",
+     "head": [
+      "Beslissing",
+      "A"
+     ],
+     "widths": [
+      "70%",
+      "30%"
+     ],
+     "rows": [
+      {
+       "c": [
+        "Het systeem stoppen",
+        "?"
+       ],
+       "w": "wie mag"
+      },
+      {
+       "c": [
+        "Besluiten over hertraining",
+        "?"
+       ],
+       "w": "Wie besluit"
+      },
+      {
+       "c": [
+        "Het restrisico accepteren",
+        "?"
+       ],
+       "w": "Wie accepteert"
+      },
+      {
+       "c": [
+        "Suribank: “Ik neem aan de directie.”",
+        "niemand"
+       ],
+       "w": "Ik neem",
+       "hi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "key": "Q2",
+   "a": "Q2b",
+   "question": "Bij het besluit om het systeem te stoppen staan drie mensen als Accountable. Wat is het probleem?",
+   "options": [
+    "A. Er moet precies één eindverantwoordelijke zijn",
+    "B. Er moeten meer mensen Consulted zijn"
+   ],
+   "good": 0,
+   "note": "Met drie eindverantwoordelijken is niemand het echt"
+  },
+  {
+   "kind": "nowyou",
+   "key": "N1",
+   "items": [
+    {
+     "t": "Een transparantieverklaring van één A4.",
+     "w": "Schrijf"
+    },
+    {
+     "t": "Een RACI met minstens acht activiteiten.",
+     "w": "Maak"
+    },
+    {
+     "t": "Precies één A bij stoppen, hertrainen en restrisico.",
+     "w": "En zet"
+    }
+   ]
+  }
+ ]
+}

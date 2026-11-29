@@ -1,0 +1,163 @@
+{
+ "clip": "Kennisclip 1",
+ "blok": "blok 0",
+ "title": [
+  "Van deel 1 naar",
+  "AI & Ethics"
+ ],
+ "scenes": [
+  {
+   "key": "V1",
+   "kicker": "Wat je al kunt",
+   "title": "Van prototype naar verantwoorde inzet",
+   "panels": [
+    {
+     "kind": "flow",
+     "items": [
+      {
+       "t": "Deel 1",
+       "s": "prototype, data, automatisering",
+       "w": "In deel 1"
+      },
+      {
+       "t": "A-AI2",
+       "s": "de oplossing beter maken",
+       "w": "A-AI2"
+      },
+      {
+       "t": "A-DG",
+       "s": "de data eromheen regelen",
+       "w": "A-DG"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "V2",
+   "kicker": "Drie vragen",
+   "title": "Werkt het, mag het, is het verantwoord?",
+   "panels": [
+    {
+     "kind": "cards",
+     "cols": 3,
+     "items": [
+      {
+       "label": "A-AI2",
+       "t": "Werkt het, en kan het groter?",
+       "w": "A-AI2 vraagt",
+       "accent": "blue"
+      },
+      {
+       "label": "A-DG",
+       "t": "Zijn de data op orde, en mag het?",
+       "w": "A-DG vraagt",
+       "accent": "gold"
+      },
+      {
+       "label": "A-ET",
+       "t": "Is het goed, en voor wie gaat het mis?",
+       "w": "A-ET vraagt",
+       "dark": true
+      }
+     ]
+    }
+   ],
+   "banner": {
+    "k": "V3",
+    "t": "Werken en mogen is nog niet hetzelfde als verantwoord.",
+    "w": "Een oplossing"
+   }
+  },
+  {
+   "kind": "quiz",
+   "key": "Q1",
+   "a": "Q1b",
+   "question": "Welke vraag hoort bij AI & Ethics?",
+   "options": [
+    "A. Kan het model sneller antwoorden?",
+    "B. Voor wie gaat het mis als het model zich vergist?"
+   ],
+   "good": 1,
+   "note": "Je kijkt naar de mensen die de gevolgen merken"
+  },
+  {
+   "key": "V4",
+   "kicker": "Je begint niet bij nul",
+   "title": "Van evaluatie in A-AI1 naar nulmeting",
+   "panels": [
+    {
+     "kind": "flow",
+     "items": [
+      {
+       "t": "Evaluatie A-AI1",
+       "s": "wat jullie toen zagen",
+       "w": "In A-AI1"
+      },
+      {
+       "t": "Nulmeting",
+       "s": "blok 1",
+       "w": "nulmeting"
+      },
+      {
+       "t": "Bewijs en getroffenen",
+       "s": "dieper kijken",
+       "w": "met bewijs"
+      },
+      {
+       "t": "Maatregelen",
+       "s": "echt ingebouwd",
+       "w": "maatregelen",
+       "hi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "V5",
+   "kicker": "Het eindproduct",
+   "title": "Eén vraag over jullie eigen oplossing",
+   "panels": [
+    {
+     "kind": "quote",
+     "label": "Assessment 2",
+     "text": "Is onze oplossing verantwoord inzetbaar, en onder welke voorwaarden?",
+     "w": "is die verantwoord",
+     "sub": "Maatregelen ingebouwd in A-AI2, en te zien op de AI Solutions Day.",
+     "subW": "De maatregelen"
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "key": "Q2",
+   "a": "Q2b",
+   "question": "Wat is het eindproduct van AI & Ethics?",
+   "options": [
+    "A. Een nieuw prototype",
+    "B. Een onderbouwd oordeel: verantwoord inzetbaar, en onder welke voorwaarden?"
+   ],
+   "good": 1,
+   "note": "Het oordeel, met bewijs"
+  },
+  {
+   "kind": "nowyou",
+   "key": "N1",
+   "items": [
+    {
+     "t": "Zoek de ethische evaluatie uit A-AI1 op.",
+     "w": "Zoek"
+    },
+    {
+     "t": "Schrijf in één zin wat jullie oplossing doet, en voor wie.",
+     "w": "Schrijf"
+    },
+    {
+     "t": "Noteer één groep die er minder goed van kan worden.",
+     "w": "En noteer"
+    }
+   ]
+  }
+ ]
+}

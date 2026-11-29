@@ -1,0 +1,207 @@
+{
+ "clip": "Kennisclip 12",
+ "blok": "blok 1",
+ "title": [
+  "Van dilemma",
+  "naar risico"
+ ],
+ "scenes": [
+  {
+   "key": "V1",
+   "kicker": "Eén grote lijst met problemen?",
+   "title": "Waarden, keuzes en risico's uit elkaar halen",
+   "panels": [
+    {
+     "kind": "quote",
+     "label": "Wat vaak misgaat",
+     "text": "Waarden, klachten, keuzes en risico's door elkaar, in één lijst.",
+     "w": "Daarin"
+    }
+   ]
+  },
+  {
+   "key": "V2",
+   "kicker": "Begrippen",
+   "title": "Van waarde naar dilemma",
+   "panels": [
+    {
+     "kind": "cards",
+     "cols": 3,
+     "items": [
+      {
+       "label": "Waarde",
+       "t": "Wat we belangrijk vinden",
+       "s": "gelijke kansen",
+       "w": "Een waarde"
+      },
+      {
+       "label": "Kwestie",
+       "t": "Een waarde onder druk",
+       "s": "het binnenland vaker afgewezen",
+       "w": "Een kwestie",
+       "accent": "gold"
+      },
+      {
+       "label": "Dilemma",
+       "t": "Een keuze tussen twee waarden",
+       "s": "snel beslissen of persoonlijk beoordelen",
+       "w": "Een dilemma",
+       "dark": true
+      }
+     ]
+    },
+    {
+     "at": "V3",
+     "kind": "flow",
+     "items": [
+      {
+       "t": "Hazard",
+       "s": "bron van schade",
+       "w": "Een hazard"
+      },
+      {
+       "t": "Risico",
+       "s": "hazard + kans + schade",
+       "w": "Een risico is"
+      },
+      {
+       "t": "Control",
+       "s": "maakt kans of schade kleiner",
+       "w": "Een control"
+      },
+      {
+       "t": "Restrisico",
+       "s": "wat overblijft",
+       "w": "restrisico",
+       "hi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "key": "Q1",
+   "a": "Q1b",
+   "question": "Snel en goedkoop beslissen, of iedere aanvrager persoonlijk beoordelen. Dilemma of risico?",
+   "options": [
+    "A. Een dilemma",
+    "B. Een risico"
+   ],
+   "good": 0,
+   "note": "Een keuze tussen twee waarden"
+  },
+  {
+   "key": "V4",
+   "kicker": "De vaste vorm",
+   "title": "Zo schrijf je een risico",
+   "panels": [
+    {
+     "kind": "flow",
+     "size": 36,
+     "items": [
+      {
+       "t": "Door …",
+       "s": "oorzaak",
+       "w": "door oorzaak"
+      },
+      {
+       "t": "kan …",
+       "s": "gebeurtenis",
+       "w": "kan gebeurtenis"
+      },
+      {
+       "t": "met als gevolg …",
+       "s": "schade",
+       "w": "met als gevolg schade"
+      },
+      {
+       "t": "voor …",
+       "s": "wie",
+       "w": "voor wie",
+       "hi": true
+      }
+     ],
+     "extra": {
+      "kind": "quote",
+      "light": true,
+      "size": 34,
+      "label": "Suribank",
+      "text": "Door het leren van oude goedkeuringen kan het model aanvragers uit het binnenland vaker onterecht afwijzen, met uitsluiting van krediet als gevolg.",
+      "w": "Bijvoorbeeld"
+     }
+    }
+   ]
+  },
+  {
+   "key": "V5",
+   "kicker": "Een dilemma, twee kanten",
+   "title": "Elke keuze heeft eigen risico's",
+   "panels": [
+    {
+     "kind": "compare",
+     "left": {
+      "label": "Kies je snelheid",
+      "t": "Risico",
+      "items": [
+       {
+        "t": "onterechte afwijzing zonder menselijke blik",
+        "w": "onterechte"
+       }
+      ],
+      "w": "Kies je voor snelheid"
+     },
+     "right": {
+      "label": "Kies je persoonlijke beoordeling",
+      "t": "Risico",
+      "items": [
+       {
+        "t": "langere wachttijden",
+        "w": "langere"
+       },
+       {
+        "t": "willekeur tussen medewerkers",
+        "w": "willekeur"
+       }
+      ],
+      "w": "Kies je voor persoonlijke"
+     }
+    }
+   ],
+   "banner": {
+    "t": "Beide horen in het register.",
+    "w": "Beide horen"
+   }
+  },
+  {
+   "kind": "quiz",
+   "key": "Q2",
+   "a": "Q2b",
+   "question": "Welke zin is een goed geschreven risico?",
+   "options": [
+    "A. Het model is niet eerlijk.",
+    "B. Door ontbrekende inkomensgegevens kan het model mensen met informeel werk vaker afwijzen, waardoor zij geen krediet krijgen."
+   ],
+   "good": 1,
+   "note": "Oorzaak, gebeurtenis, schade, en voor wie"
+  },
+  {
+   "kind": "nowyou",
+   "key": "N1",
+   "items": [
+    {
+     "t": "Kies ieder een eigen dilemma voor je canvas.",
+     "w": "Kies ieder"
+    },
+    {
+     "t": "Leid aan beide kanten minstens één risico af.",
+     "w": "Leid"
+    },
+    {
+     "t": "Schrijf het in de vaste vorm in het register.",
+     "w": "En schrijf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "clip": "Kennisclip 18",
+ "blok": "blok 2",
+ "title": [
+  "Menselijke controle",
+  "die werkt"
+ ],
+ "scenes": [
+  {
+   "key": "V1",
+   "kicker": "Een mens ertussen",
+   "title": "Controle, of een stempel?",
+   "panels": [
+    {
+     "kind": "quote",
+     "label": "De vraag",
+     "text": "Wanneer betekent “er zit een mens tussen” iets, en wanneer is het een stempel?",
+     "w": "Maar wanneer"
+    }
+   ]
+  },
+  {
+   "key": "V2",
+   "kicker": "Drie posities",
+   "title": "In, op of aan het roer",
+   "panels": [
+    {
+     "kind": "cards",
+     "cols": 3,
+     "items": [
+      {
+       "label": "In de lus",
+       "t": "Elk besluit langs een mens",
+       "w": "Mens in de lus"
+      },
+      {
+       "label": "Op de lus",
+       "t": "Systeem beslist, mens kan ingrijpen",
+       "w": "Mens op de lus",
+       "accent": "gold"
+      },
+      {
+       "label": "Aan het roer",
+       "t": "Mens bepaalt of, waar en hoe",
+       "w": "Mens aan het roer",
+       "dark": true
+      }
+     ]
+    },
+    {
+     "at": "V3",
+     "kind": "compare",
+     "left": {
+      "label": "Automation bias",
+      "t": "Mensen volgen het systeem vaker dan goed is",
+      "items": [
+       {
+        "t": "vooral bij tijdsdruk",
+        "w": "tijdsdruk"
+       }
+      ],
+      "accent": "red"
+     },
+     "right": {
+      "label": "Suribank",
+      "t": "4 van de 211 dossiers: afgeweken",
+      "items": [
+       {
+        "t": "“Als het model het zegt, ligt het niet bij mij.”",
+        "w": "Een medewerker"
+       }
+      ],
+      "dark": true,
+      "w": "Bij Suribank"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "key": "Q1",
+   "a": "Q1b",
+   "question": "Het systeem beslist zelf, en een mens kijkt mee om in te grijpen. Welke positie?",
+   "options": [
+    "A. Mens in de lus",
+    "B. Mens op de lus"
+   ],
+   "good": 1,
+   "note": "Mens op de lus"
+  },
+  {
+   "key": "V4",
+   "kicker": "Zes voorwaarden",
+   "title": "Mist er één, dan wordt de mens een stempel",
+   "panels": [
+    {
+     "kind": "cards",
+     "cols": 3,
+     "minH": 150,
+     "size": 40,
+     "items": [
+      {
+       "t": "Informatie",
+       "w": "Informatie"
+      },
+      {
+       "t": "Tijd",
+       "w": "Tijd"
+      },
+      {
+       "t": "Kennis",
+       "w": "Kennis"
+      },
+      {
+       "t": "Bevoegdheid",
+       "w": "Bevoegdheid",
+       "accent": "gold"
+      },
+      {
+       "t": "Cultuur",
+       "w": "Cultuur",
+       "accent": "gold"
+      },
+      {
+       "t": "Registratie",
+       "w": "registratie",
+       "accent": "gold"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "V5",
+   "kicker": "Wanneer kijkt een mens?",
+   "title": "Vooraf vastleggen, en testen",
+   "panels": [
+    {
+     "kind": "compare",
+     "left": {
+      "label": "Altijd naar een mens",
+      "t": "Reviewtrigger",
+      "items": [
+       {
+        "t": "afwijzingen",
+        "w": "afwijzingen"
+       },
+       {
+        "t": "scores bij de drempel",
+        "w": "drempel"
+       },
+       {
+        "t": "kwetsbare groepen",
+        "w": "kwetsbare groepen"
+       }
+      ]
+     },
+     "right": {
+      "label": "Bij een chatbot",
+      "t": "Overdracht aan een mens",
+      "items": [
+       {
+        "t": "bezwaar, boosheid, kwetsbare situatie",
+        "w": "Bij bezwaar"
+       },
+       {
+        "t": "altijd als de gebruiker erom vraagt",
+        "w": "altijd als"
+       }
+      ],
+      "w": "Bij een chatbot",
+      "dark": true
+     }
+    }
+   ],
+   "banner": {
+    "k": "V6",
+    "t": "Test: een dossier waarin het model fout zit. Wijken medewerkers af?",
+    "w": "En test"
+   }
+  },
+  {
+   "kind": "quiz",
+   "key": "Q2",
+   "a": "Q2b",
+   "question": "Vijftien seconden per dossier, en afgerekend op elke afwijking. Welke voorwaarden ontbreken?",
+   "options": [
+    "A. Tijd en cultuur",
+    "B. Informatie en kennis"
+   ],
+   "good": 0,
+   "note": "Zonder tijd en veilige cultuur: een stempel"
+  },
+  {
+   "kind": "nowyou",
+   "key": "N1",
+   "items": [
+    {
+     "t": "Kies de belangrijkste beslissing.",
+     "w": "Kies de belangrijkste"
+    },
+    {
+     "t": "Kies de positie van de mens.",
+     "w": "Kies de positie"
+    },
+    {
+     "t": "Ontwerp de zes voorwaarden, en een test.",
+     "w": "En ontwerp"
+    }
+   ]
+  }
+ ]
+}

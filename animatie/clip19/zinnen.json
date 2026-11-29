@@ -1,0 +1,57 @@
+[
+[
+"V0",
+"Kennisclip 19: bezwaar en herstel.",
+2.0
+],
+[
+"V1",
+"Elk systeem maakt fouten. De vraag is: wat gebeurt er dan met de mens die geraakt wordt?",
+0.5
+],
+[
+"V2",
+"Een goede bezwaarroute heeft zes kenmerken. Bekend: het staat in het besluit zelf. Laagdrempelig: geen advocaat of formulier van vijf pagina's nodig. Met uitleg: je weet waartegen je bezwaar maakt. Onafhankelijk: iemand die niet bij het eerste besluit betrokken was. Snel: met een vaste termijn. En herstellend: krijg je gelijk, dan wordt de schade goedgemaakt.",
+0.9
+],
+[
+"Q1",
+"Tussenvraag. Een klant moet een formulier van vijf pagina's invullen, en weet niet waarom ze is afgewezen. Welke kenmerken ontbreken? A, laagdrempelig en met uitleg. B, snel en onafhankelijk.",
+8
+],
+[
+"Q1b",
+"Het antwoord is A. Zonder uitleg weet je niet waartegen je bezwaar maakt.",
+0.9
+],
+[
+"V3",
+"Er is een zevende: leren. Elk gegrond bezwaar is een signaal. Hoeveel bezwaren komen er, waarover, en wat doen we ermee in het model en het proces? Zonder die terugkoppeling komt dezelfde fout steeds terug.",
+0.6
+],
+[
+"V4",
+"In de toeslagenaffaire kregen ouders lang geen inzicht in hun dossier. En als ze het kregen, was veel zwartgelakt. Ze wisten niet waartegen ze bezwaar maakten.",
+0.6
+],
+[
+"V5",
+"En herstel is meer dan geld. Een excuus. Het besluit herzien. Gegevens corrigeren. Een label verwijderen. Vraag je af: wat is herstel voor jouw getroffene?",
+0.9
+],
+[
+"Q2",
+"Tussenvraag. Een bank telt elk gegrond bezwaar, en past het model aan als dezelfde fout vaak terugkomt. Welk kenmerk is dat? A, leren. B, onafhankelijk.",
+8
+],
+[
+"Q2b",
+"Het antwoord is A, leren. Elk gegrond bezwaar is een signaal.",
+0.9
+],
+[
+"N1",
+"Nu jij. Ontwerp de bezwaarroute voor jullie getroffene. Toets hem aan de zes kenmerken, plus leren. En schrijf op wat herstel voor deze persoon betekent.",
+0.8
+]
+]

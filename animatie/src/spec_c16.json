@@ -1,0 +1,178 @@
+{
+ "clip": "Kennisclip 16",
+ "blok": "blok 2",
+ "title": [
+  "Van risico naar",
+  "toetsbare eis"
+ ],
+ "scenes": [
+  {
+   "key": "V1",
+   "kicker": "De stap ertussen",
+   "title": "Van wat mis kan gaan naar wat waar moet zijn",
+   "panels": [
+    {
+     "kind": "flow",
+     "items": [
+      {
+       "t": "Risico",
+       "s": "wat kan misgaan",
+       "w": "Een risico"
+      },
+      {
+       "t": "Respons",
+       "s": "wat doe je ermee"
+      },
+      {
+       "t": "Ontwerpdoel",
+       "s": "het risico omgedraaid"
+      },
+      {
+       "t": "Eis",
+       "s": "wat waar moet zijn",
+       "hi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "V2",
+   "kicker": "Vier responsen",
+   "title": "Vermijden, verminderen, delen of accepteren",
+   "panels": [
+    {
+     "kind": "cards",
+     "cols": 4,
+     "items": [
+      {
+       "t": "Vermijden",
+       "s": "het risicovolle deel stoppen",
+       "w": "Vermijden",
+       "accent": "red"
+      },
+      {
+       "t": "Verminderen",
+       "s": "kans of impact kleiner",
+       "w": "Verminderen"
+      },
+      {
+       "t": "Delen",
+       "s": "gevolgen bij een ander, via contract",
+       "w": "Delen",
+       "accent": "gold"
+      },
+      {
+       "t": "Accepteren",
+       "s": "bewust, met een eigenaar",
+       "w": "accepteren",
+       "accent": "green"
+      }
+     ]
+    }
+   ],
+   "banner": {
+    "k": "V3",
+    "t": "Delen is zelden genoeg: de getroffen klant heeft niets aan een contract.",
+    "w": "Let op"
+   }
+  },
+  {
+   "kind": "quiz",
+   "key": "Q1",
+   "a": "Q1b",
+   "question": "Een bank laat de leverancier per contract de kosten van fouten betalen. Welke respons is dat?",
+   "options": [
+    "A. Verminderen",
+    "B. Delen"
+   ],
+   "good": 1,
+   "note": "Voor de getroffen klant verandert er niets"
+  },
+  {
+   "key": "V4",
+   "kicker": "Ontwerpdoel en eis",
+   "title": "Het risico omgedraaid, en toetsbaar gemaakt",
+   "panels": [
+    {
+     "kind": "quote",
+     "light": true,
+     "size": 40,
+     "label": "Ontwerpdoel",
+     "text": "Aanvragers uit het binnenland worden niet vaker onterecht afgewezen dan aanvragers aan de kust.",
+     "w": "Aanvragers"
+    },
+    {
+     "at": "V5",
+     "kind": "quote",
+     "size": 38,
+     "label": "Eis, met acceptatiecriterium",
+     "text": "Vóór ingebruikname worden de prestaties per groep getest. Wordt een vooraf bepaalde grens overschreden, dan gaat het systeem niet live.",
+     "w": "Vóór"
+    }
+   ]
+  },
+  {
+   "key": "V6",
+   "kicker": "De toets",
+   "title": "Kan iemand anders nagaan of eraan is voldaan?",
+   "panels": [
+    {
+     "kind": "compare",
+     "left": {
+      "label": "Wens",
+      "t": "“Het model moet eerlijk zijn.”",
+      "accent": "red",
+      "w": "Het model moet"
+     },
+     "right": {
+      "label": "Grens",
+      "t": "Een bestuurlijke keuze",
+      "items": [
+       {
+        "t": "stel er een voor, met een reden",
+        "w": "Stel er"
+       },
+       {
+        "t": "zeg wie hem vaststelt",
+        "w": "zeg wie"
+       }
+      ],
+      "w": "En een grens",
+      "dark": true
+     }
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "key": "Q2",
+   "a": "Q2b",
+   "question": "Welke zin is een toetsbare eis?",
+   "options": [
+    "A. Het model moet eerlijk zijn.",
+    "B. Vóór livegang per regio testen; bij meer dan 5 procentpunt verschil gaat het niet live."
+   ],
+   "good": 1,
+   "note": "Iemand anders kan het nagaan"
+  },
+  {
+   "kind": "nowyou",
+   "key": "N1",
+   "items": [
+    {
+     "t": "Kies per risico een respons.",
+     "w": "Kies"
+    },
+    {
+     "t": "Schrijf het ontwerpdoel.",
+     "w": "Schrijf"
+    },
+    {
+     "t": "Formuleer één of twee eisen met een acceptatiecriterium.",
+     "w": "En formuleer"
+    }
+   ]
+  }
+ ]
+}
