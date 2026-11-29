@@ -55,4 +55,5 @@ Alle kennisclips zijn nu als video gemaakt, ook clip 1 en 11 tot en met 22 (kort
 | ICT A-ET Toestemmingsformulier interview.docx | Lesmateriaal, en link in blok 1 | Vanaf blok 1; vul vooraf [naam en e-mail docent] in |
 | ICT A-ET Peerfeedback.docx | Lesmateriaal, en link in blok 3 (concept eindrapport) | Vanaf blok 3 |
 | ICT A-ET Voorbeeld feedback.pdf | Lesmateriaal, onder Toetsing | Vanaf de start |
+| ICT A-ET Voorbeeld feedback Toeslagen.pdf (feedback op het voorbeeldrapport Toeslagen) | Lesmateriaal, onder Toetsing, naast het voorbeeldrapport Toeslagen | Vanaf de start |
 | ICT A-ET Deadlines.ics | Lesmateriaal, bovenaan | Vanaf de start; opnieuw uploaden als een datum verandert |

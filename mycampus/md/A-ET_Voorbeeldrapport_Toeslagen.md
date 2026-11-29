@@ -12,7 +12,7 @@ Dit is een tweede voorbeeld van een eindrapport voor Assessment 2, naast het voo
 
 **De fictieve opdracht.** Stel: Toeslagen overweegt opnieuw een risicomodel om aanvragen te selecteren voor extra controle. De groep moet adviseren of dat verantwoord kan. Ze beoordeelt eerst het oude risicoclassificatiemodel (RCM) achteraf, als nulmeting (H1 tot en met H5). Daarna toetst ze haar eigen prototype uit A-AI2, Selectiemodel 2.0, gebouwd op synthetische data (H6 tot en met H8).
 
-**Hoe je het leest.** Na elk hoofdstuk staat in een blauw kader een korte kanttekening van de docent: waarom dit werkt. Die kanttekeningen horen niet in jouw rapport. Achteraan staat hoe de docent dit rapport zou scoren.
+**Hoe je het leest.** Na elk hoofdstuk staat in een blauw kader een korte kanttekening van de docent: waarom dit werkt. Die kanttekeningen horen niet in jouw rapport. Achteraan staat hoe de docent dit rapport zou scoren. De volledige feedback, in de vorm die jullie zelf krijgen, staat in ICT A-ET Voorbeeld feedback Toeslagen.
 
 **Een gevoelig onderwerp.** Tienduizenden ouders en hun kinderen zijn door de affaire zwaar beschadigd. Schrijf erover met respect: noem geen namen van gedupeerden, maak geen grappen, en gebruik de casus om te leren, niet om te oordelen over individuele ambtenaren.
 

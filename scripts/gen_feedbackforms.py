@@ -187,3 +187,5 @@ if __name__=='__main__':
         build(k).save(OUT+nm+'.docx'); print(nm)
     import example_claimwacht as ex
     build('A2G',ex.FILL).save(OUT+'Feedbackformulier_A2_groep_voorbeeld_ClaimWacht.docx'); print('voorbeeld')
+    import example_toeslagen as ext
+    build('A2G',ext.FILL).save(OUT+'Feedbackformulier_A2_groep_voorbeeld_Toeslagen.docx'); print('voorbeeld Toeslagen')
