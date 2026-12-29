@@ -441,7 +441,7 @@ Een geschikte casus beïnvloedt uitkomsten voor mensen, heeft genoeg informatie 
 
 ### Voorbereiding college 2 (dinsdag 12 januari, 23:59)
 
-**Gastspreker op 14 januari:** [naam], [functie] bij [organisatie]. Onderwerp: [één zin]. Lees vooraf: [link].
+**Gastspreker op 14 januari:** Nilesh Bishesar MSc MBA, Managing Director bij Qualogy Caribbean, een IT-dienstverlener voor organisaties in het Caribisch gebied. Onderwerp: van pilot naar praktijk. Wie is verantwoordelijk als een IT-partner AI bouwt voor een organisatie in Suriname: de bouwer of de organisatie die het systeem gebruikt? Denk bij je vragen aan drie dingen: wie beslist en wie mag het systeem stopzetten, hoe je met weinig lokale data en zonder privacywet zorgvuldig werkt, en wat AI verandert aan IT-werk in de regio.
 
 Lever met je groep één docx in bij **ICT A-ET Voorbereiding college 2**, met de bronnen in APA-stijl. De docent kiest uit de inzendingen een stelling voor het debat.
 
